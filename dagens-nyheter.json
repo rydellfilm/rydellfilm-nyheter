@@ -1,7 +1,51 @@
 {
- "generatedAt": "2026-11-28T07:08:14+01:00",
+ "generatedAt": "2026-11-29T07:08:37+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "8999579f7363",
+   "published": "2026-11-27",
+   "title": "Filmkraft Rogaland försvarar Amandaprisen efter Norsk filminstitutts besked",
+   "summary": "Filmkraft Rogaland kritiserar att Norsk filminstitutt ger 3 000 000 NOK för ett nationellt filmpris 2027 till Stiftelsen Festivalkontoret i Oslo i stället för Amandaprisen i Haugesund. Filmsentret vill att pengarna går till att utveckla Amandaprisen.",
+   "url": "https://filmkraft.no/fremsiden/filmkraft-stiller-seg-bak-amandaprisen/",
+   "source": "Filmkraft Rogaland",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-11-29T07:30:00+01:00"
+  },
+  {
+   "id": "94004458b1c5",
+   "published": "2026-11-27",
+   "title": "Film i Skåne samproducerar julspecial av Tunna blå linjen",
+   "summary": "Malmöbolaget Anagram gör fyra nya avsnitt av Tunna blå linjen i samproduktion med SVT och Film i Skåne. Alla avsnitt släpps på SVT Play den 24 december och SVT1 börjar sända dem den 25 december. ITV sköter den internationella försäljningen.",
+   "url": "https://filmiskane.se/sv/?post_type=post&p=10647",
+   "source": "Film i Skåne",
+   "country": "SE",
+   "topics": [
+    "Produktion",
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-11-29T07:30:00+01:00"
+  },
+  {
+   "id": "fa7c7890743a",
+   "published": "2026-11-27",
+   "title": "Polisen på Fyn misstänker TV 2 för brott kring Den sorte svane",
+   "summary": "Fyns Politi misstänker TV 2 som företag för medhjälp till penningtvätt och för att ha lämnat ut konfidentiella uppgifter i arbetet med dokumentärserien Den sorte svane. TV 2:s vd Anna Engdal Stig Christensen står fortfarande bakom serien.",
+   "url": "https://www.ekkofilm.dk/artikler/tv-2-sigtet-i-forbindelse-med-den-sorte-svane/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Politik & policy"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-11-29T07:30:00+01:00"
+  },
   {
    "id": "008300606659",
    "published": "2026-11-27",
@@ -397,53 +441,6 @@
    "topics": [
     "Personal & tillsättningar",
     "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "95c10f138b07",
-   "published": "2026-11-25",
-   "title": "DR visar första bilderna från miljödramat De bedste familier",
-   "summary": "DR har släppt de första bilderna från Apple Tree Productions serie De bedste familier, som Maja Jul Larsen har skapat och Kaspar Munk regisserar. Piv Bernth producerar serien om en av Danmarks värsta miljökatastrofer, och premiären i DR sker i februari 2027.",
-   "url": "https://senalnews.com/en/content/dr-revealed-first-images-for-the-apple-tree-productions-drama-the-best-of-families",
-   "source": "Señal News",
-   "country": "DK",
-   "topics": [
-    "Produktion",
-    "Samproduktion",
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "9f222231b4bb",
-   "published": "2026-11-25",
-   "title": "Norsk filminstitutt slår ihop tre stöd till ny publikordning",
-   "summary": "Norsk filminstitutt lanserar stödet Kompetanse- og publikumsutvikling for filmformidlarar, som ersätter tre tidigare ordningar för biografer och filmförmedlare. Ansökan öppnar 1 december och sista dag är 15 januari 2027.",
-   "url": "https://www.nfi.no/nyheter/ny-tilskotsordning-skal-styrkje-arbeidet-med-aa-naa-publikum",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Distribution",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "ab90f35c00cb",
-   "published": "2026-11-25",
-   "title": "Finlands filmstiftelse ger stödmottagare gratis klimatverktyg 2027",
-   "summary": "Produktioner med produktionsstöd från Finlands filmstiftelse, som måste följa miljöstandarden NES från 2027, får kostnadsfri tillgång till Green Producers Tool för att beräkna sitt koldioxidavtryck. Licensen gäller längst till slutet av 2029.",
-   "url": "https://www.ses.fi/ajankohtaista/elokuvasaatio-tarjoaa-green-producers-toolin-tuotantotuensaajille-vuonna-2027/",
-   "source": "Suomen elokuvasäätiö",
-   "country": "FI",
-   "topics": [
-    "Produktion",
-    "Politik & policy"
    ],
    "format": "Bransch",
    "addedAt": "2026-11-27T07:05:00+01:00"
