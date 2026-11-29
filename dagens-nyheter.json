@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-11-29T07:08:37+01:00",
+ "generatedAt": "2026-11-29T12:08:13+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "8a187b16874f",
+   "published": "2026-11-28",
+   "title": "Nordisk Films biografer visar debutfilmen Cute på bara två salonger",
+   "summary": "Marlene Emilie Lyngstads debutfilm Cute, gjord inom lågbudgetordningen New Danish Screen, får premiär på 10 biografer i Danmark. Nordisk Film producerar och distribuerar filmen men visar den i bara 2 av sina 26 biografer.",
+   "url": "https://soundvenue.com/film/2026/11/en-af-aarets-bedste-danske-film-syltes-i-de-danske-biografer-706789",
+   "source": "Soundvenue",
+   "country": "DK",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-11-29T11:10:00+01:00"
+  },
   {
    "id": "8999579f7363",
    "published": "2026-11-27",
@@ -426,21 +440,6 @@
    "country": "IS",
    "topics": [
     "Produktion"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "94419861892f",
-   "published": "2026-11-25",
-   "title": "Före detta Viaplay-säljaren Paulina Eklund leder Be Entertainments dramaförsäljning",
-   "summary": "Belgiska distributören Be Entertainment, ägd av DPG Media, anställer Paulina Eklund för att leda den internationella försäljningen av drama. Eklund har tidigare arbetat med försäljning på Nordic World och Viaplay Group.",
-   "url": "https://www.c21media.net/news/be-entertainment-taps-paulina-eklund-as-part-of-intl-scripted-distribution-push/",
-   "source": "C21Media",
-   "country": "NORDEN",
-   "topics": [
-    "Personal & tillsättningar",
-    "Distribution"
    ],
    "format": "Bransch",
    "addedAt": "2026-11-27T07:05:00+01:00"
