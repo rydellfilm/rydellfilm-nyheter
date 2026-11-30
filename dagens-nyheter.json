@@ -1,7 +1,64 @@
 {
- "generatedAt": "2026-11-29T12:08:13+01:00",
+ "generatedAt": "2026-11-30T07:08:45+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "283c7fb3a0b8",
+   "published": "2026-11-30",
+   "title": "Gustaf Skarsgård regidebuterar med skräckkomedin Kannibalen på Fårö",
+   "summary": "SVT Kultur besökte inspelningen av Kannibalen på Fårö, Gustaf Skarsgårds första film som regissör. Peter Birro har skrivit manus om en manusförfattare som vill göra film om Ingmar Bergman men hindras av en demonisk närvaro på ön.",
+   "url": "https://www.svt.se/kultur/gustaf-skarsgard-om-regidebuten-kannibalen-pa-faro",
+   "source": "SVT Kultur",
+   "country": "SE",
+   "topics": [
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-11-30T07:30:00+01:00"
+  },
+  {
+   "id": "20aebc6fcfa4",
+   "published": "2026-11-29",
+   "title": "Island halkar efter grannländerna med avgift för strömningstjänster",
+   "summary": "Finland, Norge och Danmark kräver nu att strömningstjänster bidrar till inhemsk film och tv. Islands lagförslag 444/157, värt cirka 260 miljoner ISK om året, behandlades aldrig och har ännu inte lagts fram igen.",
+   "url": "https://klapptre.is/2026/11/29/log-um-menningarframlag-streymisveita-til-innlendrar-kvikmyndagerdar-gilda-nu-i-finnlandi-noregi-og-danmorku/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Politik & policy",
+    "Finansiering"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-11-30T07:30:00+01:00"
+  },
+  {
+   "id": "92318db4b422",
+   "published": "2026-11-29",
+   "title": "Andra säsongen av Jag for ner till bror spelas in i april",
+   "summary": "Inspelningen av säsong 2 av SVT:s Jag for ner till bror börjar i april enligt skådespelaren Amanda Jansson. Sanna Lenken återkommer som regissör och manusförfattare tillsammans med Maria Karlsson, och premiären väntas på SVT i slutet av 2027.",
+   "url": "https://www.filmtopp.se/nyhet/svtplay-amanda-janssons-besked-om-jag-for-ner-till-bror-sasong-2-nya-skadespelare",
+   "source": "Filmtopp",
+   "country": "SE",
+   "topics": [
+    "Produktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-11-30T07:30:00+01:00"
+  },
+  {
+   "id": "e039cf59674e",
+   "published": "2026-11-28",
+   "title": "Hannes Holms Regnmannen visas nu gratis på SVT Play",
+   "summary": "Komedin Regnmannen med Robert Gustafsson, som 140 000 personer såg på bio, finns från den 28 november att strömma på SVT Play. Filmen bygger på Jonas Karlssons roman och regisserades av Hannes Holm.",
+   "url": "https://www.moviezine.se/nyheter/regnmannen-svt-play-streamingtips",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-11-30T07:30:00+01:00"
+  },
   {
    "id": "8a187b16874f",
    "published": "2026-11-28",
@@ -384,65 +441,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-11-26T14:50:00+01:00"
-  },
-  {
-   "id": "1b83ada0d931",
-   "published": "2026-11-25",
-   "title": "Noomi Rapace startar produktionsbolaget Boom Films i Stockholm och London",
-   "summary": "Noomi Rapace grundar Boom Films tillsammans med producenten Stella Härnström, med kontor i Stockholm och London. Oskar Pimlott blir producent och Thomas Benskis Lumina Media går in som strategisk partner och finansiär för en blandning av action, skräck och konstnärlig film.",
-   "url": "https://www.c21media.net/news/noomi-rapace-launches-female-focused-film-and-tv-prodco-boom-films/",
-   "source": "C21Media",
-   "country": "SE",
-   "topics": [
-    "Produktion",
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "39a2d9f207a7",
-   "published": "2026-11-25",
-   "title": "Taneli Mustonens bankrånskomedi Pankkineidit får premiär hösten 2027",
-   "summary": "Solar Films presenterar Taneli Mustonens komedi Pankkineidit om fem bankanställda som rånar sin egen bank i en finsk småstad i början av 1990-talet. Emmi Parviainen och Sanna-Kaisa Palo spelar huvudroller och Nordisk Film distribuerar.",
-   "url": "https://www.propromotion.fi/pankkineidit-paattavat-ryostaa-oman-pankkinsa-taneli-mustosen-uusi-komediaelokuva-saa-ensi-iltansa-syksylla-2027/",
-   "source": "Solar Films via ProPromotion",
-   "country": "FI",
-   "topics": [
-    "Produktion",
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "46fb3baf5494",
-   "published": "2026-11-25",
-   "title": "Vänersborg slutar betala sitt miljonstöd till Film i Väst från 2027",
-   "summary": "Vänersborgs kommun drar in sitt årliga bidrag till Film i Väst från 2027 efter ungefär 20 år. Kommunalrådet Niklas Claesson (M) anser att stödet saknat motprestation, och Trollhättan ser samtidigt över sitt eget avtal med filmbolaget.",
-   "url": "https://www.ttela.se/nyheter/vanersborg-drar-in-miljonstodet-till-film-i-vast-fortsatt-utan-motprestation.af6f7d02-7e63-5d12-9d5c-0ff0c3b2c172",
-   "source": "TTELA",
-   "country": "SE",
-   "topics": [
-    "Finansiering",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "64d28518473a",
-   "published": "2026-11-25",
-   "title": "Vanity Fair spelade in sju kortfilmer med Timothée Chalamet på Island",
-   "summary": "Regissören Aidan Zamiri spelade under tre dagar in sju kortfilmer med Timothée Chalamet, främst på Island, för Vanity Fairs omslagsreportage. Object & Animal producerade under arbetsnamnet Caladan.",
-   "url": "https://kvikmyndir.is/timothee-chalamet-a-islenskum-klettum-vanity-fair-tok-upp-sjo-stuttmyndir-a-islandi/",
-   "source": "Kvikmyndir.is",
-   "country": "IS",
-   "topics": [
-    "Produktion"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
   }
  ]
 }
