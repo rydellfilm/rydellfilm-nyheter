@@ -1,7 +1,22 @@
 {
- "generatedAt": "2026-12-01T07:08:49+01:00",
+ "generatedAt": "2026-12-01T12:08:49+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "c26ccddf0e4f",
+   "published": "2026-12-01",
+   "title": "Film Stockholms julkalender Den ofrivillige tomten har premiär i Sveriges Television",
+   "summary": "Den ofrivillige tomten, samproducerad av Film Stockholm och regisserad av Mikael Syrén, har premiär i SVT och SVT Play den 1 december. Film Stockholm ordnade förhandsvisningar på fem biografer i Stockholms län.",
+   "url": "https://filmstockholm.se/2026/12/01/premiar-for-arets-svt-julkalender-samproducerad-av-film-stockholm/",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Samproduktion",
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-01T11:49:47+01:00"
+  },
   {
    "id": "1579b9c17fb3",
    "published": "2026-11-30",
@@ -424,20 +439,6 @@
     "Personal & tillsättningar"
    ],
    "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "26afea602fcb",
-   "published": "2026-11-26",
-   "title": "Thrillern En nasjon i sjakk finns nu på Prime Video",
-   "summary": "John Andreas Andersens thriller En nasjon i sjakk, som lockade över 22 000 biobesökare under en helg i höstas, har släppts för strömning på Prime Video i Norge denna vecka.",
-   "url": "https://www.moviezine.no/nyheter/na-pa-prime-video-endelig-kan-du-se-den-norske-thrillersuksessen-hjemmefra",
-   "source": "MovieZine Norge",
-   "country": "NO",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
    "addedAt": "2026-11-27T07:05:00+01:00"
   }
  ]
