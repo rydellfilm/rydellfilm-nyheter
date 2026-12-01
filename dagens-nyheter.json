@@ -1,7 +1,80 @@
 {
- "generatedAt": "2026-11-30T18:08:13+01:00",
+ "generatedAt": "2026-12-01T07:08:49+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "1579b9c17fb3",
+   "published": "2026-11-30",
+   "title": "Hundarna och Kameleon gick lottlösa vid Rose d'Or i London",
+   "summary": "Den svenska serien Hundarna och NRK:s barnserie Kameleon vann inga priser när Rose d'Or delades ut under Content London den 30 november. Dramapriset gick till brittiska Half Man från BBC och HBO.",
+   "url": "https://c21media.net/news/celeb-traitors-half-man-widows-bay-among-rose-dor-winners-at-content-london",
+   "source": "C21Media",
+   "country": "NORDEN",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-01T07:55:00+01:00"
+  },
+  {
+   "id": "42bf689fb419",
+   "published": "2026-11-30",
+   "title": "Guldbaggen 2027 har 53 långfilmer och 21 kortfilmer att välja bland",
+   "summary": "Svenska Filminstitutet listar filmåret 2026:s guldbaggeaktuella titlar: 33 spelfilmer, 20 dokumentärer och 21 kortfilmer. Nomineringarna presenteras i Filmhuset den 15 december och galan sänds från Cirkus den 25 januari 2027.",
+   "url": "https://www.guldbaggen.se/arets-guldbaggeaktuella-filmer-4/",
+   "source": "Guldbaggen (Svenska Filminstitutet)",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-01T07:55:00+01:00"
+  },
+  {
+   "id": "4475d1b7dad8",
+   "published": "2026-11-30",
+   "title": "Film Stockholm samproducerar SVT:s julkalender som har premiär 1 december",
+   "summary": "Den ofrivillige tomten, regisserad av Mikael Syrén efter manus av Tord Danielsson, har premiär i SVT och SVT Play den 1 december. Film Stockholm är samproducent och ordnade förhandsvisningar på fem biografer i länet.",
+   "url": "https://www.regionstockholm.se/nyheter/2026/11/premiar-for-arets-svt-julkalender--samproducerad-av-film-stockholm/",
+   "source": "Region Stockholm",
+   "country": "SE",
+   "topics": [
+    "Samproduktion",
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-01T07:55:00+01:00"
+  },
+  {
+   "id": "67ae3c442cfb",
+   "published": "2026-11-30",
+   "title": "Ukendt Kunstners film Sort säljer 43 026 biljetter första helgen",
+   "summary": "Sort, det visuella albumet med rapparen Ukendt Kunstner, sålde 43 026 biobiljetter under premiärhelgen enligt distributören Scanbox. Bara Klassefesten 4 har haft en starkare dansk öppningshelg i år.",
+   "url": "https://soundvenue.com/film/2026/11/kun-en-dansk-film-overgik-ukendt-kunstners-foerste-biografweekend-707125",
+   "source": "Soundvenue",
+   "country": "DK",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-01T07:55:00+01:00"
+  },
+  {
+   "id": "f6976d0ed9ea",
+   "published": "2026-11-30",
+   "title": "Bavaria Media International säljer Yles kriminalserie Dead Women Talking",
+   "summary": "Bavaria Media International tar över den internationella försäljningen av Helsinki-filmis sexdelade kriminalserie Dead Women Talking. Yle beställer serien, som finansieras av N12-kanalerna, Nordisk Film & TV Fond och Finlands filmstiftelse. Premiären i Finland sker 2027.",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/crime-thriller-dead-women-talking-180832288.html",
+   "source": "Variety",
+   "country": "FI",
+   "topics": [
+    "Distribution",
+    "Finansiering",
+    "Samproduktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-01T07:55:00+01:00"
+  },
   {
    "id": "167d21f7577a",
    "published": "2026-11-30",
@@ -60,6 +133,20 @@
    ],
    "format": "Film",
    "addedAt": "2026-11-30T07:30:00+01:00"
+  },
+  {
+   "id": "d73c766728eb",
+   "published": "2026-11-29",
+   "title": "Yles dokumentärserie om Malax TV får en andra säsong",
+   "summary": "Munck Studios har gjort den sexdelade dokumentärserien Kyläkanavan valtakunta om den frivilligt drivna lokalkanalen Malax TV för Yle Areena. Erik Åhman från Vasa filmade serien och en andra säsong är redan under produktion.",
+   "url": "https://yle.fi/a/74-20258835",
+   "source": "Yle",
+   "country": "FI",
+   "topics": [
+    "Produktion"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-01T07:55:00+01:00"
   },
   {
    "id": "71fc2604700f",
@@ -351,94 +438,6 @@
     "Distribution"
    ],
    "format": "Film",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "3c41e624be17",
-   "published": "2026-11-26",
-   "title": "Danska animatörer bildar fackförbundet WAU för bättre villkor",
-   "summary": "Animationsforbundet WAU har ersatt föreningen ANIS och vill ha betald övertid, standardavtal och på sikt kollektivavtal. Ordföranden Claus Darholt kräver också att avtalen inte ska tillåta att animatörernas arbete används för att träna AI.",
-   "url": "https://www.ekkofilm.dk/artikler/vi-er-ikke-ude-pa-ballade/",
-   "source": "Ekko",
-   "country": "DK",
-   "topics": [
-    "Avtal & arbetsvillkor"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "3e1d0e7b6798",
-   "published": "2026-11-26",
-   "title": "Film i Västerbotten bjuder in till samtal om regionens nya kulturplan",
-   "summary": "Film i Västerbotten och Region Västerbotten håller ett digitalt samtal den 7 december om filmkulturen inför kulturplanen 2028 till 2031. Ämnen är filmproduktion, talangutveckling, film för barn och unga samt biografer och visning.",
-   "url": "https://filmivasterbotten.com/2026/11/dialog-om-filmkulturen-i-vasterbotten/",
-   "source": "Film i Västerbotten",
-   "country": "SE",
-   "topics": [
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "44033b28463e",
-   "published": "2026-11-26",
-   "title": "Velkommen til familien lockar 13 000 biobesökare på två veckor",
-   "summary": "Even Hafnors komedi Velkommen til familien, inspelad i Kristiansand med Landmark Film som samproducent, har sålt omkring 13 000 biljetter i Norge. Över 4 600 av dem gäller Kristiansand kino.",
-   "url": "https://www.moviezine.no/nyheter/velkommen-til-familien-er-blitt-en-stor-snakkis-folk-renner-ned-kinoene",
-   "source": "MovieZine Norge",
-   "country": "NO",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "64a8f62b3660",
-   "published": "2026-11-26",
-   "title": "Film i Skåne ägnar varje branschfrukost 2027 åt artificiell intelligens",
-   "summary": "Film i Skåne inför ett återkommande pass om AI på alla branschfrukostar 2027, med talare, kollegor som visar sina arbetssätt och juridiska och etiska frågor om rättigheter och avtal. Kommunikationschefen Andreas Carlsson-Climént presenterade planen i Malmö den 24 november.",
-   "url": "https://filmiskane.se/sv/?post_type=post&p=10636",
-   "source": "Film i Skåne",
-   "country": "SE",
-   "topics": [
-    "Utveckling",
-    "Avtal & arbetsvillkor"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "a4410f63aa79",
-   "published": "2026-11-26",
-   "title": "Finlands filmstiftelse inför nya blanketter för marknadsplaner",
-   "summary": "Finlands filmstiftelse ersätter de gamla marknads- och distributionsplanerna i ansökan om produktionsstöd med två nya blanketter, en för långa fiktionsfilmer och en för kort- och dokumentärfilm. De gamla blanketterna får inte längre användas.",
-   "url": "https://www.ses.fi/ajankohtaista/uudet-lomakkeet-tuotantotukihakemuksiin/",
-   "source": "Suomen elokuvasäätiö",
-   "country": "FI",
-   "topics": [
-    "Finansiering",
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-11-27T07:05:00+01:00"
-  },
-  {
-   "id": "cb8ad017f811",
-   "published": "2026-11-26",
-   "title": "Amandaprisen förlorar stödet från Norsk filminstitutt efter 41 år",
-   "summary": "Norsk filminstitutt lägger stödet som tidigare gick till Den norske filmfestivalen och Amandaprisen på ett nytt nationellt filmpris. Amandakommitténs ledare Tonje Hardersen säger att kommittén är chockad, och prisets framtid är oklar.",
-   "url": "https://www.moviezine.no/nyheter/ny-norsk-filmpris-etableres-amandaprisen-mister-stotten",
-   "source": "MovieZine Norge",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Finansiering",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
    "addedAt": "2026-11-27T07:05:00+01:00"
   }
  ]
