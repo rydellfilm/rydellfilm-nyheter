@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:08:39+01:00",
+ "generatedAt": "2026-12-03T18:08:13+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
   {
@@ -61,6 +61,21 @@
    ],
    "format": "Serie",
    "addedAt": "2026-12-03T11:55:00+01:00"
+  },
+  {
+   "id": "304990103941",
+   "published": "2026-12-02",
+   "title": "Kim Ekberg berättar om sin svartvita 16 mm-film Doggerland",
+   "summary": "Göteborg Film Festival intervjuar den oberoende regissören Kim Ekberg om Doggerland, en experimentell långfilm som han spelade in på 16 mm film i Norrköping med ett team på fyra personer.",
+   "url": "https://goteborgfilmfestival.se/en/news/kim-ekberg-om-doggerland-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Produktion",
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-03T17:48:50+01:00"
   },
   {
    "id": "ef4394028043",
@@ -429,20 +444,6 @@
     "Utveckling"
    ],
    "format": "Dokumentär",
-   "addedAt": "2026-12-02T07:30:00+01:00"
-  },
-  {
-   "id": "dee6deeb5743",
-   "published": "2026-12-01",
-   "title": "Dokumentärfilmaren Herbert Sveinbjörnsson blir rådgivare på Kvikmyndamiðstöð Íslands",
-   "summary": "Herbert Sveinbjörnsson har börjat som rådgivare på Kvikmyndamiðstöð Íslands. Han har arbetat på RÚV och Edison lifandi ljósmyndir och gjorde bland annat dokumentären Aska, årets dokumentär på Skjaldborg 2013.",
-   "url": "https://klapptre.is/2026/12/01/herbert-sveinbjornsson-nyr-radgjafi-hja-kvikmyndamidstod/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
    "addedAt": "2026-12-02T07:30:00+01:00"
   }
  ]
