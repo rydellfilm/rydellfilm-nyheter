@@ -1,7 +1,67 @@
 {
- "generatedAt": "2026-12-03T09:09:17+01:00",
+ "generatedAt": "2026-12-03T12:08:39+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "a82f770ace4c",
+   "published": "2026-12-03",
+   "title": "Amanda Kernell berättar om prisade Gör hjärtat hårt inför Tromsø",
+   "summary": "Amanda Kernells tredje långfilm Gör hjärtat hårt, inspelad på nordsamiska och producerad av Eva Åkergren för Nordisk Film Production, har vunnit priser i Toronto, San Sebastián och Lübeck. Filmen öppnar Tromsø Internasjonale Filmfestival 18 januari.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/nordic-film-talks-amanda-kernell",
+   "source": "Nordisk Film & TV Fond",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-03T11:55:00+01:00"
+  },
+  {
+   "id": "af64328b84c5",
+   "published": "2026-12-03",
+   "title": "Nordiska biografer lockar publik men kämpar med gammal teknik",
+   "summary": "Svenska biografer sålde 9,8 miljoner biljetter 2025 mot i snitt 16,4 miljoner per år 2017 till 2019, enligt Nordisk Film & TV Fonds rapport från Europa Cinemas konferens i Barcelona. Cineville startade 30 november på tolv danska biografer.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/europa-cinema-network-in-barcelona-nordic-cinemas-win-audiences-but-face-ageing-technology",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-03T11:55:00+01:00"
+  },
+  {
+   "id": "b666e80075fc",
+   "published": "2026-12-03",
+   "title": "Danska Filmskolan samlade branschen kring etik för medverkande i dokumentärer",
+   "summary": "Danska Filmskolan höll 30 november ett seminarium om omsorg för medverkande i dokumentärfilm, byggt på Jesper Dalgaards forskningsprojekt. Talare från Screen Trust och Det Danske Filminstitut deltog, och det saknas i dag särskild finansiering för omsorgsplaner.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/participant-ethics-in-documentary-filmmaking",
+   "source": "Nordisk Film & TV Fond",
+   "country": "DK",
+   "topics": [
+    "Avtal & arbetsvillkor",
+    "Politik & policy"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-03T11:55:00+01:00"
+  },
+  {
+   "id": "e40e269b1b88",
+   "published": "2026-12-03",
+   "title": "Nordiska dramachefer om vilka serier som säljer utomlands",
+   "summary": "Sveriges Televisions dramachef Johanna Gårdare säger att budgetarna nådde toppen 2024 och sedan har sjunkit, trots ett av de bästa publikåren. Isländska ACT4 kallar landets skatteincitament på 35 procent avgörande men behöver ändå internationella partner.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/what-nordic-drama-travels-in-times-of-intense-competition",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Distribution",
+    "Finansiering",
+    "Produktionsincitament"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-03T11:55:00+01:00"
+  },
   {
    "id": "ef4394028043",
    "published": "2026-12-02",
@@ -384,64 +444,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-02T07:30:00+01:00"
-  },
-  {
-   "id": "fa7c0afb448f",
-   "published": "2026-12-01",
-   "title": "Iceguys The Movie närmar sig 30 000 biobesökare på Island",
-   "summary": "Iceguys The Movie har sålt 27 598 biljetter efter fem helger på isländska biografer, varav 1 245 veckan 23 till 29 november. Klapptré räknar med att filmen når omkring 30 000 besökare.",
-   "url": "https://klapptre.is/2026/12/01/iceguys-the-movie-nalgast-30-thusund-gesti/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-02T07:30:00+01:00"
-  },
-  {
-   "id": "ed196e70a091",
-   "published": "2026-12-01",
-   "title": "HBO Max förbereder sin första nordiska dramaserie sedan 2022",
-   "summary": "Pil Gundelach Brandstrup, ansvarig för lokala originalproduktioner på HBO Max Nordics, säger att bolaget snart presenterar sin första nordiska dramabeställning sedan 2022. Titel, land och producent är ännu inte offentliga.",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/hbo-max-set-imminently-unveil-163412707.html",
-   "source": "Deadline",
-   "country": "NORDEN",
-   "topics": [
-    "Produktion",
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-02T06:50:00+01:00"
-  },
-  {
-   "id": "c26ccddf0e4f",
-   "published": "2026-12-01",
-   "title": "Film Stockholms julkalender Den ofrivillige tomten har premiär i Sveriges Television",
-   "summary": "Den ofrivillige tomten, samproducerad av Film Stockholm och regisserad av Mikael Syrén, har premiär i SVT och SVT Play den 1 december. Film Stockholm ordnade förhandsvisningar på fem biografer i Stockholms län.",
-   "url": "https://filmstockholm.se/2026/12/01/premiar-for-arets-svt-julkalender-samproducerad-av-film-stockholm/",
-   "source": "Film Stockholm",
-   "country": "SE",
-   "topics": [
-    "Samproduktion",
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-01T11:49:47+01:00"
-  },
-  {
-   "id": "9c098e842bf2",
-   "published": "2026-11-30",
-   "title": "TV 2 bekräftar en nionde säsong av Sygeplejeskolen",
-   "summary": "TV 2 Danmark har bekräftat en nionde säsong av dramaserien Sygeplejeskolen, som hittills omfattar 48 avsnitt i åtta säsonger sedan 2018. De nya avsnitten väntas under 2027, men något premiärdatum är inte satt.",
-   "url": "https://kino.dk/nyheder/bekraeftet-populaer-dansk-serie-vender-tilbage",
-   "source": "Kino.dk",
-   "country": "DK",
-   "topics": [
-    "Produktion"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-02T10:00:00+01:00"
   }
  ]
 }
