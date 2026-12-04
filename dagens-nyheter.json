@@ -1,7 +1,51 @@
 {
- "generatedAt": "2026-12-04T07:08:49+01:00",
+ "generatedAt": "2026-12-04T12:08:11+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "34b04da52b1a",
+   "published": "2026-12-04",
+   "title": "Unga filmälskare kan söka till ungdomsjuryn på Göteborg Film Festival",
+   "summary": "Ungdomsjuryn för Youth Jury Dragon Award delar ut ett pris till en av filmerna i sektionen Voyage under festivalen 2027. Sista dag att söka är fredag 4 december klockan 23.59, berättar projektledaren Alva Stark.",
+   "url": "https://goteborgfilmfestival.se/en/news/alva-stark-om-youth-jury-dragon-award-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-04T11:52:00+01:00"
+  },
+  {
+   "id": "eacf40cb3208",
+   "published": "2026-12-04",
+   "title": "Göteborg Film Festival samlar Svenska Filminstitutets alla filmkonsulenter på Filmforum Sverige",
+   "summary": "Filmforum Sverige hålls 30 till 31 januari 2027 på Folkteatern i Göteborg under festivalens 50:e upplaga. Programmet tar upp publikvanor, talangutveckling, distribution och dokumentärens framtid, och Svenska Filminstitutets sex filmkonsulenter samtalar tillsammans för första gången den 31 januari.",
+   "url": "https://goteborgfilmfestival.se/en/news/film-forum-sweden-2027-svensk-film-forever-",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Distribution",
+    "Utveckling"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-04T11:52:00+01:00"
+  },
+  {
+   "id": "4231b01e0d9b",
+   "published": "2026-12-03",
+   "title": "Göteborg Film Festivals podd diskuterar publiken bortom tittarsiffror",
+   "summary": "I andra avsnittet av Nostradamus Talks: Culture on Screen samtalar Johanna Koljonen med Robert Franke och Rémi Tereszkiewicz om fandom, kreatörsekonomi och AI-baserad publikanalys. Serien görs med EFM Industry Insights och sista avsnittet kommer 10 december.",
+   "url": "https://goteborgfilmfestival.se/en/news/audiences-as-more-than-numbers",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-04T11:52:00+01:00"
+  },
   {
    "id": "2de80b4e8a4f",
    "published": "2026-12-03",
@@ -398,50 +442,6 @@
     "Distribution"
    ],
    "format": "Serie",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "0a23d8b4f375",
-   "published": "2026-12-01",
-   "title": "Hanna Bergholms Yön lapsi blev årets största finska exportframgång",
-   "summary": "Finlands filmstiftelse sammanfattar 2026 internationellt: skräckfilmen Yön lapsi tävlade på Berlinalen och den franska säljaren Goodfellas har sålt den till över 60 territorier, med biopremiär bekräftad i 31 länder.",
-   "url": "https://www.ses.fi/ajankohtaista/mitka-suomalaiselokuvat-kiinnostivat-maailmalla-2026/",
-   "source": "Suomen elokuvasäätiö",
-   "country": "FI",
-   "topics": [
-    "Distribution",
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "39aa46fe841f",
-   "published": "2026-12-01",
-   "title": "Småkinoseminariet samlar 34 biografer från hela Norge på Vega Scene",
-   "summary": "Norsk Kinoforbund öppnade seminariet för små biografer i Oslo den 30 november. Marianne Hjerpeseth från Norsk filminstitutt presenterade ett nytt stöd som biograferna kan söka, och deltagarna arbetade fram projektidéer för ansökningar.",
-   "url": "https://kino.no/smakinoseminaret-samlet-pa-vega-scene/",
-   "source": "Film & Kino",
-   "country": "NO",
-   "topics": [
-    "Distribution",
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "57ff4c25bc63",
-   "published": "2026-12-01",
-   "title": "Lapin sota bär bästa biografnovembern i Finland sedan 2019",
-   "summary": "Finlands biografer sålde 568 532 biljetter i november, flest sedan 2019. Inhemska filmer stod för 239 118 besök och Lapin sota toppade med 180 085 besökare under månaden och 335 043 totalt.",
-   "url": "https://www.ses.fi/ajankohtaista/marraskuun-2026-katsotuimmat-elokuvat/",
-   "source": "Suomen elokuvasäätiö",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
    "addedAt": "2026-12-03T07:20:00+01:00"
   }
  ]
