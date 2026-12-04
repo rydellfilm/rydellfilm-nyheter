@@ -1,7 +1,93 @@
 {
- "generatedAt": "2026-12-03T18:08:13+01:00",
+ "generatedAt": "2026-12-04T07:08:49+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "2de80b4e8a4f",
+   "published": "2026-12-03",
+   "title": "Jarkko Lahti och Ilkka Villi leder rollistan i krigsfilmen Häyhä",
+   "summary": "Blankface Oy presenterar tolv skådespelare i Toni Kurkimäkis film om prickskytten Simo Häyhä, med Jarkko Lahti i titelrollen och Ilkka Villi som kompanichefen Aarne Juutilainen. Inspelningen sker januari till april 2027 i Norra Savolax.",
+   "url": "https://www.episodi.fi/uutiset/hayha-elokuvan-nayttelijat-julki-ilkka-villi-esittaa-marokon-kauhua/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
+  {
+   "id": "4f0c73656621",
+   "published": "2026-12-03",
+   "title": "Isländska Reykjavík Fusion gick lottlös vid C21 International Drama Awards",
+   "summary": "Den isländska miniserien Reykjavík Fusion, producerad av ACT4 för Síminn, vann inte i kategorin bästa miniserie vid C21 International Drama Awards i London den 3 december. Priset gick till Channel 4:s Tip Toe.",
+   "url": "https://www.c21media.net/news/apple-tv-picks-up-four-gongs-as-it-dominates-c21-drama-awards/",
+   "source": "C21Media",
+   "country": "IS",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
+  {
+   "id": "522dbe173565",
+   "published": "2026-12-03",
+   "title": "Filmfotografen Jörgen Persson är död, 90 år gammal",
+   "summary": "Jörgen Persson fotograferade sju filmer av Bo Widerberg, bland dem Elvira Madigan och En kärlekshistoria, och arbetade även med Roy Andersson, Lasse Hallström och Bille August. Hans familj bekräftade dödsfallet för TT den 3 december.",
+   "url": "https://www.svt.se/kultur/filmfotografen-jorgen-persson-ar-dod",
+   "source": "SVT Kultur",
+   "country": "SE",
+   "topics": [
+    "Personal & tillsättningar"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
+  {
+   "id": "6e25bb6ac794",
+   "published": "2026-12-03",
+   "title": "Nya Jönssonligan får svalt mottagande inför biopremiären",
+   "summary": "Jönssonligan och Wall Enberg med Robert Gustafsson, Jonas Karlsson och Johan Rabaeus har biopremiär 4 december. Kritikerna i Dagens Nyheter, Sveriges Radio och MovieZine ger betyg mellan 1 och 2 av 5, Aftonbladet och Expressen ger 3.",
+   "url": "https://www.moviezine.se/nyheter/jonssonligan-wall-enberg-ljumna-recensioner",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
+  {
+   "id": "c01cf5dc4865",
+   "published": "2026-12-03",
+   "title": "Rekordstort program för Film fra Nord under Tromsø internasjonale filmfestival",
+   "summary": "Tromsø internasjonale filmfestival visar tolv långfilmer och tio kortfilmsprogram i Film fra Nord 18 till 24 januari 2027. Lars Vegas debutfilm Arne Goes to Space öppnar programmet, som även rymmer Heroinbyen och Árru av Elle Sofe Sara.",
+   "url": "https://www.tiff.no/nyheter/historisk-stort-film-fra-nord-program-under-tiff-2027",
+   "source": "Tromsø internasjonale filmfestival",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser",
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
+  {
+   "id": "eab18f70a918",
+   "published": "2026-12-03",
+   "title": "Fem regionala filmcentrum skickar dokumentärproducenter till CPH:DOX 2027",
+   "summary": "Østnorsk, Vestnorsk, Sørnorsk och Midtnorsk filmsenter samt Filmkraft bjuder in åtta dokumentärproducenter till en norsk delegation på CPH:DOX i Köpenhamn 15 till 18 mars 2027. Centren betalar ackreditering, resa och boende. Sista ansökningsdag är 13 december 2026.",
+   "url": "https://www.ostnorskfilm.no/utlysning-delegasjon-for-produsenter-til-cphdox-2027",
+   "source": "Østnorsk Filmsenter",
+   "country": "NO",
+   "topics": [
+    "Utveckling",
+    "Festivaler & priser"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
   {
    "id": "a82f770ace4c",
    "published": "2026-12-03",
@@ -61,6 +147,50 @@
    ],
    "format": "Serie",
    "addedAt": "2026-12-03T11:55:00+01:00"
+  },
+  {
+   "id": "1a2ea201e86f",
+   "published": "2026-12-02",
+   "title": "Norsk filminstitutt söker producenter till Nordic Opportunity Week 2027 i Los Angeles",
+   "summary": "Erfarna norska producenter med film- eller serieprojekt med internationell potential kan söka till möten med amerikanska agenturer i Los Angeles 13 till 18 mars 2027. Sista ansökningsdag är 7 januari 2027, och Norsk filminstitutt ger resebidrag.",
+   "url": "https://www.nfi.no/nyheter/utlysning-nordic-opportunity-week-2027",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Utveckling",
+    "Samproduktion",
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
+  {
+   "id": "85aef822fc1e",
+   "published": "2026-12-02",
+   "title": "Monolit Film blir medlem i danska Producentforeningen",
+   "summary": "Producenterna Pernille Tornøe och Victor Cunha, som grundade Monolit Film 2019 direkt efter filmskolan, går med i Producentforeningen och vill nu påverka villkoren för hela branschen.",
+   "url": "https://producentforeningen.dk/aktuelt/hvordan-skal-nye-talenter-opbygge-en-track-record-hvis-de-ikke-faar-chancen",
+   "source": "Producentforeningen",
+   "country": "DK",
+   "topics": [
+    "Produktion"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-04T07:10:00+01:00"
+  },
+  {
+   "id": "cccb38172d84",
+   "published": "2026-12-02",
+   "title": "TV 2 flyttar dramaserien Margrethe till våren 2027",
+   "summary": "TV 2 skjuter upp premiären av den stora dramaserien om drottning Margrethe II, planerad till 27 december 2026, till våren 2027. Serien bygger på en idé av Søren Sveistrup med Nikolaj Lie Kaas som Frederik IX.",
+   "url": "https://soundvenue.com/film/2026/12/tv-2-udskyder-kaempe-kongehus-serie-efter-stormvejr-707500",
+   "source": "Soundvenue",
+   "country": "DK",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-04T07:10:00+01:00"
   },
   {
    "id": "304990103941",
@@ -313,138 +443,6 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "3396ec97cc3f",
-   "published": "2026-12-01",
-   "title": "Scen & Film lottar ut 30 ackrediteringar till Göteborg Film Festival",
-   "summary": "Scen & Film lottar ut 30 festivalackrediteringar till Göteborg Film Festival 29 januari till 7 februari 2027 bland sina medlemmar. Sista ansökningsdag är 14 december 2026 och vinnarna får besked vecka 51.",
-   "url": "https://scenochfilm.se/sok-stipendium-till-goteborg-filmfestival-2/",
-   "source": "Scen & Film",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-02T12:00:00+01:00"
-  },
-  {
-   "id": "ae2589e4d63e",
-   "published": "2026-12-01",
-   "title": "Nytt avtal förbättrar tjänstepension för Scen & Films medlemmar",
-   "summary": "PTK, LO och Svenskt Näringsliv har kommit överens om bättre tjänstepension och försäkringar. Scen & Films medlemmar inom film, tv och scen börjar tjäna in pension i yngre ålder och ända till 67 år, och självrisken i arbetsskadeförsäkringen tas bort.",
-   "url": "https://scenochfilm.se/nytt-avtal-ger-battre-tjanstepension-och-forsakringar/",
-   "source": "Scen & Film",
-   "country": "SE",
-   "topics": [
-    "Avtal & arbetsvillkor"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-02T12:00:00+01:00"
-  },
-  {
-   "id": "c48d0e7fbce2",
-   "published": "2026-12-01",
-   "title": "TV4 samproducerar dramaserien Isfolket med AI som verktyg",
-   "summary": "TV4 och TV 2 Norge samproducerar Isfolket efter Margit Sandemos bokserie. Rubicon Produksjon och Jarowskij/Yellow Bird producerar, Anne Bjørnstad regisserar och produktionen använder AI som ett av flera kreativa verktyg. Inspelningen börjar i början av 2027.",
-   "url": "https://press.tv4.se/post/margit-sandemos-magiska-varld-far-liv-pa-tv4",
-   "source": "TV4",
-   "country": "SE",
-   "topics": [
-    "Produktion",
-    "Samproduktion"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-02T12:00:00+01:00"
-  },
-  {
-   "id": "2a10119d949d",
-   "published": "2026-12-01",
-   "title": "MTV och Disney+ säljer gemensamt streamingpaket i Finland",
-   "summary": "MTV började den 1 december sälja MTV Katsomo+ tillsammans med Disney+ Standard. Nya kunder som tecknar abonnemang till 25 januari 2027 får Disney+ gratis i tolv månader, medan befintliga kunder kan lägga till tjänsten för 5 EUR i månaden.",
-   "url": "https://mtvpressi.fi/post/mtv-ja-disney-tiivistavat-yhteistyotaan-suomessa-uusi-suoratoist",
-   "source": "MTV Pressi",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-02T10:00:00+01:00"
-  },
-  {
-   "id": "42e762f6317e",
-   "published": "2026-12-01",
-   "title": "Tampere Film Festival presenterar första programdelen för 2027",
-   "summary": "Tampere Film Festival, som hålls 10 till 14 mars 2027, släppte den 1 december sitt första programtillkännagivande: två visningar med tjeckoslovakisk animation, kurerade tillsammans med Czech Film Center och Anifilm. Hela programmet och biljettförsäljningen öppnar 16 februari 2027.",
-   "url": "https://tamperefilmfestival.fi/en/first-programme-announcement-for-the-2027-tampere-film-festival-the-mystery-of-animation/",
-   "source": "Tampere Film Festival",
-   "country": "FI",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-02T10:00:00+01:00"
-  },
-  {
-   "id": "1b69791db62a",
-   "published": "2026-12-01",
-   "title": "TV Drama Vision visar SVT-thrillern Kejsaren och gästas av Michael Hirst",
-   "summary": "Göteborg Film Festival presenterar SVT:s dramaserie Kejsaren av Ronnie Sandahl, producerad av Rainy Days med premiär våren 2028, på TV Drama Vision 1 till 3 februari 2027. Michael och Horatio Hirst, bakom Vikings och Bloodaxe, gästar.",
-   "url": "https://goteborgfilmfestival.se/en/news/first-programme-glimpse-tv-drama-vision",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Produktion"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-02T08:49:48+01:00"
-  },
-  {
-   "id": "45d7d4e1b045",
-   "published": "2026-12-01",
-   "title": "Producenten Martin Sundland får Aamot-statyetten",
-   "summary": "Film & Kino gav sin högsta utmärkelse, Aamot-statyetten, till producenten Martin Sundland vid en branschträff på Saga kino i Oslo. Juryn lyfte fram hans två decennier på Fantefilm, från genombrottet Fritt vilt 2006 och framåt.",
-   "url": "https://rushprint.no/2026/12/aamot-statuetten-til-martin-sundland/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-02T07:30:00+01:00"
-  },
-  {
-   "id": "980b7bf4fc5a",
-   "published": "2026-12-01",
-   "title": "Haugesundfestivalen kritiserar Norsk filminstitutt för beslutet om Amandaprisen",
-   "summary": "Styrelsen för Den norske filmfestivalen säger sig djupt besviken på att Norsk filminstitutt drar in 3 000 000 NOK till Amandaprisen och stödjer ett nytt pris i Oslo. Styrelsen lovar att Amandaprisen delas ut 2027 och söker nu pengar.",
-   "url": "https://rushprint.no/2026/12/__trashed-7/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Politik & policy",
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-02T07:30:00+01:00"
-  },
-  {
-   "id": "d52951dfb529",
-   "published": "2026-12-01",
-   "title": "Østnorsk Filmsenter stöder tre produktioner i årets tredje runda",
-   "summary": "Østnorsk Filmsenter ger 1 400 000 NOK i produktionsstöd till tre projekt, bland dem dokumentärserien Siste år sammen, samt 1 150 000 NOK till sju dokumentärer och 850 000 NOK till fyra spel i utvecklingsstöd.",
-   "url": "https://www.ostnorskfilm.no/tildelinger-2026-3/",
-   "source": "Østnorsk Filmsenter",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Produktion",
-    "Utveckling"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-02T07:30:00+01:00"
   }
  ]
 }
