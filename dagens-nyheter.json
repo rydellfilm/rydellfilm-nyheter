@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-04T12:08:11+01:00",
+ "generatedAt": "2026-12-04T15:07:59+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "80ea8f931c9e",
+   "published": "2026-12-04",
+   "title": "Filmfotografen Jörgen Persson har dött, 90 år gammal",
+   "summary": "Svenska Filminstitutet meddelar att Jörgen Persson har dött. Han fotade Elvira Madigan, Ådalen 31, Mitt liv som hund och Pelle Erövraren och arbetade i nästan femtio år med regissörer som Bo Widerberg, Lasse Hallström och Bille August.",
+   "url": "https://en.pressroom.filminstitutet.se/pressreleases/legendary-swedish-cinematographer-joergen-persson-dies-at-90-3485779",
+   "source": "Svenska Filminstitutet",
+   "country": "SE",
+   "topics": [
+    "Personal & tillsättningar"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-04T13:49:15+00:00"
+  },
   {
    "id": "34b04da52b1a",
    "published": "2026-12-04",
@@ -31,6 +45,21 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-04T11:52:00+01:00"
+  },
+  {
+   "id": "981ba2a176d1",
+   "published": "2026-12-03",
+   "title": "SF Studios distribuerar Embla Åsleins debutfilm Hekt i Norden",
+   "summary": "SF Studios distribuerar det norska ungdomsdramat Hekt, regisserat av Embla Åslein och producerat av Marte Hansen på Fenomen Studios. Inspelningen i Oslo är klar och filmen har biopremiär i Norge 19 februari 2027.",
+   "url": "https://press-international.sfstudios.se/post/sf-studios-to-distribute-hooked-embla-aslein-s-feature-debut",
+   "source": "SF Studios",
+   "country": "NO",
+   "topics": [
+    "Distribution",
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-04T13:49:15+00:00"
   },
   {
    "id": "4231b01e0d9b",
@@ -413,35 +442,6 @@
     "Politik & policy"
    ],
    "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "eb2f68b42dd1",
-   "published": "2026-12-02",
-   "title": "Sjutton isländska filmskapare får konstnärslön för 2027",
-   "summary": "Islands lönefond för filmupphovspersoner delar ut 112 månadslöner till 17 filmskapare för 2027, bland dem Hlynur Pálmason och Ása Helga Hjörleifsdóttir med tolv månader var. Fonden fick 105 ansökningar om 823 månader. Månadslönen var 580 000 ISK 2026.",
-   "url": "https://klapptre.is/2026/12/02/thau-fa-uthlutad-ur-launasjodi-kvikmyndahofunda-2027/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Finansiering",
-    "Utveckling"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "f2e67f4006b9",
-   "published": "2026-12-02",
-   "title": "AMC köper NRK-serien Henki till Spanien och Portugal",
-   "summary": "AMC Southern Europe har köpt den norska dramaserien Henki till sina kanaler i Spanien och Portugal. Affären blev klar under Content London, och serien har premiär i NRK under 2027.",
-   "url": "https://www.c21media.net/news/nrks-henki-adds-amc-southern-europe-nets-ahead-of-norwegian-debut",
-   "source": "C21Media",
-   "country": "NO",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Serie",
    "addedAt": "2026-12-03T07:20:00+01:00"
   }
  ]
