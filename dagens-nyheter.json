@@ -1,7 +1,113 @@
 {
- "generatedAt": "2026-12-04T15:07:59+01:00",
+ "generatedAt": "2026-12-05T07:08:23+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "2e209a95976d",
+   "published": "2026-12-04",
+   "title": "TV 2 Danmarks vd Anne Engdal Stig Christensen lämnar kanalen",
+   "summary": "Anne Engdal Stig Christensen avgår som vd för TV 2 Danmark efter skandalen kring programmet Alle elsker Rasmus. Ekonomidirektören Jakob Fink blir tillförordnad vd och styrelsen söker en permanent efterträdare.",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15330964/anne-engdal-stig-christensen-stopper-pa-tv-2?publisherId=2298764&lang=da",
+   "source": "TV 2 Danmark (Via Ritzau)",
+   "country": "DK",
+   "topics": [
+    "Personal & tillsättningar"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "5293523492dd",
+   "published": "2026-12-04",
+   "title": "Finska krigsfilmen Lapplandskriget får svensk biopremiär i januari",
+   "summary": "Aku Louhimies storsatsning Lapplandskriget, med en budget på över 5 miljoner euro, har svensk biopremiär 8 januari 2027. Volker Bruch, Peter Franzén, Sannah Nedergård och Luukas Niskanen spelar huvudrollerna.",
+   "url": "https://moviezine.se/nyheter/lapplandskriget-sverigepremiar-krigsfilm",
+   "source": "Moviezine",
+   "country": "FI",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "549fbe377011",
+   "published": "2026-12-04",
+   "title": "Jönssonligan & Wall Enberg går upp på svenska biografer",
+   "summary": "Eddie Åhgrens Jönssonligan & Wall Enberg har biopremiär 4 december. FLX producerar med Rebecka Lafrenz och Anna Anthony som producenter, SF Studios, Film Stockholm och Film i Väst samproducerar, Svenska Filminstitutet har gett produktionsstöd och SF Studios distribuerar.",
+   "url": "https://filmstockholm.se/2026/12/04/biopremiar-for-jonssonligan-wall-enberg-film-stockholm-samproducent",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Distribution",
+    "Samproduktion",
+    "Finansiering"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "b67d2a0fab22",
+   "published": "2026-12-04",
+   "title": "Niels Paarup-Petersen blir ny kultur- och demokratiminister",
+   "summary": "Centerpartisten Niels Paarup-Petersen tar över kulturdepartementet efter Parisa Liljestrand (M) i Ulf Kristerssons nya regering. Han saknar bakgrund i kultursektorn och tar över efter en filmpolitik från juni 2026 som varken gav strömningsskatt, ny filmfond på 300 miljoner kronor eller sänkt biomoms.",
+   "url": "https://svt.se/kultur/nils-parup-petersen-c-blir-ny-kulturminister",
+   "source": "SVT Kultur",
+   "country": "SE",
+   "topics": [
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "c0cf47bad35a",
+   "published": "2026-12-04",
+   "title": "Finlands filmstiftelse inför standardiserad avsiktsförklaring för manusstipendier 2027",
+   "summary": "Från början av 2027 godtar Finlands filmstiftelse inte längre fritt formulerade producentbrev i ansökningar om manusstipendier. En standardiserad LOI-blankett ersätter dem, och i fiktionsansökningar beaktas bara den som frivillig bilaga.",
+   "url": "https://www.ses.fi/ajankohtaista/muistutus-kasikirjoitusapurahojen-hakemusliitteiden-uudistus-vuoden-2027-alusta-voimaan/",
+   "source": "Finlands filmstiftelse",
+   "country": "FI",
+   "topics": [
+    "Finansiering",
+    "Utveckling",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "e5acbf52a09f",
+   "published": "2026-12-04",
+   "title": "Östnorsk filmsenter delar ut årets sista stöd",
+   "summary": "Østnorsk filmsenter ger bland annat 600 000 NOK i produktionsstöd till dokumentärserien Siste år sammen och 600 000 NOK till kortfilmen LAN. Danseopprøret och Herfra får vardera 200 000 NOK i utvecklingsstöd.",
+   "url": "https://rushprint.no/2026/12/ostnorsk-filmsenter-med-arets-siste-tildelingsrunde",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Finansiering",
+    "Utveckling",
+    "Produktion"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "e6c3e4e9d590",
+   "published": "2026-12-04",
+   "title": "Danska branschen utvärderar första året med produktionsrabatten",
+   "summary": "Producentforeningen samlade Slots- og Kulturstyrelsen och Det Danske Filminstitut den 2 december. Under första året sökte 53 sökande sammanlagt 268,4 miljoner DKK ur en ram på 127 miljoner DKK, och föreningen vill på sikt ha en automatisk rabatt.",
+   "url": "https://www.producentforeningen.dk/aktuelt/produktionsrabatten-branchen-goer-status-efter-det-foerste-aar",
+   "source": "Producentforeningen",
+   "country": "DK",
+   "topics": [
+    "Produktionsincitament",
+    "Politik & policy",
+    "Finansiering"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
   {
    "id": "80ea8f931c9e",
    "published": "2026-12-04",
@@ -45,6 +151,67 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-04T11:52:00+01:00"
+  },
+  {
+   "id": "0d58723785ca",
+   "published": "2026-12-03",
+   "title": "DR och Yle presenterade sina dramabehov på Content London",
+   "summary": "På Content London berättade danska DR att kanalen söker partner för en originalserie i romantisk komedi. Finska Yle letar efter en spänningsserie som utspelar sig i en småstad.",
+   "url": "https://www.c21media.net/news/denmarks-dr-finlands-yle-reveal-programming-needs-at-content-london/",
+   "source": "C21Media",
+   "country": "NORDEN",
+   "topics": [
+    "Utveckling",
+    "Samproduktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "5c20bf1f457e",
+   "published": "2026-12-03",
+   "title": "Tolv norska filmer får stöd för internationell distribution",
+   "summary": "Norsk filminstitutt fördelar 4 085 300 NOK till tolv filmer i årets sista omgång för internationell distribution. Julenissens verksted lanseras i 13 länder, och ViQueens, Árru och Lave forventninger får vardera mellan 385 000 och 600 000 NOK.",
+   "url": "https://www.nfi.no/nyheter/tilskudd-til-internasjonal-distribusjon-av-norsk-film-4",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Distribution",
+    "Finansiering"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "81de1691bd7b",
+   "published": "2026-12-03",
+   "title": "Familjekomedin Trehytta får regionalt produktionsstöd i Lillehammer",
+   "summary": "Filmbin får 150 000 NOK i produktionsstöd för barnfilmen Trehytta, som ska spelas in i Gudbrandsdalen och Lillehammerregionen 2027. Komorebi Studio får 50 000 NOK från Lillehammer kommun för dokumentärserien Beredskapshagen.",
+   "url": "https://filminvest.no/2026/12/tilskudd-til-lillehammer-prosjekt",
+   "source": "Filminvest",
+   "country": "NO",
+   "topics": [
+    "Finansiering",
+    "Produktion",
+    "Utveckling"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-05T07:30:00+01:00"
+  },
+  {
+   "id": "dcd895aba32a",
+   "published": "2026-12-03",
+   "title": "Vestnorsk filmsenter skickar två producenter till CPH:DOX",
+   "summary": "Vestnorsk filmsenter erbjuder två platser i en norsk delegation på åtta dokumentärproducenter till CPH:DOX i Köpenhamn 15 till 18 mars 2027. Sista ansökningsdag är 13 december 2026 klockan 12.00 via RegPortal.",
+   "url": "https://vestnorskfilm.no/nyheter/delegasjon-til-cphdox-2027",
+   "source": "Vestnorsk filmsenter",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser",
+    "Utveckling"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-05T07:30:00+01:00"
   },
   {
    "id": "981ba2a176d1",
@@ -279,170 +446,6 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-03T17:48:50+01:00"
-  },
-  {
-   "id": "ef4394028043",
-   "published": "2026-12-02",
-   "title": "Svenska Filminstitutet söker två svenska filmer till Five Nordics i Berlin",
-   "summary": "Svenska Filminstitutet tar emot ansökningar till Five Nordics, där tio nordiska långfilmer i slutskede visas för branschgäster på European Film Market under Berlinale 2027. Två platser går till svenska filmer med produktionsstöd. Sista ansökningsdag är 9 december.",
-   "url": "https://www.mynewsdesk.com/se/svenska-filminstitutet/news/anmaelan-till-showcase-paa-european-film-market-2027-515577",
-   "source": "Svenska Filminstitutet",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-03T08:55:00+01:00"
-  },
-  {
-   "id": "0faf0340f6c6",
-   "published": "2026-12-02",
-   "title": "VGTV anställer tidigare nordiske Prime Video-chefen Andreas Bakka Hjertø",
-   "summary": "Andreas Bakka Hjertø blir chef för strategi och affärsutveckling på VGTV. Han ledde Prime Video i Norden i fem år och har tidigare varit programdirektör på Viaplay och programchef på Rubicon.",
-   "url": "https://www.kampanje.com/medier/vgtv-henter-tidligere-nordisk-prime-sjef/1046784",
-   "source": "Kampanje",
-   "country": "NO",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "212326c67d2c",
-   "published": "2026-12-02",
-   "title": "Producent av Oro jaska kräver handelsvillkor mellan NRK och producenter",
-   "summary": "Silje Burgin-Borch på Alfredfilm anser att NRK beställde samiska dramaserien Oro jaska men gjorde för lite för att nå publiken. Hon har lämnat ett remissvar till Stortinget med krav på handelsvillkor och marknadsföringsplikt för NRK.",
-   "url": "https://rushprint.no/2026/12/samfunnsoppdraget-er-ikke-oppfylt-bare-fordi-nrk-sier-det/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Politik & policy",
-    "Avtal & arbetsvillkor",
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "33bb6f35eb85",
-   "published": "2026-12-02",
-   "title": "Mubis grundare Efe Cakarel inleder Nordic Film Market 2027",
-   "summary": "Efe Cakarel, grundare och vd för Mubi, öppnar Nordic Film Market i Göteborg den 3 februari 2027 med ett scensamtal om konstnärlig vision, teknik och filmens framtid. Journalisten Wendy Mitchell leder samtalet.",
-   "url": "https://goteborgfilmfestival.se/en/news/efe-cakarel-open-nordic-film-market",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "376a762da1cb",
-   "published": "2026-12-02",
-   "title": "Transporter ger fortfarande störst utsläpp i danska filmproduktioner",
-   "summary": "På Green Production Summit 1 december visade Green Producers Club ny data där danska produktioners genomsnittliga utsläpp sjunkit. Transporter är fortfarande största posten. Netflix berättade att bolaget anslutit sig till Nordic Ecological Standard.",
-   "url": "https://producentforeningen.dk/aktuelt/green-production-summit-2026",
-   "source": "Producentforeningen",
-   "country": "DK",
-   "topics": [
-    "Produktion",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "4c29999d44b0",
-   "published": "2026-12-02",
-   "title": "Scen & Film sprider enkät om alkohol och droger i kulturlivet",
-   "summary": "Nykterhetsrörelsens Bildningsverksamhet undersöker hur alkohol och andra droger påverkar arbetsmiljö, hälsa och villkor bland kulturskapare. Scen & Film uppmanar medlemmarna att svara anonymt på enkäten.",
-   "url": "https://scenochfilm.se/enkat-om-kulturskapares-arbetsmiljo/",
-   "source": "Scen & Film",
-   "country": "SE",
-   "topics": [
-    "Avtal & arbetsvillkor"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "aa16ddb50a96",
-   "published": "2026-12-02",
-   "title": "De två första Dogma 25-filmerna visas för branschen i Göteborg",
-   "summary": "Isabella Eklöfs Mr. Nawashi och Jesper Justs debut Incidents of Intimacy från Zentropa presenteras som pågående arbeten på Nordic Film Market 2027. Regissörer och producenter berättar också om Dogma 25-rörelsens nästa steg.",
-   "url": "https://goteborgfilmfestival.se/en/news/dogma-25",
-   "source": "Göteborg Film Festival",
-   "country": "DK",
-   "topics": [
-    "Festivaler & priser",
-    "Produktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "aaef59aa681d",
-   "published": "2026-12-02",
-   "title": "Bergen Kino vinner två priser vid biografbranschens julfest i Oslo",
-   "summary": "Bergen Kino fick priset för årets marknadsaktiviteter och teknik- och designpriset på Gamle Logen. Lillehammer kino vann priset för sociala medier och Odeon Kino Stavanger fick ungdomspriset 2026.",
-   "url": "https://kino.no/bergen-lillehammer-og-stavanger-vant-prisene-under-bransjens-julebord/",
-   "source": "Film & Kino",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "acefda3eee1e",
-   "published": "2026-12-02",
-   "title": "Danska serieproducenter knöt kontakter på seriefestival i spanska Cádiz",
-   "summary": "Producentforeningen besökte South International Series Festival i Cádiz med representanter för Made by Us, SF Studios, Nordisk Film och Uma Film. De deltog i en panel om samproduktion och möten med spanska producenter. Nästa upplaga hålls 30 april till 5 maj 2027.",
-   "url": "https://producentforeningen.dk/aktuelt/danske-serieproducenter-i-fokus-paa-ny-festival-i-spanien",
-   "source": "Producentforeningen",
-   "country": "DK",
-   "topics": [
-    "Samproduktion",
-    "Festivaler & priser"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "c301fe4355dc",
-   "published": "2026-12-02",
-   "title": "Ulla-Lena Lundbergs roman Is blir spelfilm inspelad på Kökar",
-   "summary": "Storm Inc. har säkrat en option på filmrätten till Finlandiaprisvinnande Is. Antti J. Jokinen regisserar och skriver manus med Marko Leino. Ålands landskapsregering ger runt 54 000 EUR i utvecklingsstöd, halva utvecklingsbudgeten.",
-   "url": "https://alandsradio.ax/nyheter/ulla-lena-lundbergs-is-blir-film-inspelning-planeras-pa-kokar",
-   "source": "Ålands Radio",
-   "country": "FI",
-   "topics": [
-    "Utveckling",
-    "Finansiering"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-03T07:20:00+01:00"
-  },
-  {
-   "id": "d55ef1321cc5",
-   "published": "2026-12-02",
-   "title": "Danska producenter väntar ny medieuppgörelse före jul",
-   "summary": "Producentforeningen förhandlar med flera yrkesgrupper inom dokumentär, reklamfilm och tv. Förhandlingarna om en ny medieuppgörelse som rör DR och TV 2 väntas bli klara före jul, och en ny filmuppgörelse följer 2027.",
-   "url": "https://producentforeningen.dk/aktuelt/et-aar-med-mange-forhandlinger-og-en-faelles-opgave",
-   "source": "Producentforeningen",
-   "country": "DK",
-   "topics": [
-    "Avtal & arbetsvillkor",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-03T07:20:00+01:00"
   }
  ]
 }
