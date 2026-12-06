@@ -1,7 +1,66 @@
 {
- "generatedAt": "2026-12-05T07:08:23+01:00",
+ "generatedAt": "2026-12-06T07:08:33+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "34d6da1dbff6",
+   "published": "2026-12-04",
+   "title": "Anna Croneman vill lyfta filmfrågorna med nya kulturministern",
+   "summary": "Svenska Filminstitutets vd Anna Croneman vill träffa kulturminister Niels Paarup-Petersen om mer svensk film i hela landet, mer pengar i systemet och filmutredningens förslag om kulturmoms på biobiljetter. Tarik Saleh säger sig vara försiktigt optimistisk.",
+   "url": "https://www.tv4.se/artikel/7h55nadgHejBcw2G1yfXYs/stjaernregissoeren-optimistisk-paarup-petersen-kommer-fajtas",
+   "source": "TV4",
+   "country": "SE",
+   "topics": [
+    "Politik & policy",
+    "Finansiering"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-06T07:20:00+01:00"
+  },
+  {
+   "id": "61c0f99eab70",
+   "published": "2026-12-04",
+   "title": "Uthaug, Wirkola och Sørhaug samtalar om internationella karriärer på Oslodag",
+   "summary": "Norsk filminstitutt samlar Roar Uthaug, Tommy Wirkola och Eva Sørhaug på Cinemateket i Oslo den 10 december. Samtalet bygger på analytikern Stephen Follows nya studie av norska regissörers internationella karriärer; även Funcom och Qvisten Animation medverkar.",
+   "url": "https://www.nfi.no/nyheter/fagdag-internasjonal-posisjonering-for-spill-film-og-tv-fra-dune-og-mummitrollet-til-hollywood",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Distribution",
+    "Utveckling"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-06T07:20:00+01:00"
+  },
+  {
+   "id": "6f679d2ef623",
+   "published": "2026-12-04",
+   "title": "Thomas Vinterbergs Netflixserie Kennedy har premiär den 25 mars 2027",
+   "summary": "Netflix visar dramaserien Kennedy om familjen Kennedy från 1930-talet med premiär den 25 mars 2027. Thomas Vinterberg regisserar de två första avsnitten, Sam Shaw har skapat serien och Michael Fassbender spelar Joe Kennedy Sr.",
+   "url": "https://soundvenue.com/film/2026/12/thomas-vinterbergs-store-kennedy-serie-har-premieredato-paa-plads-se-foerste-forsmag-707937",
+   "source": "Soundvenue",
+   "country": "DK",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-06T07:20:00+01:00"
+  },
+  {
+   "id": "c907c9e36a28",
+   "published": "2026-12-04",
+   "title": "Peter Haber har bestämt när han slutar spela Martin Beck",
+   "summary": "Peter Haber, 73 år, har bestämt när han lämnar rollen som Martin Beck efter nästan 30 år men vill ännu inte säga när. Den 56:e Beckfilmen är redan inspelad och väntas ha premiär 2027.",
+   "url": "https://www.svt.se/nyheter/video/80605bcf4947724f-peter-haber-har-bestamt-sig-for-att-sluta-spela-martin-beck/8ffi21",
+   "source": "SVT",
+   "country": "SE",
+   "topics": [
+    "Produktion",
+    "Personal & tillsättningar"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-06T07:20:00+01:00"
+  },
   {
    "id": "2e209a95976d",
    "published": "2026-12-04",
@@ -387,65 +446,6 @@
    ],
    "format": "Serie",
    "addedAt": "2026-12-03T11:55:00+01:00"
-  },
-  {
-   "id": "1a2ea201e86f",
-   "published": "2026-12-02",
-   "title": "Norsk filminstitutt söker producenter till Nordic Opportunity Week 2027 i Los Angeles",
-   "summary": "Erfarna norska producenter med film- eller serieprojekt med internationell potential kan söka till möten med amerikanska agenturer i Los Angeles 13 till 18 mars 2027. Sista ansökningsdag är 7 januari 2027, och Norsk filminstitutt ger resebidrag.",
-   "url": "https://www.nfi.no/nyheter/utlysning-nordic-opportunity-week-2027",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Utveckling",
-    "Samproduktion",
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "85aef822fc1e",
-   "published": "2026-12-02",
-   "title": "Monolit Film blir medlem i danska Producentforeningen",
-   "summary": "Producenterna Pernille Tornøe och Victor Cunha, som grundade Monolit Film 2019 direkt efter filmskolan, går med i Producentforeningen och vill nu påverka villkoren för hela branschen.",
-   "url": "https://producentforeningen.dk/aktuelt/hvordan-skal-nye-talenter-opbygge-en-track-record-hvis-de-ikke-faar-chancen",
-   "source": "Producentforeningen",
-   "country": "DK",
-   "topics": [
-    "Produktion"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "cccb38172d84",
-   "published": "2026-12-02",
-   "title": "TV 2 flyttar dramaserien Margrethe till våren 2027",
-   "summary": "TV 2 skjuter upp premiären av den stora dramaserien om drottning Margrethe II, planerad till 27 december 2026, till våren 2027. Serien bygger på en idé av Søren Sveistrup med Nikolaj Lie Kaas som Frederik IX.",
-   "url": "https://soundvenue.com/film/2026/12/tv-2-udskyder-kaempe-kongehus-serie-efter-stormvejr-707500",
-   "source": "Soundvenue",
-   "country": "DK",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "304990103941",
-   "published": "2026-12-02",
-   "title": "Kim Ekberg berättar om sin svartvita 16 mm-film Doggerland",
-   "summary": "Göteborg Film Festival intervjuar den oberoende regissören Kim Ekberg om Doggerland, en experimentell långfilm som han spelade in på 16 mm film i Norrköping med ett team på fyra personer.",
-   "url": "https://goteborgfilmfestival.se/en/news/kim-ekberg-om-doggerland-en",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Produktion",
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-03T17:48:50+01:00"
   }
  ]
 }
