@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-07T09:08:55+01:00",
+ "generatedAt": "2026-12-07T18:07:59+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "346f20800602",
+   "published": "2026-12-07",
+   "title": "Guldbaggens nomineringar presenteras på Filmhuset den 15 december",
+   "summary": "Juryordföranden Jonas Pedersen Hardebrant presenterar nomineringarna i Bio Victor på Filmhuset 15 december klockan 10.00. 53 långfilmer och 21 kortfilmer kan nomineras, och galan hålls på Cirkus 25 januari 2027.",
+   "url": "https://www.mynewsdesk.com/se/svenska-filminstitutet/pressreleases/pressinbjudan-2026-aars-guldbaggenomineringar-presenteras-15-december-3485454",
+   "source": "Svenska Filminstitutet",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-07T17:49:05+01:00"
+  },
   {
    "id": "76b1584bd35b",
    "published": "2026-12-06",
@@ -429,21 +443,6 @@
    ],
    "format": "Dokumentär",
    "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "a82f770ace4c",
-   "published": "2026-12-03",
-   "title": "Amanda Kernell berättar om prisade Gör hjärtat hårt inför Tromsø",
-   "summary": "Amanda Kernells tredje långfilm Gör hjärtat hårt, inspelad på nordsamiska och producerad av Eva Åkergren för Nordisk Film Production, har vunnit priser i Toronto, San Sebastián och Lübeck. Filmen öppnar Tromsø Internasjonale Filmfestival 18 januari.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/nordic-film-talks-amanda-kernell",
-   "source": "Nordisk Film & TV Fond",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-03T11:55:00+01:00"
   }
  ]
 }
