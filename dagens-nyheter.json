@@ -1,7 +1,36 @@
 {
- "generatedAt": "2026-12-06T07:08:33+01:00",
+ "generatedAt": "2026-12-07T07:08:46+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "76b1584bd35b",
+   "published": "2026-12-06",
+   "title": "Fredrikstad kinos chef Jørgen Søderberg Jansen får Sølvspolen",
+   "summary": "Norske kinosjefers forbund ger sitt hederspris Sølvspolen till Jørgen Søderberg Jansen, som går i pension efter 19 år som chef för Fredrikstad kino. Under hans ledning utsågs Fredrikstad kino till Årets kino 15 gånger.",
+   "url": "https://kino.no/jorgen-soderberg-jansen-tildelt-solvspolen/",
+   "source": "Film & Kino",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-07T07:15:00+01:00"
+  },
+  {
+   "id": "deaa4981f460",
+   "published": "2026-12-06",
+   "title": "Finländska regissören Kaija Juurikkala har dött 67 år gammal",
+   "summary": "Den finländska regissören Kaija Juurikkala dog den 3 december i Mikkeli, 67 år gammal. Hon gjorde bland annat filmerna Rosa Was Here, Kyytiä Moosekselle och Valo samt tv-serien Laura.",
+   "url": "https://www.episodi.fi/uutiset/il-rosa-was-here-elokuvan-ohjaaja-kaija-juurikkala-on-kuollut-teki-elokuvia-nuorten-ehdoilla/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Personal & tillsättningar"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-07T07:15:00+01:00"
+  },
   {
    "id": "34d6da1dbff6",
    "published": "2026-12-04",
@@ -414,37 +443,6 @@
     "Distribution"
    ],
    "format": "Bransch",
-   "addedAt": "2026-12-03T11:55:00+01:00"
-  },
-  {
-   "id": "b666e80075fc",
-   "published": "2026-12-03",
-   "title": "Danska Filmskolan samlade branschen kring etik för medverkande i dokumentärer",
-   "summary": "Danska Filmskolan höll 30 november ett seminarium om omsorg för medverkande i dokumentärfilm, byggt på Jesper Dalgaards forskningsprojekt. Talare från Screen Trust och Det Danske Filminstitut deltog, och det saknas i dag särskild finansiering för omsorgsplaner.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/participant-ethics-in-documentary-filmmaking",
-   "source": "Nordisk Film & TV Fond",
-   "country": "DK",
-   "topics": [
-    "Avtal & arbetsvillkor",
-    "Politik & policy"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-03T11:55:00+01:00"
-  },
-  {
-   "id": "e40e269b1b88",
-   "published": "2026-12-03",
-   "title": "Nordiska dramachefer om vilka serier som säljer utomlands",
-   "summary": "Sveriges Televisions dramachef Johanna Gårdare säger att budgetarna nådde toppen 2024 och sedan har sjunkit, trots ett av de bästa publikåren. Isländska ACT4 kallar landets skatteincitament på 35 procent avgörande men behöver ändå internationella partner.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/what-nordic-drama-travels-in-times-of-intense-competition",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Distribution",
-    "Finansiering",
-    "Produktionsincitament"
-   ],
-   "format": "Serie",
    "addedAt": "2026-12-03T11:55:00+01:00"
   }
  ]
