@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T07:08:46+01:00",
+ "generatedAt": "2026-12-07T09:08:55+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
   {
@@ -30,6 +30,20 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-07T07:15:00+01:00"
+  },
+  {
+   "id": "4a3fe6ee0485",
+   "published": "2026-12-04",
+   "title": "Elsinore med Andrew Scott smyginviger Göteborg Film Festival",
+   "summary": "Göteborg Film Festival visar Simon Stones brittiska film Elsinore som smyginvigning den 28 januari på Biograf Draken. Andrew Scott spelar skådespelaren Ian Charleson som tar sig an Hamlet på National Theatre 1989, och Olivia Colman spelar hans läkare.",
+   "url": "https://goteborgfilmfestival.se/en/news/smyginvigningsfilm-elsinore-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-07T08:50:00+01:00"
   },
   {
    "id": "34d6da1dbff6",
@@ -429,20 +443,6 @@
     "Samproduktion"
    ],
    "format": "Film",
-   "addedAt": "2026-12-03T11:55:00+01:00"
-  },
-  {
-   "id": "af64328b84c5",
-   "published": "2026-12-03",
-   "title": "Nordiska biografer lockar publik men kämpar med gammal teknik",
-   "summary": "Svenska biografer sålde 9,8 miljoner biljetter 2025 mot i snitt 16,4 miljoner per år 2017 till 2019, enligt Nordisk Film & TV Fonds rapport från Europa Cinemas konferens i Barcelona. Cineville startade 30 november på tolv danska biografer.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/europa-cinema-network-in-barcelona-nordic-cinemas-win-audiences-but-face-ageing-technology",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Bransch",
    "addedAt": "2026-12-03T11:55:00+01:00"
   }
  ]
