@@ -1,7 +1,52 @@
 {
- "generatedAt": "2026-12-08T15:07:52+01:00",
+ "generatedAt": "2026-12-08T18:08:02+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "2d9c8cae6c69",
+   "published": "2026-12-08",
+   "title": "Finsk-fransk dokumentär om Aki Kaurismäkis filmer visas på Yle Teema",
+   "summary": "Making Movies och franska Les Films d'Ici har samproducerat A niin kuin Aki, Marie-Ève de Graves dokumentär om Aki Kaurismäkis filmer. Arte, CNC, Finlands filmstiftelse, AVEK och Yle finansierar, och filmen har tv-premiär på Yle Teema i januari 2027.",
+   "url": "https://www.sttinfo.fi/tiedote/72569745/making-movies-yhteistuotti-dokumentin-aki-kaurismaen-elokuvista?publisherId=69821855&lang=fi",
+   "source": "STT Info / Making Movies",
+   "country": "FI",
+   "topics": [
+    "Samproduktion",
+    "Finansiering",
+    "Distribution"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-08T17:45:00+01:00"
+  },
+  {
+   "id": "7136397668e3",
+   "published": "2026-12-08",
+   "title": "Kvinde ukendt utan Golden Globe-nominering medan Fjord får fyra",
+   "summary": "May el-Toukhys Guldlejonvinnare Kvinde ukendt fick ingen Golden Globe-nominering. Cristian Mungius Fjord, samproducerad av danska Snowglobe med stöd från Det Danske Filminstitut, fick fyra nomineringar, bland annat för Renate Reinsve. Galan hålls 10 januari 2027.",
+   "url": "https://www.ekkofilm.dk/artikler/golden-globes-forbigar-kvinde-ukendt/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-08T15:35:00+01:00"
+  },
+  {
+   "id": "b799bbb84f2d",
+   "published": "2026-12-08",
+   "title": "Finlands filmstiftelse skärper reglerna för stöd till kulturexport",
+   "summary": "Från 1 januari 2027 måste Finlands filmstiftelse få ansökningar om rese- och marknadsföringsstöd senast fyra månader efter evenemanget, och projektstöd söks innan projektet startar. Stiftelsens internationella avdelning har också en enkät öppen till 3 januari 2027.",
+   "url": "https://www.ses.fi/ajankohtaista/kansainvalinen-osasto-tiedottaa-asiakaskysely-muutoksia-tukiin/",
+   "source": "Finlands filmstiftelse",
+   "country": "FI",
+   "topics": [
+    "Finansiering",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T15:35:00+01:00"
+  },
   {
    "id": "e8885d7a5790",
    "published": "2026-12-08",
@@ -32,6 +77,36 @@
    ],
    "format": "Serie",
    "addedAt": "2026-12-08T11:48:32+01:00"
+  },
+  {
+   "id": "245fe9384f14",
+   "published": "2026-12-07",
+   "title": "Fem Golden Globe-nomineringar för Film i Västs samproduktioner",
+   "summary": "Film i Väst har samproducerat Cristian Mungius Fjord, som får fyra nomineringar, bland annat för bästa drama och för Renate Reinsve, och Marie Kreutzers Gentle Monster, som får en nominering för Léa Seydoux. Vinnarna utses vid galan den 10 januari 2027.",
+   "url": "https://filmivast.se/nyheter-press/nyheter/nomineringar-till-samproduktioner-till-golden-globes",
+   "source": "Film i Väst",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-08T15:35:00+01:00"
+  },
+  {
+   "id": "3219f93aeb39",
+   "published": "2026-12-07",
+   "title": "YouTube når fler tittare än gratiskanalerna i Europas största marknader",
+   "summary": "Rushprint återger en mätning från Ampere Analysis: 75 procent av internetanvändarna i Storbritannien, Frankrike, Tyskland, Spanien och Italien använder YouTube, mot 72 procent för lokala gratiskanaler. Netflix EMEA-chef Larry Tanz vill att YouTube ska regleras som tv-kanaler och strömningstjänster.",
+   "url": "https://rushprint.no/2026/12/youtube-seing-overgar-de-storste-kringkasterne",
+   "source": "Rushprint",
+   "country": "NORDEN",
+   "topics": [
+    "Distribution",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T15:35:00+01:00"
   },
   {
    "id": "c013c32090c4",
@@ -367,82 +442,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "c0cf47bad35a",
-   "published": "2026-12-04",
-   "title": "Finlands filmstiftelse inför standardiserad avsiktsförklaring för manusstipendier 2027",
-   "summary": "Från början av 2027 godtar Finlands filmstiftelse inte längre fritt formulerade producentbrev i ansökningar om manusstipendier. En standardiserad LOI-blankett ersätter dem, och i fiktionsansökningar beaktas bara den som frivillig bilaga.",
-   "url": "https://www.ses.fi/ajankohtaista/muistutus-kasikirjoitusapurahojen-hakemusliitteiden-uudistus-vuoden-2027-alusta-voimaan/",
-   "source": "Finlands filmstiftelse",
-   "country": "FI",
-   "topics": [
-    "Finansiering",
-    "Utveckling",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "e5acbf52a09f",
-   "published": "2026-12-04",
-   "title": "Östnorsk filmsenter delar ut årets sista stöd",
-   "summary": "Østnorsk filmsenter ger bland annat 600 000 NOK i produktionsstöd till dokumentärserien Siste år sammen och 600 000 NOK till kortfilmen LAN. Danseopprøret och Herfra får vardera 200 000 NOK i utvecklingsstöd.",
-   "url": "https://rushprint.no/2026/12/ostnorsk-filmsenter-med-arets-siste-tildelingsrunde",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Utveckling",
-    "Produktion"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "e6c3e4e9d590",
-   "published": "2026-12-04",
-   "title": "Danska branschen utvärderar första året med produktionsrabatten",
-   "summary": "Producentforeningen samlade Slots- og Kulturstyrelsen och Det Danske Filminstitut den 2 december. Under första året sökte 53 sökande sammanlagt 268,4 miljoner DKK ur en ram på 127 miljoner DKK, och föreningen vill på sikt ha en automatisk rabatt.",
-   "url": "https://www.producentforeningen.dk/aktuelt/produktionsrabatten-branchen-goer-status-efter-det-foerste-aar",
-   "source": "Producentforeningen",
-   "country": "DK",
-   "topics": [
-    "Produktionsincitament",
-    "Politik & policy",
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "80ea8f931c9e",
-   "published": "2026-12-04",
-   "title": "Filmfotografen Jörgen Persson har dött, 90 år gammal",
-   "summary": "Svenska Filminstitutet meddelar att Jörgen Persson har dött. Han fotade Elvira Madigan, Ådalen 31, Mitt liv som hund och Pelle Erövraren och arbetade i nästan femtio år med regissörer som Bo Widerberg, Lasse Hallström och Bille August.",
-   "url": "https://en.pressroom.filminstitutet.se/pressreleases/legendary-swedish-cinematographer-joergen-persson-dies-at-90-3485779",
-   "source": "Svenska Filminstitutet",
-   "country": "SE",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-04T13:49:15+00:00"
-  },
-  {
-   "id": "34b04da52b1a",
-   "published": "2026-12-04",
-   "title": "Unga filmälskare kan söka till ungdomsjuryn på Göteborg Film Festival",
-   "summary": "Ungdomsjuryn för Youth Jury Dragon Award delar ut ett pris till en av filmerna i sektionen Voyage under festivalen 2027. Sista dag att söka är fredag 4 december klockan 23.59, berättar projektledaren Alva Stark.",
-   "url": "https://goteborgfilmfestival.se/en/news/alva-stark-om-youth-jury-dragon-award-en",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-04T11:52:00+01:00"
   }
  ]
 }
