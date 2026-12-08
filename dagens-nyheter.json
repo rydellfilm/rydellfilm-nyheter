@@ -1,7 +1,154 @@
 {
- "generatedAt": "2026-12-07T18:07:59+01:00",
+ "generatedAt": "2026-12-08T07:08:03+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "0d67cc3c0663",
+   "published": "2026-12-07",
+   "title": "Isländske producenten Ingvar Þórðarson får finska Lejonets orden",
+   "summary": "Finlands ambassadör Ville Cantell gav den 4 december Ingvar Þórðarson riddartecknet av första klass för hans arbete för relationerna mellan Island och Finland. Han har producerat över 50 verk, bland annat Tuntematon sotilas och Lapin sota.",
+   "url": "https://klapptre.is/2026/12/07/ingvar-thordarson-saemdur-finnsku-ljonsordunni/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "15753856871a",
+   "published": "2026-12-07",
+   "title": "Stortingsförslag vill behålla Amandapriset i Haugesund",
+   "summary": "Mímir Kristjánsson och Remi Sølvberg lämnar ett representantförslag om att Amandapriset ska förbli Norges nationella filmpris i Haugesund. Norsk filminstitutt har flyttat statsbidraget på 3 000 000 NOK till Festivalkontoret i Oslo, som ska skapa ett nytt nationellt pris.",
+   "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-069s/",
+   "source": "Stortinget",
+   "country": "NO",
+   "topics": [
+    "Politik & policy",
+    "Festivaler & priser",
+    "Finansiering"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "4457858a7107",
+   "published": "2026-12-07",
+   "title": "Fem filmer från sydöstra Sverige finns nu gratis via biblioteken",
+   "summary": "Filmregion Sydost lägger ut fem regionala filmer på bibliotekens strömningstjänst Cineasterna, bland dem Haiyu av Anna Klara Åhrén och Råfilm samt två verk från talangprogrammet Co-Lab Sydost. Den som har lånekort kan se dem utan kostnad.",
+   "url": "https://filmregionsydost.se/aktuellt/nya-regionala-filmer-pa-cineasterna/",
+   "source": "Filmregion Sydost",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "644e01ee7360",
+   "published": "2026-12-07",
+   "title": "ICEGUYS THE MOVIE når 28 492 besökare efter sex veckor",
+   "summary": "ICEGUYS THE MOVIE hade 894 besökare veckan 30 november till 6 december och 28 492 totalt, enligt FRISK. Dokumentären Fuglar og menn har 5 829 besökare efter tolv helger.",
+   "url": "https://klapptre.is/2026/12/07/iceguys-the-movie-med-um-28500-gesti-eftir-sex-vikur/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "8fa5f131015b",
+   "published": "2026-12-07",
+   "title": "Fackliga kvinnor i 26 länder ser att jämställdheten går bakåt",
+   "summary": "Scen & Film deltog när över 40 kvinnliga fackliga företrädare från 26 länder möttes i Bangkok den 30 november på UNI MEI:s första globala kvinnokonferens. De antog en resolution om växande lönegap, hot mot kvinnliga kulturarbetare och risker med AI.",
+   "url": "https://scenochfilm.se/fackliga-kvinnor-varnar-jamstalldheten-backar/",
+   "source": "Scen & Film",
+   "country": "SE",
+   "topics": [
+    "Avtal & arbetsvillkor"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "bd60026cb1e7",
+   "published": "2026-12-07",
+   "title": "Producent kritiserar Norsk filminstitutt i striden om Amandapriset",
+   "summary": "Jarle Bjørknes, filmproducent och politiker för Høyre, menar i Rushprint att Amandafallet visar att Norsk filminstitutt värderar nya förslag högre än etablerade kulturinstitutioner. Han anser att departementet inte kan lägga ansvaret på institutet.",
+   "url": "https://rushprint.no/2026/12/nar-nfi-mister-kulturen-av-syne/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Politik & policy",
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "cdaa4f350e90",
+   "published": "2026-12-07",
+   "title": "Scen & Film delar ut 30 stipendier till medverkande i Öppet arkiv",
+   "summary": "Scen & Film delar ut 30 stipendier på 20 000 SEK efter skatt till upphovspersoner och artister vars tv-program visades i SVT:s Öppet arkiv under 2025. Ansökan är öppen till 20 december 2026 och beslut kommer i mitten av februari 2027.",
+   "url": "https://scenochfilm.se/48294-2/",
+   "source": "Scen & Film",
+   "country": "SE",
+   "topics": [
+    "Finansiering"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "ce3d9651f022",
+   "published": "2026-12-07",
+   "title": "Finsk-japanska serien Tokio-Tampere har premiär på Nelonen och Ruutu+",
+   "summary": "Den finsk-japanska kriminalserien Tokio-Tampere i åtta avsnitt började sändas på Nelonen 7 december, med tre avsnitt på Ruutu+. Jasper Pääkkönen och Anne Watanabe spelar huvudrollerna, och Wowow visar serien i Japan.",
+   "url": "https://www.episodi.fi/uutiset/jasper-paakkonen-ja-anne-watanabe-jahtaavat-sarjamurhaajaa-odotettu-rikossarja-alkaa-tanaan/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Distribution",
+    "Samproduktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "d5f0ddcb9dba",
+   "published": "2026-12-07",
+   "title": "Det Danske Filminstitut ger 15 450 000 DKK till Rejseholdet-uppföljaren",
+   "summary": "Christoffer Boes uppföljare till Rejseholdet får 15 450 000 DKK i produktionsstöd ur Det Danske Filminstituts marknadsordning. Nordisk Film producerar och biopremiären är preliminärt satt till 3 februari 2028.",
+   "url": "https://www.ekkofilm.dk/artikler/christoffer-boe-far-stotte-til-rejseholdet-2/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Finansiering",
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
+  {
+   "id": "fba5058fd334",
+   "published": "2026-12-07",
+   "title": "Renate Reinsve nominerad till Golden Globe för Fjord",
+   "summary": "Renate Reinsve får en Golden Globe-nominering för sin roll i Cristian Mungius rumänsk-fransk-norska samproduktion Fjord. Filmen har fyra nomineringar, bland annat bästa film och bästa icke-engelskspråkiga film. Galan hålls 10 januari.",
+   "url": "https://rushprint.no/2026/12/renate-reinsve-nominert-til-en-golden-globe/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-08T07:05:00+01:00"
+  },
   {
    "id": "346f20800602",
    "published": "2026-12-07",
@@ -297,152 +444,6 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "81de1691bd7b",
-   "published": "2026-12-03",
-   "title": "Familjekomedin Trehytta får regionalt produktionsstöd i Lillehammer",
-   "summary": "Filmbin får 150 000 NOK i produktionsstöd för barnfilmen Trehytta, som ska spelas in i Gudbrandsdalen och Lillehammerregionen 2027. Komorebi Studio får 50 000 NOK från Lillehammer kommun för dokumentärserien Beredskapshagen.",
-   "url": "https://filminvest.no/2026/12/tilskudd-til-lillehammer-prosjekt",
-   "source": "Filminvest",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Produktion",
-    "Utveckling"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "dcd895aba32a",
-   "published": "2026-12-03",
-   "title": "Vestnorsk filmsenter skickar två producenter till CPH:DOX",
-   "summary": "Vestnorsk filmsenter erbjuder två platser i en norsk delegation på åtta dokumentärproducenter till CPH:DOX i Köpenhamn 15 till 18 mars 2027. Sista ansökningsdag är 13 december 2026 klockan 12.00 via RegPortal.",
-   "url": "https://vestnorskfilm.no/nyheter/delegasjon-til-cphdox-2027",
-   "source": "Vestnorsk filmsenter",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Utveckling"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "981ba2a176d1",
-   "published": "2026-12-03",
-   "title": "SF Studios distribuerar Embla Åsleins debutfilm Hekt i Norden",
-   "summary": "SF Studios distribuerar det norska ungdomsdramat Hekt, regisserat av Embla Åslein och producerat av Marte Hansen på Fenomen Studios. Inspelningen i Oslo är klar och filmen har biopremiär i Norge 19 februari 2027.",
-   "url": "https://press-international.sfstudios.se/post/sf-studios-to-distribute-hooked-embla-aslein-s-feature-debut",
-   "source": "SF Studios",
-   "country": "NO",
-   "topics": [
-    "Distribution",
-    "Produktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-04T13:49:15+00:00"
-  },
-  {
-   "id": "4231b01e0d9b",
-   "published": "2026-12-03",
-   "title": "Göteborg Film Festivals podd diskuterar publiken bortom tittarsiffror",
-   "summary": "I andra avsnittet av Nostradamus Talks: Culture on Screen samtalar Johanna Koljonen med Robert Franke och Rémi Tereszkiewicz om fandom, kreatörsekonomi och AI-baserad publikanalys. Serien görs med EFM Industry Insights och sista avsnittet kommer 10 december.",
-   "url": "https://goteborgfilmfestival.se/en/news/audiences-as-more-than-numbers",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-04T11:52:00+01:00"
-  },
-  {
-   "id": "2de80b4e8a4f",
-   "published": "2026-12-03",
-   "title": "Jarkko Lahti och Ilkka Villi leder rollistan i krigsfilmen Häyhä",
-   "summary": "Blankface Oy presenterar tolv skådespelare i Toni Kurkimäkis film om prickskytten Simo Häyhä, med Jarkko Lahti i titelrollen och Ilkka Villi som kompanichefen Aarne Juutilainen. Inspelningen sker januari till april 2027 i Norra Savolax.",
-   "url": "https://www.episodi.fi/uutiset/hayha-elokuvan-nayttelijat-julki-ilkka-villi-esittaa-marokon-kauhua/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Produktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "4f0c73656621",
-   "published": "2026-12-03",
-   "title": "Isländska Reykjavík Fusion gick lottlös vid C21 International Drama Awards",
-   "summary": "Den isländska miniserien Reykjavík Fusion, producerad av ACT4 för Síminn, vann inte i kategorin bästa miniserie vid C21 International Drama Awards i London den 3 december. Priset gick till Channel 4:s Tip Toe.",
-   "url": "https://www.c21media.net/news/apple-tv-picks-up-four-gongs-as-it-dominates-c21-drama-awards/",
-   "source": "C21Media",
-   "country": "IS",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "522dbe173565",
-   "published": "2026-12-03",
-   "title": "Filmfotografen Jörgen Persson är död, 90 år gammal",
-   "summary": "Jörgen Persson fotograferade sju filmer av Bo Widerberg, bland dem Elvira Madigan och En kärlekshistoria, och arbetade även med Roy Andersson, Lasse Hallström och Bille August. Hans familj bekräftade dödsfallet för TT den 3 december.",
-   "url": "https://www.svt.se/kultur/filmfotografen-jorgen-persson-ar-dod",
-   "source": "SVT Kultur",
-   "country": "SE",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "6e25bb6ac794",
-   "published": "2026-12-03",
-   "title": "Nya Jönssonligan får svalt mottagande inför biopremiären",
-   "summary": "Jönssonligan och Wall Enberg med Robert Gustafsson, Jonas Karlsson och Johan Rabaeus har biopremiär 4 december. Kritikerna i Dagens Nyheter, Sveriges Radio och MovieZine ger betyg mellan 1 och 2 av 5, Aftonbladet och Expressen ger 3.",
-   "url": "https://www.moviezine.se/nyheter/jonssonligan-wall-enberg-ljumna-recensioner",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "c01cf5dc4865",
-   "published": "2026-12-03",
-   "title": "Rekordstort program för Film fra Nord under Tromsø internasjonale filmfestival",
-   "summary": "Tromsø internasjonale filmfestival visar tolv långfilmer och tio kortfilmsprogram i Film fra Nord 18 till 24 januari 2027. Lars Vegas debutfilm Arne Goes to Space öppnar programmet, som även rymmer Heroinbyen och Árru av Elle Sofe Sara.",
-   "url": "https://www.tiff.no/nyheter/historisk-stort-film-fra-nord-program-under-tiff-2027",
-   "source": "Tromsø internasjonale filmfestival",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-04T07:10:00+01:00"
-  },
-  {
-   "id": "eab18f70a918",
-   "published": "2026-12-03",
-   "title": "Fem regionala filmcentrum skickar dokumentärproducenter till CPH:DOX 2027",
-   "summary": "Østnorsk, Vestnorsk, Sørnorsk och Midtnorsk filmsenter samt Filmkraft bjuder in åtta dokumentärproducenter till en norsk delegation på CPH:DOX i Köpenhamn 15 till 18 mars 2027. Centren betalar ackreditering, resa och boende. Sista ansökningsdag är 13 december 2026.",
-   "url": "https://www.ostnorskfilm.no/utlysning-delegasjon-for-produsenter-til-cphdox-2027",
-   "source": "Østnorsk Filmsenter",
-   "country": "NO",
-   "topics": [
-    "Utveckling",
-    "Festivaler & priser"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-04T07:10:00+01:00"
   }
  ]
 }
