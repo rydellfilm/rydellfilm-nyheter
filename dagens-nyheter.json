@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-08T07:08:03+01:00",
+ "generatedAt": "2026-12-08T09:07:57+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "c013c32090c4",
+   "published": "2026-12-07",
+   "title": "Sara-Vide Ericson visar affischen till Göteborg Film Festivals femtionde upplaga",
+   "summary": "Konstnären Sara-Vide Ericson avtäckte sin oljemålning som affisch för den femtionde Göteborg Film Festival inför fullsatt publik på Hagabion i Göteborg, där hon också signerade affischer tillsammans med konstnärliga ledaren Pia Lundberg.",
+   "url": "https://goteborgfilmfestival.se/en/news/succe-for-affischavtackning-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-08T08:49:15+01:00"
+  },
   {
    "id": "0d67cc3c0663",
    "published": "2026-12-07",
@@ -428,21 +442,6 @@
     "Samproduktion"
    ],
    "format": "Serie",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "5c20bf1f457e",
-   "published": "2026-12-03",
-   "title": "Tolv norska filmer får stöd för internationell distribution",
-   "summary": "Norsk filminstitutt fördelar 4 085 300 NOK till tolv filmer i årets sista omgång för internationell distribution. Julenissens verksted lanseras i 13 länder, och ViQueens, Árru och Lave forventninger får vardera mellan 385 000 och 600 000 NOK.",
-   "url": "https://www.nfi.no/nyheter/tilskudd-til-internasjonal-distribusjon-av-norsk-film-4",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Distribution",
-    "Finansiering"
-   ],
-   "format": "Film",
    "addedAt": "2026-12-05T07:30:00+01:00"
   }
  ]
