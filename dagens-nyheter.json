@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-09T12:07:52+01:00",
+ "generatedAt": "2026-12-09T18:08:03+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "dd32e7abfbe5",
+   "published": "2026-12-09",
+   "title": "Göteborg Film Festival visar fem filmer från fem decennier för 50 kronor",
+   "summary": "Inför den femtionde upplagan visar Göteborg Film Festival Chocolat, Cyclo, The Hurt Locker, Timbuktu och Godland på Bio Capitol 26 till 28 januari. Biljetten kostar 50 SEK och festivalens programmerare presenterar varje visning.",
+   "url": "https://goteborgfilmfestival.se/nyheter/jubileumsprologen",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-09T17:48:43+01:00"
+  },
   {
    "id": "8d2628483e47",
    "published": "2026-12-09",
@@ -428,21 +442,6 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-07T08:50:00+01:00"
-  },
-  {
-   "id": "34d6da1dbff6",
-   "published": "2026-12-04",
-   "title": "Anna Croneman vill lyfta filmfrågorna med nya kulturministern",
-   "summary": "Svenska Filminstitutets vd Anna Croneman vill träffa kulturminister Niels Paarup-Petersen om mer svensk film i hela landet, mer pengar i systemet och filmutredningens förslag om kulturmoms på biobiljetter. Tarik Saleh säger sig vara försiktigt optimistisk.",
-   "url": "https://www.tv4.se/artikel/7h55nadgHejBcw2G1yfXYs/stjaernregissoeren-optimistisk-paarup-petersen-kommer-fajtas",
-   "source": "TV4",
-   "country": "SE",
-   "topics": [
-    "Politik & policy",
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-06T07:20:00+01:00"
   }
  ]
 }
