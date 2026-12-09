@@ -1,7 +1,53 @@
 {
- "generatedAt": "2026-12-08T18:08:02+01:00",
+ "generatedAt": "2026-12-09T07:08:10+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "315c878439ef",
+   "published": "2026-12-08",
+   "title": "Midtnorsk filmsenter flyttar manusstipendets deadline och skärper reglerna för 2027",
+   "summary": "Styrelsen för Midtnorsk filmsenter beslutade den 24 november om justeringar från 1 januari 2027. Manusstipendet för långfilm, drama och spel får deadline 15 november, brådskande dokumentärstöd pausas under vissa perioder och resestöd kräver kollektivtrafik utanför zon A.",
+   "url": "https://midtnorskfilm.no/hjem/?Article=49573",
+   "source": "Midtnorsk filmsenter",
+   "country": "NO",
+   "topics": [
+    "Finansiering",
+    "Utveckling",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-09T07:30:00+01:00"
+  },
+  {
+   "id": "7b687a9dfe09",
+   "published": "2026-12-08",
+   "title": "Broen flyttar till Viaplay med alla fyra säsonger",
+   "summary": "Den dansk-svenska kriminalserien Broen ligger sedan den 8 december med samtliga fyra säsonger exklusivt på Viaplay. Den fransk-brittiska nyinspelningen The Tunnel finns på samma tjänst.",
+   "url": "https://kino.dk/nyheder/populaer-dansk-krimiserie-far-nyt-streaminghjem",
+   "source": "Kino.dk",
+   "country": "DK",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-09T07:30:00+01:00"
+  },
+  {
+   "id": "7deb8d4c8823",
+   "published": "2026-12-08",
+   "title": "Rubicon TV gör sex avsnitt av Sagaen om Isfolket för TV 2 och TV4",
+   "summary": "Rubicon TV producerar Sagaen om Isfolket efter Margit Sandemos böcker åt TV 2 i Norge och TV4 i Sverige, med Jarowskij/Yellow Bird som samproducent. Anne Bjørnstad regisserar sex halvtimmesavsnitt som spelas in tidigt 2027 med AI-stödda bildtekniker.",
+   "url": "https://nordicwidescreen.com/2026/12/08/margit-sandemos-47-book-saga-the-ice-people-gets-nordic-tv-adaptation-from-beforeigners-creators/",
+   "source": "Nordic Widescreen",
+   "country": "NO",
+   "topics": [
+    "Produktion",
+    "Samproduktion",
+    "Finansiering"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-09T07:30:00+01:00"
+  },
   {
    "id": "2d9c8cae6c69",
    "published": "2026-12-08",
@@ -77,6 +123,48 @@
    ],
    "format": "Serie",
    "addedAt": "2026-12-08T11:48:32+01:00"
+  },
+  {
+   "id": "279f13561a1d",
+   "published": "2026-12-07",
+   "title": "Yle köper in Venedigprisade dokumentären Naza om kriget i Gaza",
+   "summary": "Yle har förvärvat dokumentären Naza av Yuval Abraham och Rachel Szor. Filmen läggs ut på Yle Areena den 11 januari 2027 och sänds i Yle Teema den 12 januari och i Yle TV1 den 14 januari.",
+   "url": "https://www.episodi.fi/uutiset/yle-esittaa-venetsiassa-palkitun-dokumentin-gazan-sodasta-elokuva-kuohuttaa-israelissa/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-09T07:30:00+01:00"
+  },
+  {
+   "id": "798640da24d8",
+   "published": "2026-12-07",
+   "title": "Lapin sota åter etta på finska biotoppen med 354 660 besökare",
+   "summary": "Aku Louhimies krigsfilm Lapin sota toppade biotoppen för sjunde helgen, med 10 737 besökare på 112 salonger kring självständighetsdagen. Filmen från Backman & Hoderoff Oy har nu sålt 354 660 biljetter.",
+   "url": "https://www.ses.fi/ajankohtaista/top-20-lapin-sota-palasi-itsenaisyyspaivan-naytoksilla-listakarkeen/",
+   "source": "Finlands filmstiftelse",
+   "country": "FI",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-09T07:30:00+01:00"
+  },
+  {
+   "id": "a05669e0e280",
+   "published": "2026-12-07",
+   "title": "Rasmus Søndergaard bär Prime Video-filmen Chat om Sønderthon",
+   "summary": "Prime Video har släppt trailern till den danska filmen Chat med Rasmus Søndergaard i huvudrollen. Filmen skildrar Søndergaard och Sønderthon och har premiär på Prime Video den 18 december.",
+   "url": "https://soundvenue.com/film/2026/12/rasmus-soendergaard-sammenligner-sig-selv-med-drake-i-traileren-til-soenderthon-filmen-chat-708252",
+   "source": "Soundvenue",
+   "country": "DK",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-09T07:30:00+01:00"
   },
   {
    "id": "245fe9384f14",
@@ -355,93 +443,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-06T07:20:00+01:00"
-  },
-  {
-   "id": "6f679d2ef623",
-   "published": "2026-12-04",
-   "title": "Thomas Vinterbergs Netflixserie Kennedy har premiär den 25 mars 2027",
-   "summary": "Netflix visar dramaserien Kennedy om familjen Kennedy från 1930-talet med premiär den 25 mars 2027. Thomas Vinterberg regisserar de två första avsnitten, Sam Shaw har skapat serien och Michael Fassbender spelar Joe Kennedy Sr.",
-   "url": "https://soundvenue.com/film/2026/12/thomas-vinterbergs-store-kennedy-serie-har-premieredato-paa-plads-se-foerste-forsmag-707937",
-   "source": "Soundvenue",
-   "country": "DK",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-06T07:20:00+01:00"
-  },
-  {
-   "id": "c907c9e36a28",
-   "published": "2026-12-04",
-   "title": "Peter Haber har bestämt när han slutar spela Martin Beck",
-   "summary": "Peter Haber, 73 år, har bestämt när han lämnar rollen som Martin Beck efter nästan 30 år men vill ännu inte säga när. Den 56:e Beckfilmen är redan inspelad och väntas ha premiär 2027.",
-   "url": "https://www.svt.se/nyheter/video/80605bcf4947724f-peter-haber-har-bestamt-sig-for-att-sluta-spela-martin-beck/8ffi21",
-   "source": "SVT",
-   "country": "SE",
-   "topics": [
-    "Produktion",
-    "Personal & tillsättningar"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-06T07:20:00+01:00"
-  },
-  {
-   "id": "2e209a95976d",
-   "published": "2026-12-04",
-   "title": "TV 2 Danmarks vd Anne Engdal Stig Christensen lämnar kanalen",
-   "summary": "Anne Engdal Stig Christensen avgår som vd för TV 2 Danmark efter skandalen kring programmet Alle elsker Rasmus. Ekonomidirektören Jakob Fink blir tillförordnad vd och styrelsen söker en permanent efterträdare.",
-   "url": "https://via.ritzau.dk/pressemeddelelse/15330964/anne-engdal-stig-christensen-stopper-pa-tv-2?publisherId=2298764&lang=da",
-   "source": "TV 2 Danmark (Via Ritzau)",
-   "country": "DK",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "5293523492dd",
-   "published": "2026-12-04",
-   "title": "Finska krigsfilmen Lapplandskriget får svensk biopremiär i januari",
-   "summary": "Aku Louhimies storsatsning Lapplandskriget, med en budget på över 5 miljoner euro, har svensk biopremiär 8 januari 2027. Volker Bruch, Peter Franzén, Sannah Nedergård och Luukas Niskanen spelar huvudrollerna.",
-   "url": "https://moviezine.se/nyheter/lapplandskriget-sverigepremiar-krigsfilm",
-   "source": "Moviezine",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "549fbe377011",
-   "published": "2026-12-04",
-   "title": "Jönssonligan & Wall Enberg går upp på svenska biografer",
-   "summary": "Eddie Åhgrens Jönssonligan & Wall Enberg har biopremiär 4 december. FLX producerar med Rebecka Lafrenz och Anna Anthony som producenter, SF Studios, Film Stockholm och Film i Väst samproducerar, Svenska Filminstitutet har gett produktionsstöd och SF Studios distribuerar.",
-   "url": "https://filmstockholm.se/2026/12/04/biopremiar-for-jonssonligan-wall-enberg-film-stockholm-samproducent",
-   "source": "Film Stockholm",
-   "country": "SE",
-   "topics": [
-    "Distribution",
-    "Samproduktion",
-    "Finansiering"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-05T07:30:00+01:00"
-  },
-  {
-   "id": "b67d2a0fab22",
-   "published": "2026-12-04",
-   "title": "Niels Paarup-Petersen blir ny kultur- och demokratiminister",
-   "summary": "Centerpartisten Niels Paarup-Petersen tar över kulturdepartementet efter Parisa Liljestrand (M) i Ulf Kristerssons nya regering. Han saknar bakgrund i kultursektorn och tar över efter en filmpolitik från juni 2026 som varken gav strömningsskatt, ny filmfond på 300 miljoner kronor eller sänkt biomoms.",
-   "url": "https://svt.se/kultur/nils-parup-petersen-c-blir-ny-kulturminister",
-   "source": "SVT Kultur",
-   "country": "SE",
-   "topics": [
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-05T07:30:00+01:00"
   }
  ]
 }
