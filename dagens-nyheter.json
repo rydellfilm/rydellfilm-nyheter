@@ -1,7 +1,22 @@
 {
- "generatedAt": "2026-12-09T07:08:10+01:00",
+ "generatedAt": "2026-12-09T12:07:52+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "8d2628483e47",
+   "published": "2026-12-09",
+   "title": "Göteborg Film Festival öppnar gratis biograf på nya Centralstationen",
+   "summary": "Göteborg Film Festival och Jernhusen visar kortfilmer från tävlingen Startsladden i biografen Grand Central Cinema på stationen Göteborg Grand Central 2 till 4 februari 2027, klockan 13 till 20. Entrén är gratis och kräver ingen förbokning.",
+   "url": "https://goteborgfilmfestival.se/en/news/grand-central-cinema-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-09T11:48:27+01:00"
+  },
   {
    "id": "315c878439ef",
    "published": "2026-12-08",
@@ -425,21 +440,6 @@
    "topics": [
     "Politik & policy",
     "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-06T07:20:00+01:00"
-  },
-  {
-   "id": "61c0f99eab70",
-   "published": "2026-12-04",
-   "title": "Uthaug, Wirkola och Sørhaug samtalar om internationella karriärer på Oslodag",
-   "summary": "Norsk filminstitutt samlar Roar Uthaug, Tommy Wirkola och Eva Sørhaug på Cinemateket i Oslo den 10 december. Samtalet bygger på analytikern Stephen Follows nya studie av norska regissörers internationella karriärer; även Funcom och Qvisten Animation medverkar.",
-   "url": "https://www.nfi.no/nyheter/fagdag-internasjonal-posisjonering-for-spill-film-og-tv-fra-dune-og-mummitrollet-til-hollywood",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Distribution",
-    "Utveckling"
    ],
    "format": "Bransch",
    "addedAt": "2026-12-06T07:20:00+01:00"
