@@ -1,7 +1,197 @@
 {
- "generatedAt": "2026-12-09T18:08:03+01:00",
+ "generatedAt": "2026-12-10T07:09:22+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "1af45f0eb5d1",
+   "published": "2026-12-10",
+   "title": "Svenska actionkomedin Permafrost har premiär på Netflix på Nobeldagen",
+   "summary": "Netflix släpper actionkomedin Permafrost 10 december, där Björn Gustafsson och Aliette Opheim spelar två omaka poliser som ska stoppa ett attentat under Nobelveckan.",
+   "url": "https://www.moviezine.se/nyheter/aliette-opheim-infor-action-premiaren-pa-netflix-jag-hatar-action",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "078b617863aa",
+   "published": "2026-12-09",
+   "title": "Pigedyr tävlar på Sundance och Kvinde ukendt visas i Spotlight",
+   "summary": "Det Danske Filminstitut meddelar att Selma Sunnivas debutfilm Pigedyr, efter Cecilie Linds roman, får världspremiär i World Cinema Dramatic Competition på Sundance 2027. May el-Toukhys Guldlejonvinnare Kvinde ukendt får amerikansk premiär i sektionen Spotlight.",
+   "url": "https://presse-fotos.dk/trier-datter-og-venedig-vinders-film-udtaget-til-filmfestival/",
+   "source": "Ritzau / Det Danske Filminstitut",
+   "country": "DK",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:49:00+01:00"
+  },
+  {
+   "id": "737fa3c27ede",
+   "published": "2026-12-09",
+   "title": "Två finländska regissörers filmer valda till Sundance 2027",
+   "summary": "Naima Mohamuds debut Halima visas i sektionen Family Matinee och Elin Grönbloms svensk-finländska Verenimijät i Midnight när Sundance hålls i Boulder 21 till 31 januari 2027. Båda filmerna har stöd från Finlands filmstiftelse och Yle.",
+   "url": "https://www.episodi.fi/uutiset/kaksi-suomalaisohjaajan-elokuvaa-arvostetulle-elokuvafestivaalille-somalityton-kasvutarina-ja-psykologinen-trilleri-valittiin-sundanceen/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:49:00+01:00"
+  },
+  {
+   "id": "d7996e9b8a3f",
+   "published": "2026-12-09",
+   "title": "L/over leder Kultainen Venla med sex nomineringar",
+   "summary": "Televisioakatemia har utsett finalisterna till Kultainen Venla. Bästa dramaserie står mellan L/over – ikuisesti minun (MTV, Gutsy Pictures), Munkkivuori (Elisa Viihde, Rabbit Films) och Fokus (Yle, Poolgirl Productions). Galan sänds 29 januari 2027 från Messukeskus i Helsingfors.",
+   "url": "https://www.episodi.fi/uutiset/krista-kosonen-ja-jani-volanen-kisaavat-samasta-palkinnosta-venla-finalistit-julkistettiin/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-10T06:49:00+01:00"
+  },
+  {
+   "id": "305d1248b8f0",
+   "published": "2026-12-09",
+   "title": "TV 2 Danmark ber om ursäkt för realityserien Alle elsker Rasmus",
+   "summary": "TV 2 Danmark kallar Alle elsker Rasmus oetisk och säger att serien aldrig borde ha gjorts. Serien är borttagen, vd Anne Engdal Stig Christensen har avgått och kanalens granskning skulle redovisas 10 december.",
+   "url": "https://www.c21media.net/news/tv2-makes-unreserved-apology-for-everyone-loves-rasmus-ahead-of-inquiry-results/",
+   "source": "C21Media",
+   "country": "DK",
+   "topics": [
+    "Politik & policy",
+    "Personal & tillsättningar"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T06:46:10+01:00"
+  },
+  {
+   "id": "1f16966f202c",
+   "published": "2026-12-09",
+   "title": "Julenissens verksted tillbaka som etta på norska biotoppen",
+   "summary": "Den animerade barnfilmen Julenissens verksted av Rasmus A. Sivertsen och Mette Tange lockade över 26 000 besökare förra veckan och har nu 202 835 totalt, före The Hunger Games med drygt 17 000.",
+   "url": "https://rushprint.no/2026/12/julenissens-verksted-rett-til-topps-igjen/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "4d8b29cf5569",
+   "published": "2026-12-09",
+   "title": "Elin Grönbloms skräckfilm Bloodsuckers väljs till Sundance",
+   "summary": "Mylla Films skräckthriller Bloodsuckers visas för första gången i sektionen Midnight på Sundance i Boulder 21 till 31 januari 2027. Svenska Filminstitutet och SVT finansierade filmen via Moving Sweden, och Nonstop Entertainment har svensk biopremiär 26 februari 2027.",
+   "url": "https://www.mynewsdesk.com/se/svenska-filminstitutet/pressreleases/elin-groenbloms-bloodsuckers-faar-vaerldspremiaer-paa-sundance-filmfestival-3486427",
+   "source": "Svenska Filminstitutet",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Finansiering"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "75cf0c3d5076",
+   "published": "2026-12-09",
+   "title": "Sex Blekingeprojekt får särskilt produktionsstöd från Filmregion Sydost",
+   "summary": "Filmregion Sydost fördelar 750 000 SEK av Region Blekinges särskilda produktionsstöd till sex projekt, bland andra Grevens tid med 200 000 SEK och Arne goes to space med 150 000 SEK. Tretton projekt sökte totalt 2 435 000 SEK.",
+   "url": "https://filmregionsydost.se/aktuellt/de-beviljades-sarskild-produktionsstod-blekinge/",
+   "source": "Filmregion Sydost",
+   "country": "SE",
+   "topics": [
+    "Finansiering",
+    "Utveckling"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "9c61fcd362f8",
+   "published": "2026-12-09",
+   "title": "Netflix visar första bilderna från svenska kostymdramat Von Fersens",
+   "summary": "Amanda Adolfsson regisserar Netflixfilmen Von Fersens med Christian Fandango som Axel von Fersen och Alva Bratt som Sophie von Fersen. Manuset är skrivet av Tove Forsman, Sofie Forsman och Gustav Tegby, och filmen har premiär 2027.",
+   "url": "https://www.moviezine.se/nyheter/forsta-titten-pa-netflix-nya-svenska-kostymdrama-von-fersens",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Produktion",
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "b3235528dafb",
+   "published": "2026-12-09",
+   "title": "Kulturarbetare fyller riksdagens läktare under kulturdebatten",
+   "summary": "Scen & Film, Centrumbildningarna och MDT samlar kulturarbetare på riksdagens åhörarläktare fredag 11 december klockan 12 till 15. Aktionen Kulturtåget protesterar mot att kulturens andel av statsbudgeten krymper.",
+   "url": "https://scenochfilm.se/11-12-kulturtaget-i-riksdagen/",
+   "source": "Scen & Film",
+   "country": "SE",
+   "topics": [
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "b6bef52e1513",
+   "published": "2026-12-09",
+   "title": "Norsk filminstitutt samlar branschen kring internationell positionering",
+   "summary": "Norsk filminstitutt håller en temadag om internationellt kapital och rättigheter på Cinemateket i Oslo 10 december. Bland talarna finns producenten Patrick Fischer, advokaten Christian With samt regissörerna Roar Uthaug, Tommy Wirkola och Eva Sørhaug.",
+   "url": "https://www.nfi.no/nyheter/fagdag-internasjonal-posisjonering-hvordan-tar-vi-det-videre",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Finansiering",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "c6aa594b3834",
+   "published": "2026-12-09",
+   "title": "Isländska dokumentärserien Turninn får världspremiär på Sundance",
+   "summary": "Ísold Uggadóttirs dokumentärserie Turninn i fyra avsnitt om tidigare elever vid katolska skolan i Landakot visas i sektionen Episodic på Sundance 21 till 31 januari 2027. Skot Productions producerar och RÚV sänder serien.",
+   "url": "https://klapptre.is/2026/12/09/heimildathaettirnir-turninn-segja-sogur-landakotsbarna-heimsfrumsyndir-a-sundance-hatidinni/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Festivaler & priser",
+    "Produktion"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "e292ca4b5e26",
+   "published": "2026-12-09",
+   "title": "Stenes i Hjørundfjorden finalist till europeiskt pris för inspelningsplats",
+   "summary": "Byn Stenes, där Cristian Mungius guldpalmsvinnare Fjord spelades in, är en av fem finalister i European Film Commissions Networks Location Awards. Publikomröstning pågår till 1 februari 2027 och vinnarna utses 14 februari i Berlin.",
+   "url": "https://vestnorskfilm.no/nyheter/stenes-nominert-til-europeisk-pris",
+   "source": "Vestnorsk filmsenter",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser",
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
   {
    "id": "dd32e7abfbe5",
    "published": "2026-12-09",
@@ -30,6 +220,78 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-09T11:48:27+01:00"
+  },
+  {
+   "id": "07cb270af55f",
+   "published": "2026-12-08",
+   "title": "Doc Lounge Hotspot visade skånsk dokumentärfilm på Moriska Paviljongen",
+   "summary": "Film i Skåne och Doc Lounge höll den första Hotspot-kvällen i Malmö 7 december med avsnitt ur Ivan Blancos SVT-serie Shuno – mitt liv som Dogge, tre nya kortfilmer och långfilmsprojektet Jag är Granit. Region Skåne finansierar evenemanget.",
+   "url": "https://filmiskane.se/sv/artiklar/skanska-kortfilmer-visades-pa-doc-lounge-hotspot-i-malmo",
+   "source": "Film i Skåne",
+   "country": "SE",
+   "topics": [
+    "Utveckling",
+    "Distribution"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "1390b87d7439",
+   "published": "2026-12-08",
+   "title": "Sista utlysningarna i Kreativa Europa MEDIA för 2027 är öppna",
+   "summary": "Norsk filminstitutt meddelar att alla MEDIA-stödordningar för 2027 nu är utlysta, bland annat European Festivals och Talent and Competence. MEDIA-desk Norge har fristerna för ansökningarna.",
+   "url": "https://www.nfi.no/nyheter/siste-runde-med-utlysninger-i-kreativt-europa-media-programmet",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Finansiering"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "2db78236ba1a",
+   "published": "2026-12-08",
+   "title": "Crazy Pictures avslutar inspelningen av ny actionkomedi i Norrköping",
+   "summary": "Filmkollektivet Crazy Pictures har spelat färdigt sin namnlösa actionkomedi efter 56 inspelningsdagar i Norrköping, med Christoffer Nordenrot och Magnus Sundberg i huvudrollerna. Olle Tholén räknar med premiär tidigast julen 2027.",
+   "url": "https://www.moviezine.se/nyheter/crazy-pictures-har-spelat-in-sin-nya-actionkomedi-mz-pa-plats-under-inspelningen",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "58c1ba49c051",
+   "published": "2026-12-08",
+   "title": "TV 2 visar vårens utbud med Rinnan och humorserien Ut mot havet",
+   "summary": "TV 2 presenterade våren 2027 i Oslo. Thrillerserien Rinnan från Miso Film Norge, regisserad av Kenneth Karlstad, har premiär på TV 2 Play 27 december, och Anagram Norges Ut mot havet kommer under våren.",
+   "url": "https://kommunikasjon.ntb.no/pressemelding/19161994/dette-er-varen-pa-tv-2-dokumentarer-vm-fest-og-hevnen-er-sot?lang=no",
+   "source": "TV 2",
+   "country": "NO",
+   "topics": [
+    "Distribution",
+    "Produktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "fa277219d4c7",
+   "published": "2026-12-08",
+   "title": "Ruben Östlund låter publiken stå i centrum för festivalens jubileum",
+   "summary": "Hedersordföranden Ruben Östlund leder en jubileumsshow på Draken där publiken berättar minnen från 50 års Göteborg Film Festival. Festivalen tar emot bidrag till 26 december och pågår 29 januari till 7 februari 2027.",
+   "url": "https://goteborgfilmfestival.se/nyheter/ruben-satter-publiken-i-centrum",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T06:46:00+01:00"
   },
   {
    "id": "315c878439ef",
@@ -180,268 +442,6 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-09T07:30:00+01:00"
-  },
-  {
-   "id": "a05669e0e280",
-   "published": "2026-12-07",
-   "title": "Rasmus Søndergaard bär Prime Video-filmen Chat om Sønderthon",
-   "summary": "Prime Video har släppt trailern till den danska filmen Chat med Rasmus Søndergaard i huvudrollen. Filmen skildrar Søndergaard och Sønderthon och har premiär på Prime Video den 18 december.",
-   "url": "https://soundvenue.com/film/2026/12/rasmus-soendergaard-sammenligner-sig-selv-med-drake-i-traileren-til-soenderthon-filmen-chat-708252",
-   "source": "Soundvenue",
-   "country": "DK",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-09T07:30:00+01:00"
-  },
-  {
-   "id": "245fe9384f14",
-   "published": "2026-12-07",
-   "title": "Fem Golden Globe-nomineringar för Film i Västs samproduktioner",
-   "summary": "Film i Väst har samproducerat Cristian Mungius Fjord, som får fyra nomineringar, bland annat för bästa drama och för Renate Reinsve, och Marie Kreutzers Gentle Monster, som får en nominering för Léa Seydoux. Vinnarna utses vid galan den 10 januari 2027.",
-   "url": "https://filmivast.se/nyheter-press/nyheter/nomineringar-till-samproduktioner-till-golden-globes",
-   "source": "Film i Väst",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-08T15:35:00+01:00"
-  },
-  {
-   "id": "3219f93aeb39",
-   "published": "2026-12-07",
-   "title": "YouTube når fler tittare än gratiskanalerna i Europas största marknader",
-   "summary": "Rushprint återger en mätning från Ampere Analysis: 75 procent av internetanvändarna i Storbritannien, Frankrike, Tyskland, Spanien och Italien använder YouTube, mot 72 procent för lokala gratiskanaler. Netflix EMEA-chef Larry Tanz vill att YouTube ska regleras som tv-kanaler och strömningstjänster.",
-   "url": "https://rushprint.no/2026/12/youtube-seing-overgar-de-storste-kringkasterne",
-   "source": "Rushprint",
-   "country": "NORDEN",
-   "topics": [
-    "Distribution",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T15:35:00+01:00"
-  },
-  {
-   "id": "c013c32090c4",
-   "published": "2026-12-07",
-   "title": "Sara-Vide Ericson visar affischen till Göteborg Film Festivals femtionde upplaga",
-   "summary": "Konstnären Sara-Vide Ericson avtäckte sin oljemålning som affisch för den femtionde Göteborg Film Festival inför fullsatt publik på Hagabion i Göteborg, där hon också signerade affischer tillsammans med konstnärliga ledaren Pia Lundberg.",
-   "url": "https://goteborgfilmfestival.se/en/news/succe-for-affischavtackning-en",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T08:49:15+01:00"
-  },
-  {
-   "id": "0d67cc3c0663",
-   "published": "2026-12-07",
-   "title": "Isländske producenten Ingvar Þórðarson får finska Lejonets orden",
-   "summary": "Finlands ambassadör Ville Cantell gav den 4 december Ingvar Þórðarson riddartecknet av första klass för hans arbete för relationerna mellan Island och Finland. Han har producerat över 50 verk, bland annat Tuntematon sotilas och Lapin sota.",
-   "url": "https://klapptre.is/2026/12/07/ingvar-thordarson-saemdur-finnsku-ljonsordunni/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "15753856871a",
-   "published": "2026-12-07",
-   "title": "Stortingsförslag vill behålla Amandapriset i Haugesund",
-   "summary": "Mímir Kristjánsson och Remi Sølvberg lämnar ett representantförslag om att Amandapriset ska förbli Norges nationella filmpris i Haugesund. Norsk filminstitutt har flyttat statsbidraget på 3 000 000 NOK till Festivalkontoret i Oslo, som ska skapa ett nytt nationellt pris.",
-   "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/representantforslag/2026-2027/dok8-202627-069s/",
-   "source": "Stortinget",
-   "country": "NO",
-   "topics": [
-    "Politik & policy",
-    "Festivaler & priser",
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "4457858a7107",
-   "published": "2026-12-07",
-   "title": "Fem filmer från sydöstra Sverige finns nu gratis via biblioteken",
-   "summary": "Filmregion Sydost lägger ut fem regionala filmer på bibliotekens strömningstjänst Cineasterna, bland dem Haiyu av Anna Klara Åhrén och Råfilm samt två verk från talangprogrammet Co-Lab Sydost. Den som har lånekort kan se dem utan kostnad.",
-   "url": "https://filmregionsydost.se/aktuellt/nya-regionala-filmer-pa-cineasterna/",
-   "source": "Filmregion Sydost",
-   "country": "SE",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "644e01ee7360",
-   "published": "2026-12-07",
-   "title": "ICEGUYS THE MOVIE når 28 492 besökare efter sex veckor",
-   "summary": "ICEGUYS THE MOVIE hade 894 besökare veckan 30 november till 6 december och 28 492 totalt, enligt FRISK. Dokumentären Fuglar og menn har 5 829 besökare efter tolv helger.",
-   "url": "https://klapptre.is/2026/12/07/iceguys-the-movie-med-um-28500-gesti-eftir-sex-vikur/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "8fa5f131015b",
-   "published": "2026-12-07",
-   "title": "Fackliga kvinnor i 26 länder ser att jämställdheten går bakåt",
-   "summary": "Scen & Film deltog när över 40 kvinnliga fackliga företrädare från 26 länder möttes i Bangkok den 30 november på UNI MEI:s första globala kvinnokonferens. De antog en resolution om växande lönegap, hot mot kvinnliga kulturarbetare och risker med AI.",
-   "url": "https://scenochfilm.se/fackliga-kvinnor-varnar-jamstalldheten-backar/",
-   "source": "Scen & Film",
-   "country": "SE",
-   "topics": [
-    "Avtal & arbetsvillkor"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "bd60026cb1e7",
-   "published": "2026-12-07",
-   "title": "Producent kritiserar Norsk filminstitutt i striden om Amandapriset",
-   "summary": "Jarle Bjørknes, filmproducent och politiker för Høyre, menar i Rushprint att Amandafallet visar att Norsk filminstitutt värderar nya förslag högre än etablerade kulturinstitutioner. Han anser att departementet inte kan lägga ansvaret på institutet.",
-   "url": "https://rushprint.no/2026/12/nar-nfi-mister-kulturen-av-syne/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Politik & policy",
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "cdaa4f350e90",
-   "published": "2026-12-07",
-   "title": "Scen & Film delar ut 30 stipendier till medverkande i Öppet arkiv",
-   "summary": "Scen & Film delar ut 30 stipendier på 20 000 SEK efter skatt till upphovspersoner och artister vars tv-program visades i SVT:s Öppet arkiv under 2025. Ansökan är öppen till 20 december 2026 och beslut kommer i mitten av februari 2027.",
-   "url": "https://scenochfilm.se/48294-2/",
-   "source": "Scen & Film",
-   "country": "SE",
-   "topics": [
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "ce3d9651f022",
-   "published": "2026-12-07",
-   "title": "Finsk-japanska serien Tokio-Tampere har premiär på Nelonen och Ruutu+",
-   "summary": "Den finsk-japanska kriminalserien Tokio-Tampere i åtta avsnitt började sändas på Nelonen 7 december, med tre avsnitt på Ruutu+. Jasper Pääkkönen och Anne Watanabe spelar huvudrollerna, och Wowow visar serien i Japan.",
-   "url": "https://www.episodi.fi/uutiset/jasper-paakkonen-ja-anne-watanabe-jahtaavat-sarjamurhaajaa-odotettu-rikossarja-alkaa-tanaan/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Distribution",
-    "Samproduktion"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "d5f0ddcb9dba",
-   "published": "2026-12-07",
-   "title": "Det Danske Filminstitut ger 15 450 000 DKK till Rejseholdet-uppföljaren",
-   "summary": "Christoffer Boes uppföljare till Rejseholdet får 15 450 000 DKK i produktionsstöd ur Det Danske Filminstituts marknadsordning. Nordisk Film producerar och biopremiären är preliminärt satt till 3 februari 2028.",
-   "url": "https://www.ekkofilm.dk/artikler/christoffer-boe-far-stotte-til-rejseholdet-2/",
-   "source": "Ekko",
-   "country": "DK",
-   "topics": [
-    "Finansiering",
-    "Produktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "fba5058fd334",
-   "published": "2026-12-07",
-   "title": "Renate Reinsve nominerad till Golden Globe för Fjord",
-   "summary": "Renate Reinsve får en Golden Globe-nominering för sin roll i Cristian Mungius rumänsk-fransk-norska samproduktion Fjord. Filmen har fyra nomineringar, bland annat bästa film och bästa icke-engelskspråkiga film. Galan hålls 10 januari.",
-   "url": "https://rushprint.no/2026/12/renate-reinsve-nominert-til-en-golden-globe/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-08T07:05:00+01:00"
-  },
-  {
-   "id": "346f20800602",
-   "published": "2026-12-07",
-   "title": "Guldbaggens nomineringar presenteras på Filmhuset den 15 december",
-   "summary": "Juryordföranden Jonas Pedersen Hardebrant presenterar nomineringarna i Bio Victor på Filmhuset 15 december klockan 10.00. 53 långfilmer och 21 kortfilmer kan nomineras, och galan hålls på Cirkus 25 januari 2027.",
-   "url": "https://www.mynewsdesk.com/se/svenska-filminstitutet/pressreleases/pressinbjudan-2026-aars-guldbaggenomineringar-presenteras-15-december-3485454",
-   "source": "Svenska Filminstitutet",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-07T17:49:05+01:00"
-  },
-  {
-   "id": "76b1584bd35b",
-   "published": "2026-12-06",
-   "title": "Fredrikstad kinos chef Jørgen Søderberg Jansen får Sølvspolen",
-   "summary": "Norske kinosjefers forbund ger sitt hederspris Sølvspolen till Jørgen Søderberg Jansen, som går i pension efter 19 år som chef för Fredrikstad kino. Under hans ledning utsågs Fredrikstad kino till Årets kino 15 gånger.",
-   "url": "https://kino.no/jorgen-soderberg-jansen-tildelt-solvspolen/",
-   "source": "Film & Kino",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-07T07:15:00+01:00"
-  },
-  {
-   "id": "deaa4981f460",
-   "published": "2026-12-06",
-   "title": "Finländska regissören Kaija Juurikkala har dött 67 år gammal",
-   "summary": "Den finländska regissören Kaija Juurikkala dog den 3 december i Mikkeli, 67 år gammal. Hon gjorde bland annat filmerna Rosa Was Here, Kyytiä Moosekselle och Valo samt tv-serien Laura.",
-   "url": "https://www.episodi.fi/uutiset/il-rosa-was-here-elokuvan-ohjaaja-kaija-juurikkala-on-kuollut-teki-elokuvia-nuorten-ehdoilla/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-07T07:15:00+01:00"
-  },
-  {
-   "id": "4a3fe6ee0485",
-   "published": "2026-12-04",
-   "title": "Elsinore med Andrew Scott smyginviger Göteborg Film Festival",
-   "summary": "Göteborg Film Festival visar Simon Stones brittiska film Elsinore som smyginvigning den 28 januari på Biograf Draken. Andrew Scott spelar skådespelaren Ian Charleson som tar sig an Hamlet på National Theatre 1989, och Olivia Colman spelar hans läkare.",
-   "url": "https://goteborgfilmfestival.se/en/news/smyginvigningsfilm-elsinore-en",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-07T08:50:00+01:00"
   }
  ]
 }
