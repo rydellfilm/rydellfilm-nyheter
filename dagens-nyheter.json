@@ -1,7 +1,51 @@
 {
- "generatedAt": "2026-12-10T12:09:21+01:00",
+ "generatedAt": "2026-12-10T15:09:34+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "043f6a7f62c0",
+   "published": "2026-12-10",
+   "title": "Sex nordiska titlar visas på Sundance när festivalen flyttar till Boulder",
+   "summary": "Nordisk Film & TV Fond lyfter fram Pigedyr, Bloodsuckers, Halima, Turninn och den delvis danska Animal Mother på Sundance i Boulder 21 till 31 januari 2027. Fonden har stött Bloodsuckers och Halima och toppfinansierat Kvinde ukendt, som visas i Spotlight.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/five-nordic-titles-set-for-world-premieres-as-sundance-moves-to-boulder",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Festivaler & priser",
+    "Finansiering"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T14:50:57+01:00"
+  },
+  {
+   "id": "21e75647a0b0",
+   "published": "2026-12-10",
+   "title": "Agneta Perman blir svensk ledamot i Nordisk Film & TV Fonds styrelse",
+   "summary": "Agneta Perman, exekutiv producent på Sveriges Television, utsågs 8 december till Sveriges representant i Nordisk Film & TV Fonds styrelse. Hon ersätter Sveriges Televisions dramachef Johanna Gårdare och sitter resten av mandatperioden, till 2028.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/new-board-member-for-nordisk-film-tv-fond",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Personal & tillsättningar"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T14:50:57+01:00"
+  },
+  {
+   "id": "231df86ce38c",
+   "published": "2026-12-10",
+   "title": "Nordiska stillbildsfotografer berättar hur filmens affischbild kommer till",
+   "summary": "Nordisk Film & TV Fond intervjuar stillbildsfotograferna Malla Hukkanen från Finland, Rolf Konow från Danmark och Nadja Hallström från Sverige. De iscensätter bilder efter inspelningen, och Konows bild från Pelle Erövraren blev filmens affisch.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/from-set-to-poster-how-nordic-still-photographers-create-a-films-public-face",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Produktion",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-10T14:50:57+01:00"
+  },
   {
    "id": "65b9a10b3952",
    "published": "2026-12-10",
@@ -398,51 +442,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-08T15:35:00+01:00"
-  },
-  {
-   "id": "e8885d7a5790",
-   "published": "2026-12-08",
-   "title": "Fjord får fyra Golden Globe-nomineringar, Renate Reinsve bland de nominerade",
-   "summary": "Den norsk-rumänska långfilmen Fjord av Cristian Mungiu, med stöd från Nordisk Film & TV Fond, tävlar i fyra kategorier. Renate Reinsve är nominerad för bästa kvinnliga huvudroll och Ludwig Göransson för musiken till The Odyssey. Vinnarna utses 10 januari 2027.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/fjord-continues-its-award-run-as-golden-globe-nominations-are-announced",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-08T14:48:25+01:00"
-  },
-  {
-   "id": "11a56b663d3e",
-   "published": "2026-12-08",
-   "title": "Nordiska tv-kanaler söker samproducenter utanför Norden efter Content London",
-   "summary": "Nordisk Film & TV Fond sammanfattar Content London 1 till 3 december: TV 2 Norge presenterade Scandi Alliance med serien Blått Blod, DR visade De bedste familier med ZDF och Arte, och fonden toppfinansierar även Det dyrbara och Bless Bless Blesi.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/takeaways-content-london-looking-beyond-the-nordics-for-partnerships",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Samproduktion",
-    "Finansiering",
-    "Festivaler & priser"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-08T11:48:32+01:00"
-  },
-  {
-   "id": "279f13561a1d",
-   "published": "2026-12-07",
-   "title": "Yle köper in Venedigprisade dokumentären Naza om kriget i Gaza",
-   "summary": "Yle har förvärvat dokumentären Naza av Yuval Abraham och Rachel Szor. Filmen läggs ut på Yle Areena den 11 januari 2027 och sänds i Yle Teema den 12 januari och i Yle TV1 den 14 januari.",
-   "url": "https://www.episodi.fi/uutiset/yle-esittaa-venetsiassa-palkitun-dokumentin-gazan-sodasta-elokuva-kuohuttaa-israelissa/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-09T07:30:00+01:00"
   }
  ]
 }
