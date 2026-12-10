@@ -1,7 +1,22 @@
 {
- "generatedAt": "2026-12-10T07:09:22+01:00",
+ "generatedAt": "2026-12-10T12:09:21+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "65b9a10b3952",
+   "published": "2026-12-10",
+   "title": "Fem nordiska filmer tävlar om Oscarsnominering för bästa internationella film",
+   "summary": "Nordisk Film & TV Fond går igenom Nordens Oscarsbidrag: Kvinde ukendt (DK), Orava (FI), Jörðin undir fótum okkar (IS), Arkipelag (SE) och Markens Grøde (NO). Akademien presenterar sin lista med 15 filmer 15 december och de nominerade 21 januari.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/the-nordic-oscar-submissions-for-2027",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-10T11:50:47+01:00"
+  },
   {
    "id": "1af45f0eb5d1",
    "published": "2026-12-10",
@@ -427,20 +442,6 @@
     "Distribution"
    ],
    "format": "Dokumentär",
-   "addedAt": "2026-12-09T07:30:00+01:00"
-  },
-  {
-   "id": "798640da24d8",
-   "published": "2026-12-07",
-   "title": "Lapin sota åter etta på finska biotoppen med 354 660 besökare",
-   "summary": "Aku Louhimies krigsfilm Lapin sota toppade biotoppen för sjunde helgen, med 10 737 besökare på 112 salonger kring självständighetsdagen. Filmen från Backman & Hoderoff Oy har nu sålt 354 660 biljetter.",
-   "url": "https://www.ses.fi/ajankohtaista/top-20-lapin-sota-palasi-itsenaisyyspaivan-naytoksilla-listakarkeen/",
-   "source": "Finlands filmstiftelse",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
    "addedAt": "2026-12-09T07:30:00+01:00"
   }
  ]
