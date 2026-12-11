@@ -1,7 +1,22 @@
 {
- "generatedAt": "2026-12-11T07:09:19+01:00",
+ "generatedAt": "2026-12-11T18:09:19+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "2913c0eec019",
+   "published": "2026-12-11",
+   "title": "Film i Väst höjer Startsladdens prispott till 600 000 kronor",
+   "summary": "Film i Väst går in med 200 000 SEK som samproduktionsinsats, och Startsladdens priser värderas nu till 600 000 SEK. Åtta kortfilmer, bland dem Niki Lindroth von Bahrs The End, tävlar och visas på Biograf Draken 31 januari 2027.",
+   "url": "https://goteborgfilmfestival.se/en/news/startsladden-vaxlar-upp-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Finansiering"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-11T17:51:08+01:00"
+  },
   {
    "id": "1f2c882cb5e2",
    "published": "2026-12-10",
@@ -416,21 +431,6 @@
    "source": "Scen & Film",
    "country": "SE",
    "topics": [
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "b6bef52e1513",
-   "published": "2026-12-09",
-   "title": "Norsk filminstitutt samlar branschen kring internationell positionering",
-   "summary": "Norsk filminstitutt håller en temadag om internationellt kapital och rättigheter på Cinemateket i Oslo 10 december. Bland talarna finns producenten Patrick Fischer, advokaten Christian With samt regissörerna Roar Uthaug, Tommy Wirkola och Eva Sørhaug.",
-   "url": "https://www.nfi.no/nyheter/fagdag-internasjonal-posisjonering-hvordan-tar-vi-det-videre",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
     "Politik & policy"
    ],
    "format": "Bransch",
