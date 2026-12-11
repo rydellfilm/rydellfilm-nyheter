@@ -1,7 +1,194 @@
 {
- "generatedAt": "2026-12-10T15:09:34+01:00",
+ "generatedAt": "2026-12-11T07:09:19+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "1f2c882cb5e2",
+   "published": "2026-12-10",
+   "title": "Ulaa Salims Candy Kings öppnar filmfestivalen i Rotterdam",
+   "summary": "Ulaa Salims tredje långfilm Candy Kings får världspremiär som öppningsfilm på International Film Festival Rotterdam, som pågår 28 januari till 7 februari 2027. Det Danske Filminstitut lyfter valet som en stark internationell plattform för filmen.",
+   "url": "https://www.dfi.dk/english/news/candy-kings-open-international-film-festival-rotterdam",
+   "source": "Det Danske Filminstitut",
+   "country": "DK",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "3395f3888e5e",
+   "published": "2026-12-10",
+   "title": "Maria Sødahl får Europarådets Audentiapris för Paradis",
+   "summary": "Eurimages och filmfestivalen Crime and Punishment gav Audentiapriset för bästa kvinnliga regissör, 30 000 euro, till Maria Sødahl för den dansk-norska samproduktionen Paradis.",
+   "url": "https://rushprint.no/2026/12/maria-sodahl-er-tildelt-audentia-prisen/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "491dcae08a1b",
+   "published": "2026-12-10",
+   "title": "Anu Sinisalo ny i rollistan när Syke går in på säsong 25",
+   "summary": "Sjukhusdramat Syke, producerat av Yellow Film & TV, får premiär för sin 25:e säsong på Ruutu+ den 31 december, en vecka tidigare än planerat. Anu Sinisalo spelar en ny sjuksköterska på traumaavdelningen.",
+   "url": "https://www.episodi.fi/uutiset/anu-sinisalo-liittyy-suosikkisarjan-nayttelijakaartiin-sykkeessa-aloittaa-uusi-hoitaja/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Produktion",
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "4a5e570ecc5f",
+   "published": "2026-12-10",
+   "title": "Rasmus Wallbridge berättar om ersättning och press kring TV 2-serien",
+   "summary": "Komikern Rasmus Wallbridge säger att han erbjöds 250 000 DKK för att godkänna att serien sändes. Drive Studios vd Kasper Fredshavn ber om ursäkt men bestrider villkoren och uppger att budgeten innehöll ett sexsiffrigt belopp till Wallbridge.",
+   "url": "https://www.ekkofilm.dk/artikler/de-har-ladet-mig-tro-at-jeg-var-noget/",
+   "source": "Filmmagasinet Ekko",
+   "country": "DK",
+   "topics": [
+    "Avtal & arbetsvillkor",
+    "Produktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "527ffb43d43e",
+   "published": "2026-12-10",
+   "title": "Gunnar Iversen kallar stödet till norsk dokumentärfilm kulturell säkerhet",
+   "summary": "Rushprints kritiker Gunnar Iversen menar att 2026 blev ett starkt dokumentärår och lyfter fram Hex, Mysteriepakken och Grete og den cubanske pianisten. Han hävdar att Norge inte har råd att försvaga stödet till dokumentärfilm.",
+   "url": "https://rushprint.no/2026/12/fornyelse-og-kultursikkerhet/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Politik & policy"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "6ffb4b9791be",
+   "published": "2026-12-10",
+   "title": "Hollywood Reporter räknar Póstkort till möjliga Oscarskandidater",
+   "summary": "Freyja Kristinsdóttirs korta dokumentär Póstkort finns bland 59 filmer som Scott Feinberg på The Hollywood Reporter ser som tänkbara i kategorin kort dokumentärfilm. Akademien presenterar sin kortlista med 15 filmer den 15 december 2026.",
+   "url": "https://klapptre.is/2026/12/10/hollywood-reporter-telur-postkort-eiga-moguleika-a-oskarstilnefningu/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "8b0d8979def5",
+   "published": "2026-12-10",
+   "title": "TV 2 avskedar redaktören bakom idén till Alle elsker Rasmus",
+   "summary": "TV 2 har avskedat programredaktören Mads Elias Højbjerg Ravn, som var med och tog fram idén till Alle elsker Rasmus och var exekutiv producent. Enligt Ekko har fallet hittills kostat tre chefer på TV 2 jobbet.",
+   "url": "https://www.ekkofilm.dk/artikler/tv-2-fyrer-idemanden-bag-skandaleserie/",
+   "source": "Filmmagasinet Ekko",
+   "country": "DK",
+   "topics": [
+    "Personal & tillsättningar"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "b144e7e44f20",
+   "published": "2026-12-10",
+   "title": "TV 2:s granskning kallar Alle elsker Rasmus ett av de allvarligaste etiska fallen",
+   "summary": "TV 2 har publicerat sin interna rapport om dolda kameraserien Alle elsker Rasmus. Tittarnas redaktör Lars Bennike konstaterar att TV 2 och Drive Studios lät förväntningen om en kärleksförklaring till Rasmus Wallbridge ersätta de etiska övervägandena.",
+   "url": "https://www.ekkofilm.dk/artikler/en-af-de-alvorligste-medieetiske-sager/",
+   "source": "Filmmagasinet Ekko",
+   "country": "DK",
+   "topics": [
+    "Produktion",
+    "Politik & policy"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "c214dc5a3b62",
+   "published": "2026-12-10",
+   "title": "Isländska budgetutskottet vill höja filmfonden med 315,2 miljoner kronor",
+   "summary": "Majoriteten i Altingets budgetutskott föreslår att Kvikmyndasjóður får 1 677,5 miljoner ISK 2027, upp från 1 362,3 miljoner ISK, samt en ny festivalfond på 50 miljoner ISK som Kvikmyndamiðstöð Íslands ska fördela.",
+   "url": "https://klapptre.is/2026/12/10/fjarlaganefnd-leggur-til-ad-framlog-til-kvikmyndasjods-verdi-aukin/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Finansiering",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "c509da648a04",
+   "published": "2026-12-10",
+   "title": "Linda Hambäcks animerade Dante går upp på svenska biografer",
+   "summary": "Linda Hambäcks animerade långfilm Dante, i original Dante & miljonerna, har svensk biopremiär 11 december. LEE Film står för produktionen och manuset är skrivet av Jessika Jankert och Linda Hambäck.",
+   "url": "https://nordiskfilmogtvfond.com/trailer/dante",
+   "source": "Nordisk Film & TV Fond",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "c8fb76db1521",
+   "published": "2026-12-10",
+   "title": "Producenter vill skilja det nationella filmpriset från Haugesundfestivalen",
+   "summary": "Producenterna Synnøve Hørsdal (Maipo) och Ivar Køhn (Rubicon) kritiserar Rødts förslag att behålla Amanda i Haugesund och försvarar det nya nationella filmpriset som Virke Produsentforeningen och Norske Filmdistributørers forening äger.",
+   "url": "https://rushprint.no/2026/12/verre-kan-det-nesten-ikke-bli/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Politik & policy",
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "cc88de793dd5",
+   "published": "2026-12-10",
+   "title": "Lars Horntveth Norges kandidat till HARPA-priset 2027",
+   "summary": "Kompositören Lars Horntveth representerar Norge i HARPA Nordic Film Composers Award 2027 med musiken till dramaserien Ølhunden Berit. Priset delas ut den 13 februari under Nordic Film Music Days i Berlin.",
+   "url": "https://rushprint.no/2026/12/lars-horntveth-nominert-til-harpa-award-2027/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "ee35bf5eeab2",
+   "published": "2026-12-10",
+   "title": "Erik Leijonborgs Doktor Glas finns nu på SVT Play",
+   "summary": "Erik Leijonborgs moderna tolkning av Hjalmar Söderbergs roman Doktor Glas har släppts på SVT Play. Isac Calmroth spelar titelrollen och har medverkat i manuset, medan Christian Fandango och Thea Sofie Loch Næss spelar paret Gregorius.",
+   "url": "https://www.moviezine.se/nyheter/doktor-glas-svt-play",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
   {
    "id": "043f6a7f62c0",
    "published": "2026-12-10",
@@ -74,6 +261,34 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-10T06:46:00+01:00"
+  },
+  {
+   "id": "49576de75bcd",
+   "published": "2026-12-09",
+   "title": "Norsk filminstitutt söker regissör till Cinekid Directors LAB 2027",
+   "summary": "Norsk filminstitutt och Cinekid väljer gemensamt en norsk regissör med ett nästan produktionsklart barnfilms- eller barnserieprojekt till verkstaden i Amsterdam 11 till 15 april 2027. Ansökan går direkt till Cinekid senast 11 januari 2027.",
+   "url": "https://www.nfi.no/nyheter/utlysning-workshop-for-regiutvikling-av-barnefilm-og-serier",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Utveckling"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-11T07:40:00+01:00"
+  },
+  {
+   "id": "524619b2253e",
+   "published": "2026-12-09",
+   "title": "Nostradamus Talks avslutas med samtal om kulturellt värde",
+   "summary": "Göteborg Film Festivals podcastserie Nostradamus Talks släpper sitt tredje och sista avsnitt 10 december. Irina Ignatiew-Lemke från European Film Promotion leder ett samtal om hur berättelsers kulturella värde kan mätas bortom tittarsiffror och intäkter.",
+   "url": "https://www.goteborgfilmfestival.se/en/news/podcast-alert-nostradamus-talks-final-episode",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-11T07:40:00+01:00"
   },
   {
    "id": "078b617863aa",
@@ -220,228 +435,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "c6aa594b3834",
-   "published": "2026-12-09",
-   "title": "Isländska dokumentärserien Turninn får världspremiär på Sundance",
-   "summary": "Ísold Uggadóttirs dokumentärserie Turninn i fyra avsnitt om tidigare elever vid katolska skolan i Landakot visas i sektionen Episodic på Sundance 21 till 31 januari 2027. Skot Productions producerar och RÚV sänder serien.",
-   "url": "https://klapptre.is/2026/12/09/heimildathaettirnir-turninn-segja-sogur-landakotsbarna-heimsfrumsyndir-a-sundance-hatidinni/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Festivaler & priser",
-    "Produktion"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "e292ca4b5e26",
-   "published": "2026-12-09",
-   "title": "Stenes i Hjørundfjorden finalist till europeiskt pris för inspelningsplats",
-   "summary": "Byn Stenes, där Cristian Mungius guldpalmsvinnare Fjord spelades in, är en av fem finalister i European Film Commissions Networks Location Awards. Publikomröstning pågår till 1 februari 2027 och vinnarna utses 14 februari i Berlin.",
-   "url": "https://vestnorskfilm.no/nyheter/stenes-nominert-til-europeisk-pris",
-   "source": "Vestnorsk filmsenter",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Produktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "dd32e7abfbe5",
-   "published": "2026-12-09",
-   "title": "Göteborg Film Festival visar fem filmer från fem decennier för 50 kronor",
-   "summary": "Inför den femtionde upplagan visar Göteborg Film Festival Chocolat, Cyclo, The Hurt Locker, Timbuktu och Godland på Bio Capitol 26 till 28 januari. Biljetten kostar 50 SEK och festivalens programmerare presenterar varje visning.",
-   "url": "https://goteborgfilmfestival.se/nyheter/jubileumsprologen",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-09T17:48:43+01:00"
-  },
-  {
-   "id": "8d2628483e47",
-   "published": "2026-12-09",
-   "title": "Göteborg Film Festival öppnar gratis biograf på nya Centralstationen",
-   "summary": "Göteborg Film Festival och Jernhusen visar kortfilmer från tävlingen Startsladden i biografen Grand Central Cinema på stationen Göteborg Grand Central 2 till 4 februari 2027, klockan 13 till 20. Entrén är gratis och kräver ingen förbokning.",
-   "url": "https://goteborgfilmfestival.se/en/news/grand-central-cinema-en",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-09T11:48:27+01:00"
-  },
-  {
-   "id": "07cb270af55f",
-   "published": "2026-12-08",
-   "title": "Doc Lounge Hotspot visade skånsk dokumentärfilm på Moriska Paviljongen",
-   "summary": "Film i Skåne och Doc Lounge höll den första Hotspot-kvällen i Malmö 7 december med avsnitt ur Ivan Blancos SVT-serie Shuno – mitt liv som Dogge, tre nya kortfilmer och långfilmsprojektet Jag är Granit. Region Skåne finansierar evenemanget.",
-   "url": "https://filmiskane.se/sv/artiklar/skanska-kortfilmer-visades-pa-doc-lounge-hotspot-i-malmo",
-   "source": "Film i Skåne",
-   "country": "SE",
-   "topics": [
-    "Utveckling",
-    "Distribution"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "1390b87d7439",
-   "published": "2026-12-08",
-   "title": "Sista utlysningarna i Kreativa Europa MEDIA för 2027 är öppna",
-   "summary": "Norsk filminstitutt meddelar att alla MEDIA-stödordningar för 2027 nu är utlysta, bland annat European Festivals och Talent and Competence. MEDIA-desk Norge har fristerna för ansökningarna.",
-   "url": "https://www.nfi.no/nyheter/siste-runde-med-utlysninger-i-kreativt-europa-media-programmet",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Finansiering"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "2db78236ba1a",
-   "published": "2026-12-08",
-   "title": "Crazy Pictures avslutar inspelningen av ny actionkomedi i Norrköping",
-   "summary": "Filmkollektivet Crazy Pictures har spelat färdigt sin namnlösa actionkomedi efter 56 inspelningsdagar i Norrköping, med Christoffer Nordenrot och Magnus Sundberg i huvudrollerna. Olle Tholén räknar med premiär tidigast julen 2027.",
-   "url": "https://www.moviezine.se/nyheter/crazy-pictures-har-spelat-in-sin-nya-actionkomedi-mz-pa-plats-under-inspelningen",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Produktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "58c1ba49c051",
-   "published": "2026-12-08",
-   "title": "TV 2 visar vårens utbud med Rinnan och humorserien Ut mot havet",
-   "summary": "TV 2 presenterade våren 2027 i Oslo. Thrillerserien Rinnan från Miso Film Norge, regisserad av Kenneth Karlstad, har premiär på TV 2 Play 27 december, och Anagram Norges Ut mot havet kommer under våren.",
-   "url": "https://kommunikasjon.ntb.no/pressemelding/19161994/dette-er-varen-pa-tv-2-dokumentarer-vm-fest-og-hevnen-er-sot?lang=no",
-   "source": "TV 2",
-   "country": "NO",
-   "topics": [
-    "Distribution",
-    "Produktion"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "fa277219d4c7",
-   "published": "2026-12-08",
-   "title": "Ruben Östlund låter publiken stå i centrum för festivalens jubileum",
-   "summary": "Hedersordföranden Ruben Östlund leder en jubileumsshow på Draken där publiken berättar minnen från 50 års Göteborg Film Festival. Festivalen tar emot bidrag till 26 december och pågår 29 januari till 7 februari 2027.",
-   "url": "https://goteborgfilmfestival.se/nyheter/ruben-satter-publiken-i-centrum",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "315c878439ef",
-   "published": "2026-12-08",
-   "title": "Midtnorsk filmsenter flyttar manusstipendets deadline och skärper reglerna för 2027",
-   "summary": "Styrelsen för Midtnorsk filmsenter beslutade den 24 november om justeringar från 1 januari 2027. Manusstipendet för långfilm, drama och spel får deadline 15 november, brådskande dokumentärstöd pausas under vissa perioder och resestöd kräver kollektivtrafik utanför zon A.",
-   "url": "https://midtnorskfilm.no/hjem/?Article=49573",
-   "source": "Midtnorsk filmsenter",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Utveckling",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-09T07:30:00+01:00"
-  },
-  {
-   "id": "7b687a9dfe09",
-   "published": "2026-12-08",
-   "title": "Broen flyttar till Viaplay med alla fyra säsonger",
-   "summary": "Den dansk-svenska kriminalserien Broen ligger sedan den 8 december med samtliga fyra säsonger exklusivt på Viaplay. Den fransk-brittiska nyinspelningen The Tunnel finns på samma tjänst.",
-   "url": "https://kino.dk/nyheder/populaer-dansk-krimiserie-far-nyt-streaminghjem",
-   "source": "Kino.dk",
-   "country": "DK",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-09T07:30:00+01:00"
-  },
-  {
-   "id": "7deb8d4c8823",
-   "published": "2026-12-08",
-   "title": "Rubicon TV gör sex avsnitt av Sagaen om Isfolket för TV 2 och TV4",
-   "summary": "Rubicon TV producerar Sagaen om Isfolket efter Margit Sandemos böcker åt TV 2 i Norge och TV4 i Sverige, med Jarowskij/Yellow Bird som samproducent. Anne Bjørnstad regisserar sex halvtimmesavsnitt som spelas in tidigt 2027 med AI-stödda bildtekniker.",
-   "url": "https://nordicwidescreen.com/2026/12/08/margit-sandemos-47-book-saga-the-ice-people-gets-nordic-tv-adaptation-from-beforeigners-creators/",
-   "source": "Nordic Widescreen",
-   "country": "NO",
-   "topics": [
-    "Produktion",
-    "Samproduktion",
-    "Finansiering"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-09T07:30:00+01:00"
-  },
-  {
-   "id": "2d9c8cae6c69",
-   "published": "2026-12-08",
-   "title": "Finsk-fransk dokumentär om Aki Kaurismäkis filmer visas på Yle Teema",
-   "summary": "Making Movies och franska Les Films d'Ici har samproducerat A niin kuin Aki, Marie-Ève de Graves dokumentär om Aki Kaurismäkis filmer. Arte, CNC, Finlands filmstiftelse, AVEK och Yle finansierar, och filmen har tv-premiär på Yle Teema i januari 2027.",
-   "url": "https://www.sttinfo.fi/tiedote/72569745/making-movies-yhteistuotti-dokumentin-aki-kaurismaen-elokuvista?publisherId=69821855&lang=fi",
-   "source": "STT Info / Making Movies",
-   "country": "FI",
-   "topics": [
-    "Samproduktion",
-    "Finansiering",
-    "Distribution"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-08T17:45:00+01:00"
-  },
-  {
-   "id": "7136397668e3",
-   "published": "2026-12-08",
-   "title": "Kvinde ukendt utan Golden Globe-nominering medan Fjord får fyra",
-   "summary": "May el-Toukhys Guldlejonvinnare Kvinde ukendt fick ingen Golden Globe-nominering. Cristian Mungius Fjord, samproducerad av danska Snowglobe med stöd från Det Danske Filminstitut, fick fyra nomineringar, bland annat för Renate Reinsve. Galan hålls 10 januari 2027.",
-   "url": "https://www.ekkofilm.dk/artikler/golden-globes-forbigar-kvinde-ukendt/",
-   "source": "Ekko",
-   "country": "DK",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-08T15:35:00+01:00"
-  },
-  {
-   "id": "b799bbb84f2d",
-   "published": "2026-12-08",
-   "title": "Finlands filmstiftelse skärper reglerna för stöd till kulturexport",
-   "summary": "Från 1 januari 2027 måste Finlands filmstiftelse få ansökningar om rese- och marknadsföringsstöd senast fyra månader efter evenemanget, och projektstöd söks innan projektet startar. Stiftelsens internationella avdelning har också en enkät öppen till 3 januari 2027.",
-   "url": "https://www.ses.fi/ajankohtaista/kansainvalinen-osasto-tiedottaa-asiakaskysely-muutoksia-tukiin/",
-   "source": "Finlands filmstiftelse",
-   "country": "FI",
-   "topics": [
-    "Finansiering",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-08T15:35:00+01:00"
   }
  ]
 }
