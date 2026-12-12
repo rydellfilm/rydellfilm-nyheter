@@ -1,7 +1,110 @@
 {
- "generatedAt": "2026-12-11T18:09:19+01:00",
+ "generatedAt": "2026-12-12T07:09:19+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "129ef935c43c",
+   "published": "2026-12-11",
+   "title": "Film Stockholm får två miljoner mer till samproduktioner 2027",
+   "summary": "Region Stockholms budget för 2027 höjer Film Stockholms samproduktionsmedel från 20 400 000 SEK till 22 400 000 SEK. Kulturnämnden ska under 2027 tala med Stockholms stad om mer pengar för 2028 och 2029.",
+   "url": "https://filmstockholm.se/2026/12/11/okat-anslag-for-film-stockholms-samproduktioner-2027/",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Finansiering",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "13db0498d213",
+   "published": "2026-12-11",
+   "title": "Längre frist för synpunkter till expertutvalget om upphovsersättning",
+   "summary": "Norsk filmforbund förlänger fristen för synpunkter till expertutvalget från 13 december 2026 till 10 januari 2027. Utvalgets rapport om fördelningsplanen för upphovsersättning presenteras därmed 15 februari 2027.",
+   "url": "https://www.filmforbundet.no/nyheter/fristen-for-innspill-til-ekspertutvalget-er-utvidet-til-10-januar",
+   "source": "Norsk filmforbund",
+   "country": "NO",
+   "topics": [
+    "Avtal & arbetsvillkor"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "36abb537ede3",
+   "published": "2026-12-11",
+   "title": "Norsk filminstitutt ger 53 800 000 NOK till fyra nya långfilmer",
+   "summary": "Norsk filminstitutt beviljar produktionsstöd till Dag Johan Haugeruds Skygger (15 000 000 NOK) och till debutanterna Anna Guttos Ibsens dukkehus (16 700 000 NOK), Robin Jensens samiska skräckfilm Stállu (15 000 000 NOK) och Aslak Danbolts & Theo (7 100 000 NOK).",
+   "url": "https://rushprint.no/2026/12/dag-johan-haugerud-med-en-duett-filmer/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Finansiering",
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "4a31a035fe98",
+   "published": "2026-12-11",
+   "title": "SVT slutar direktsända Guldbaggegalan efter galan 2027",
+   "summary": "SVT sänder Guldbaggegalan direkt för sista gången den 25 januari 2027 och slutar sedan av sparskäl. Programchefen Christina Hill pekar på minskat intresse för branschgalor. Var galan sänds från 2028 är oklart.",
+   "url": "https://www.svt.se/kultur/svt-slutar-sanda-guldbaggegalan-en-foljd-av-svts-besparingar",
+   "source": "SVT Kulturnyheterna",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "62101263e976",
+   "published": "2026-12-11",
+   "title": "Regeringen vill tillåta biovisningar på söndagsförmiddagar",
+   "summary": "Norges regering föreslår en lagändring så att biografer får visa film från klockan 06 på söndagar och helgdagar utan dispens från polisen. Stortinget ska behandla förslaget, och kulturminister Lubna Jaffery utesluter inte att ändringen gäller till påsk.",
+   "url": "https://kino.no/regjeringen-vil-apne-for-kinovisninger-fra-klokken-06-pa-sondager/",
+   "source": "Film & Kino",
+   "country": "NO",
+   "topics": [
+    "Politik & policy",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "a8c39db488bf",
+   "published": "2026-12-11",
+   "title": "Norsk-svenska sciencefictionfilmen Planet börjar spelas in i Norrköping",
+   "summary": "Fredrik S. Hanas långfilmsdebut Planet spelas in från 14 december, mest i Norrköping och Kolmårdsskogen. Magnus Krepper och Josefin Sonck spelar, Patrik Andersson producerar och NonStop Entertainment distribuerar i Sverige.",
+   "url": "https://www.moviezine.se/nyheter/ny-svensk-sci-fi-om-utomjordingar-spelas-in-i-norrkoping",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Produktion",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "badadc0551bf",
+   "published": "2026-12-11",
+   "title": "Refns Her Private Hell blev årets svagast sålda danska biofilm",
+   "summary": "Nicolas Winding Refns Her Private Hell sålde bara 936 biobiljetter i Danmark, minst av årets danska biofilmer, och drog in omkring 1 300 000 USD globalt enligt Ekko. Filmen släpps på strömningstjänster 29 december.",
+   "url": "https://www.ekkofilm.dk/artikler/refn-kravler-op-i-sin-praetentiose-endetarm/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
   {
    "id": "2913c0eec019",
    "published": "2026-12-11",
@@ -16,6 +119,92 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-11T17:51:08+01:00"
+  },
+  {
+   "id": "0b89ffc8708e",
+   "published": "2026-12-10",
+   "title": "Hälften av norska hushåll har strömningsabonnemang med reklam",
+   "summary": "Enligt analysföretaget Mediavision har 49 procent av norska hushåll minst ett betalt strömningsabonnemang med reklam, mot 35 procent ett år tidigare. Det totala antalet betalda strömningsabonnemang i Norge ökade med 13 procent på ett år.",
+   "url": "https://senalnews.com/en/digital/ad-supported-streaming-reached-49-of-norwegian-households",
+   "source": "Señal News",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "22096a5d9e07",
+   "published": "2026-12-10",
+   "title": "Brittiska Slick Films tar option på danska kortfilmen A Family Woman",
+   "summary": "Londonbolaget Slick Films ska utveckla Anna och Linnea Ardens Oscarskvalificerade kortfilm A Family Woman, producerad av Kim Magnusson, till en miniserie. Kortfilmen har Christiane Gjellerup Koch och Mikael Persbrandt i huvudrollerna.",
+   "url": "https://deadline.com/2026/12/danish-short-family-woman-optioned-limited-series-1237246711/",
+   "source": "Deadline",
+   "country": "DK",
+   "topics": [
+    "Utveckling",
+    "Samproduktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "483c5ccb5336",
+   "published": "2026-12-10",
+   "title": "Köpenhamns nya mediefond delar ut 1 620 000 DKK till fem projekt",
+   "summary": "Copenhagen Gaming, Film and Media Fund gör sin första utdelning: fem projekt delar 1 620 000 DKK, bland dem Filmtalents Creatorskolen, Fe Films festival för berättarvärldar och Arkaden Productions Copenhagen Gaming & Film Forum 2027. Resterande 1 380 000 DKK förs över till vårens omgång.",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15336463/fem-nye-projekter-skal-saette-fart-pa-kobenhavns-ambitioner-inden-for-spil-film-og-medier?lang=da",
+   "source": "Copenhagen Capacity (Via Ritzau)",
+   "country": "DK",
+   "topics": [
+    "Finansiering",
+    "Utveckling"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "4ab015d178e5",
+   "published": "2026-12-10",
+   "title": "Norsk filmforbund skjuter upp medlemsomröstning om fiktionsavtal och lågbudgetordning",
+   "summary": "Norsk filmforbund skjuter upp uromröstningen om det sammanslagna fiktionsavtalet och prövoordningen för lågbudgetfiktion, eftersom medlemmarna vill se en färdig vägledning först. Förbundet och Virke ska träffas igen och justera delar av prövoordningen. Nytt datum är inte satt.",
+   "url": "https://www.filmforbundet.no/nyheter/uravstemningen-om-fiksjonsoverenskomsten-og-proveordningen-utsettes",
+   "source": "Norsk filmforbund",
+   "country": "NO",
+   "topics": [
+    "Avtal & arbetsvillkor"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "6fe2a5c4a2c3",
+   "published": "2026-12-10",
+   "title": "Ekko Shortlist Awards delade ut 17 priser till korta filmer",
+   "summary": "Filmtidningen Ekko delade ut 17 priser vid Ekko Shortlist Awards på Bremen Teater 19 november. Søren la Cour Frederiksens Mine øjne, i stykker vann bästa dokumentär, Rasmus Christian Pedersen fick musikpriset för Rødder för andra året i rad och A Good Boy publikens pris.",
+   "url": "https://www.ekkofilm.dk/artikler/den-store-prisfest/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-12T06:50:00+01:00"
+  },
+  {
+   "id": "c20abb5b2354",
+   "published": "2026-12-10",
+   "title": "Tromsø internasjonale filmfestival presenterar hela programmet för 2027",
+   "summary": "Festivalen i Tromsø 18 till 24 januari 2027 öppnar med Amanda Kernells Brace Your Heart och avslutar med Elsinore. I tävlingen om Aurora-priset finns bland andra Luca Guadagnino, Hirokazu Kore-eda och Andrej Zvjagintsev. Biljettsläppet sker 9 januari.",
+   "url": "https://www.tiff.no/en/news/tiff-slipper-hele-programmet",
+   "source": "Tromsø internasjonale filmfestival",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-12T06:50:00+01:00"
   },
   {
    "id": "1f2c882cb5e2",
@@ -247,194 +436,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-10T14:50:57+01:00"
-  },
-  {
-   "id": "65b9a10b3952",
-   "published": "2026-12-10",
-   "title": "Fem nordiska filmer tävlar om Oscarsnominering för bästa internationella film",
-   "summary": "Nordisk Film & TV Fond går igenom Nordens Oscarsbidrag: Kvinde ukendt (DK), Orava (FI), Jörðin undir fótum okkar (IS), Arkipelag (SE) och Markens Grøde (NO). Akademien presenterar sin lista med 15 filmer 15 december och de nominerade 21 januari.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/the-nordic-oscar-submissions-for-2027",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T11:50:47+01:00"
-  },
-  {
-   "id": "1af45f0eb5d1",
-   "published": "2026-12-10",
-   "title": "Svenska actionkomedin Permafrost har premiär på Netflix på Nobeldagen",
-   "summary": "Netflix släpper actionkomedin Permafrost 10 december, där Björn Gustafsson och Aliette Opheim spelar två omaka poliser som ska stoppa ett attentat under Nobelveckan.",
-   "url": "https://www.moviezine.se/nyheter/aliette-opheim-infor-action-premiaren-pa-netflix-jag-hatar-action",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "49576de75bcd",
-   "published": "2026-12-09",
-   "title": "Norsk filminstitutt söker regissör till Cinekid Directors LAB 2027",
-   "summary": "Norsk filminstitutt och Cinekid väljer gemensamt en norsk regissör med ett nästan produktionsklart barnfilms- eller barnserieprojekt till verkstaden i Amsterdam 11 till 15 april 2027. Ansökan går direkt till Cinekid senast 11 januari 2027.",
-   "url": "https://www.nfi.no/nyheter/utlysning-workshop-for-regiutvikling-av-barnefilm-og-serier",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Utveckling"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "524619b2253e",
-   "published": "2026-12-09",
-   "title": "Nostradamus Talks avslutas med samtal om kulturellt värde",
-   "summary": "Göteborg Film Festivals podcastserie Nostradamus Talks släpper sitt tredje och sista avsnitt 10 december. Irina Ignatiew-Lemke från European Film Promotion leder ett samtal om hur berättelsers kulturella värde kan mätas bortom tittarsiffror och intäkter.",
-   "url": "https://www.goteborgfilmfestival.se/en/news/podcast-alert-nostradamus-talks-final-episode",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "078b617863aa",
-   "published": "2026-12-09",
-   "title": "Pigedyr tävlar på Sundance och Kvinde ukendt visas i Spotlight",
-   "summary": "Det Danske Filminstitut meddelar att Selma Sunnivas debutfilm Pigedyr, efter Cecilie Linds roman, får världspremiär i World Cinema Dramatic Competition på Sundance 2027. May el-Toukhys Guldlejonvinnare Kvinde ukendt får amerikansk premiär i sektionen Spotlight.",
-   "url": "https://presse-fotos.dk/trier-datter-og-venedig-vinders-film-udtaget-til-filmfestival/",
-   "source": "Ritzau / Det Danske Filminstitut",
-   "country": "DK",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:49:00+01:00"
-  },
-  {
-   "id": "737fa3c27ede",
-   "published": "2026-12-09",
-   "title": "Två finländska regissörers filmer valda till Sundance 2027",
-   "summary": "Naima Mohamuds debut Halima visas i sektionen Family Matinee och Elin Grönbloms svensk-finländska Verenimijät i Midnight när Sundance hålls i Boulder 21 till 31 januari 2027. Båda filmerna har stöd från Finlands filmstiftelse och Yle.",
-   "url": "https://www.episodi.fi/uutiset/kaksi-suomalaisohjaajan-elokuvaa-arvostetulle-elokuvafestivaalille-somalityton-kasvutarina-ja-psykologinen-trilleri-valittiin-sundanceen/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:49:00+01:00"
-  },
-  {
-   "id": "d7996e9b8a3f",
-   "published": "2026-12-09",
-   "title": "L/over leder Kultainen Venla med sex nomineringar",
-   "summary": "Televisioakatemia har utsett finalisterna till Kultainen Venla. Bästa dramaserie står mellan L/over – ikuisesti minun (MTV, Gutsy Pictures), Munkkivuori (Elisa Viihde, Rabbit Films) och Fokus (Yle, Poolgirl Productions). Galan sänds 29 januari 2027 från Messukeskus i Helsingfors.",
-   "url": "https://www.episodi.fi/uutiset/krista-kosonen-ja-jani-volanen-kisaavat-samasta-palkinnosta-venla-finalistit-julkistettiin/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-10T06:49:00+01:00"
-  },
-  {
-   "id": "305d1248b8f0",
-   "published": "2026-12-09",
-   "title": "TV 2 Danmark ber om ursäkt för realityserien Alle elsker Rasmus",
-   "summary": "TV 2 Danmark kallar Alle elsker Rasmus oetisk och säger att serien aldrig borde ha gjorts. Serien är borttagen, vd Anne Engdal Stig Christensen har avgått och kanalens granskning skulle redovisas 10 december.",
-   "url": "https://www.c21media.net/news/tv2-makes-unreserved-apology-for-everyone-loves-rasmus-ahead-of-inquiry-results/",
-   "source": "C21Media",
-   "country": "DK",
-   "topics": [
-    "Politik & policy",
-    "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T06:46:10+01:00"
-  },
-  {
-   "id": "1f16966f202c",
-   "published": "2026-12-09",
-   "title": "Julenissens verksted tillbaka som etta på norska biotoppen",
-   "summary": "Den animerade barnfilmen Julenissens verksted av Rasmus A. Sivertsen och Mette Tange lockade över 26 000 besökare förra veckan och har nu 202 835 totalt, före The Hunger Games med drygt 17 000.",
-   "url": "https://rushprint.no/2026/12/julenissens-verksted-rett-til-topps-igjen/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "4d8b29cf5569",
-   "published": "2026-12-09",
-   "title": "Elin Grönbloms skräckfilm Bloodsuckers väljs till Sundance",
-   "summary": "Mylla Films skräckthriller Bloodsuckers visas för första gången i sektionen Midnight på Sundance i Boulder 21 till 31 januari 2027. Svenska Filminstitutet och SVT finansierade filmen via Moving Sweden, och Nonstop Entertainment har svensk biopremiär 26 februari 2027.",
-   "url": "https://www.mynewsdesk.com/se/svenska-filminstitutet/pressreleases/elin-groenbloms-bloodsuckers-faar-vaerldspremiaer-paa-sundance-filmfestival-3486427",
-   "source": "Svenska Filminstitutet",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Finansiering"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "75cf0c3d5076",
-   "published": "2026-12-09",
-   "title": "Sex Blekingeprojekt får särskilt produktionsstöd från Filmregion Sydost",
-   "summary": "Filmregion Sydost fördelar 750 000 SEK av Region Blekinges särskilda produktionsstöd till sex projekt, bland andra Grevens tid med 200 000 SEK och Arne goes to space med 150 000 SEK. Tretton projekt sökte totalt 2 435 000 SEK.",
-   "url": "https://filmregionsydost.se/aktuellt/de-beviljades-sarskild-produktionsstod-blekinge/",
-   "source": "Filmregion Sydost",
-   "country": "SE",
-   "topics": [
-    "Finansiering",
-    "Utveckling"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "9c61fcd362f8",
-   "published": "2026-12-09",
-   "title": "Netflix visar första bilderna från svenska kostymdramat Von Fersens",
-   "summary": "Amanda Adolfsson regisserar Netflixfilmen Von Fersens med Christian Fandango som Axel von Fersen och Alva Bratt som Sophie von Fersen. Manuset är skrivet av Tove Forsman, Sofie Forsman och Gustav Tegby, och filmen har premiär 2027.",
-   "url": "https://www.moviezine.se/nyheter/forsta-titten-pa-netflix-nya-svenska-kostymdrama-von-fersens",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Produktion",
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T06:46:00+01:00"
-  },
-  {
-   "id": "b3235528dafb",
-   "published": "2026-12-09",
-   "title": "Kulturarbetare fyller riksdagens läktare under kulturdebatten",
-   "summary": "Scen & Film, Centrumbildningarna och MDT samlar kulturarbetare på riksdagens åhörarläktare fredag 11 december klockan 12 till 15. Aktionen Kulturtåget protesterar mot att kulturens andel av statsbudgeten krymper.",
-   "url": "https://scenochfilm.se/11-12-kulturtaget-i-riksdagen/",
-   "source": "Scen & Film",
-   "country": "SE",
-   "topics": [
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T06:46:00+01:00"
   }
  ]
 }
