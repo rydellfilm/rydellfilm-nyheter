@@ -1,7 +1,67 @@
 {
- "generatedAt": "2026-12-12T07:09:19+01:00",
+ "generatedAt": "2026-12-13T07:09:25+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "3a9e4f24b337",
+   "published": "2026-12-11",
+   "title": "Pigedyr samproduceras med franska Slot Machine och når danska biografer i februari",
+   "summary": "Selma Sunnivas debutfilm Pigedyr produceras av Manna Film med franska Slot Machine som samproducent och stöd från Det Danske Filminstitut genom New Danish Screen, FilmFyn, DR och Creative Europe MEDIA. Angel Films har dansk biopremiär 25 februari 2027.",
+   "url": "https://cineuropa.org/en/newsdetail/498368/",
+   "source": "Cineuropa",
+   "country": "DK",
+   "topics": [
+    "Samproduktion",
+    "Distribution",
+    "Finansiering"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-13T06:58:00+01:00"
+  },
+  {
+   "id": "4a36362956fa",
+   "published": "2026-12-11",
+   "title": "Clara Vidas kortfilm Vem ska älska Sally? tävlar i Startsladden",
+   "summary": "Malmöbolaget Carbs Films kortfilm i regi av Clara Vida, samproducerad av Film i Skåne och SVT med stöd från Svenska Filminstitutet, är en av åtta filmer i Göteborg Film Festivals tävling Startsladden. Premiären sker på Biograf Draken 31 januari 2027.",
+   "url": "https://filmiskane.se/sv/?post_type=post&p=10715",
+   "source": "Film i Skåne",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-13T06:58:00+01:00"
+  },
+  {
+   "id": "ee8a9dc6c6d4",
+   "published": "2026-12-11",
+   "title": "Rushprints redaktör föreslår tjugo regler för en ny sorts norsk krigsfilm",
+   "summary": "Kjetil Lismoen, redaktör för Rushprint, menar att Norsk filminstitutts produktionsstöd har skapat ett litet krigsindustriellt komplex kring ockupationsdramer. Han listar tjugo dogmer, bland annat inga hjältar i huvudrollen, ingen explosiv action och en lågbudgetfilm utan marknadsbedömt stöd.",
+   "url": "https://rushprint.no/2026/12/20-dogmer-for-en-ny-type-krigsfilm/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Politik & policy",
+    "Produktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-13T06:58:00+01:00"
+  },
+  {
+   "id": "f0319b045921",
+   "published": "2026-12-11",
+   "title": "Norska julfilmen Mysteriepakken finns nu på Netflix",
+   "summary": "Netflix lägger från 11 december ut Silje Evensmo Jacobsens Mysteriepakken, byggd på en sann historia om en familj som i 22 år fått ett mystiskt julpaket. Regissören tillhör själv familjen som filmen skildrar.",
+   "url": "https://www.moviezine.no/nyheter/arets-mest-mystiske-norske-julefilm-na-strommeklar-pa-netflix",
+   "source": "MovieZine Norge",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-13T06:58:00+01:00"
+  },
   {
    "id": "129ef935c43c",
    "published": "2026-12-11",
@@ -119,6 +179,37 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-11T17:51:08+01:00"
+  },
+  {
+   "id": "602a88c08824",
+   "published": "2026-12-10",
+   "title": "Skånska filmfestivaler samlades och redovisade jubileer och publikrekord",
+   "summary": "Film i Skånes festivalmöte 4 december samlade bland andra Lilla Filmfestivalen i Båstad, som fyllde 30 år, samt Doc Lounge och IFEMA+ i Malmö, som fyllde 20. Latinamerika i Fokus slog publikrekord med omkring 1 500 besökare.",
+   "url": "https://filmiskane.se/sv/?post_type=post&p=10700",
+   "source": "Film i Skåne",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-13T06:58:00+01:00"
+  },
+  {
+   "id": "cdc960ba93df",
+   "published": "2026-12-10",
+   "title": "Filmkraft Rogaland fördelar 1 000 000 NOK till fem av 22 projekt",
+   "summary": "Styrelsen för Filmkraft Rogaland beviljade 10 december 1 000 000 NOK till fem av 22 sökta projekt, tre utvecklingsstöd och två produktionsstöd. Dokumentärer fick 70 procent av beloppet och fiktion, inklusive dramaserier, 30 procent.",
+   "url": "https://filmkraft.no/uncategorized/tildelinger-etter-styremote-10-desember-2026/",
+   "source": "Filmkraft Rogaland",
+   "country": "NO",
+   "topics": [
+    "Finansiering",
+    "Utveckling",
+    "Produktion"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-13T06:58:00+01:00"
   },
   {
    "id": "0b89ffc8708e",
@@ -349,93 +440,6 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "c8fb76db1521",
-   "published": "2026-12-10",
-   "title": "Producenter vill skilja det nationella filmpriset från Haugesundfestivalen",
-   "summary": "Producenterna Synnøve Hørsdal (Maipo) och Ivar Køhn (Rubicon) kritiserar Rødts förslag att behålla Amanda i Haugesund och försvarar det nya nationella filmpriset som Virke Produsentforeningen och Norske Filmdistributørers forening äger.",
-   "url": "https://rushprint.no/2026/12/verre-kan-det-nesten-ikke-bli/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Politik & policy",
-    "Festivaler & priser"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "cc88de793dd5",
-   "published": "2026-12-10",
-   "title": "Lars Horntveth Norges kandidat till HARPA-priset 2027",
-   "summary": "Kompositören Lars Horntveth representerar Norge i HARPA Nordic Film Composers Award 2027 med musiken till dramaserien Ølhunden Berit. Priset delas ut den 13 februari under Nordic Film Music Days i Berlin.",
-   "url": "https://rushprint.no/2026/12/lars-horntveth-nominert-til-harpa-award-2027/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "ee35bf5eeab2",
-   "published": "2026-12-10",
-   "title": "Erik Leijonborgs Doktor Glas finns nu på SVT Play",
-   "summary": "Erik Leijonborgs moderna tolkning av Hjalmar Söderbergs roman Doktor Glas har släppts på SVT Play. Isac Calmroth spelar titelrollen och har medverkat i manuset, medan Christian Fandango och Thea Sofie Loch Næss spelar paret Gregorius.",
-   "url": "https://www.moviezine.se/nyheter/doktor-glas-svt-play",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "043f6a7f62c0",
-   "published": "2026-12-10",
-   "title": "Sex nordiska titlar visas på Sundance när festivalen flyttar till Boulder",
-   "summary": "Nordisk Film & TV Fond lyfter fram Pigedyr, Bloodsuckers, Halima, Turninn och den delvis danska Animal Mother på Sundance i Boulder 21 till 31 januari 2027. Fonden har stött Bloodsuckers och Halima och toppfinansierat Kvinde ukendt, som visas i Spotlight.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/five-nordic-titles-set-for-world-premieres-as-sundance-moves-to-boulder",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Festivaler & priser",
-    "Finansiering"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-10T14:50:57+01:00"
-  },
-  {
-   "id": "21e75647a0b0",
-   "published": "2026-12-10",
-   "title": "Agneta Perman blir svensk ledamot i Nordisk Film & TV Fonds styrelse",
-   "summary": "Agneta Perman, exekutiv producent på Sveriges Television, utsågs 8 december till Sveriges representant i Nordisk Film & TV Fonds styrelse. Hon ersätter Sveriges Televisions dramachef Johanna Gårdare och sitter resten av mandatperioden, till 2028.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/new-board-member-for-nordisk-film-tv-fond",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T14:50:57+01:00"
-  },
-  {
-   "id": "231df86ce38c",
-   "published": "2026-12-10",
-   "title": "Nordiska stillbildsfotografer berättar hur filmens affischbild kommer till",
-   "summary": "Nordisk Film & TV Fond intervjuar stillbildsfotograferna Malla Hukkanen från Finland, Rolf Konow från Danmark och Nadja Hallström från Sverige. De iscensätter bilder efter inspelningen, och Konows bild från Pelle Erövraren blev filmens affisch.",
-   "url": "https://nordiskfilmogtvfond.com/news/stories/from-set-to-poster-how-nordic-still-photographers-create-a-films-public-face",
-   "source": "Nordisk Film & TV Fond",
-   "country": "NORDEN",
-   "topics": [
-    "Produktion",
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-10T14:50:57+01:00"
   }
  ]
 }
