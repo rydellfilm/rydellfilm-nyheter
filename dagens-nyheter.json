@@ -1,7 +1,66 @@
 {
- "generatedAt": "2026-12-13T07:09:25+01:00",
+ "generatedAt": "2026-12-14T07:09:24+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "3168d48ee867",
+   "published": "2026-12-13",
+   "title": "RÚV:s kritiker välkomnar andra säsongen av Pabbahelgar",
+   "summary": "Brynja Hjálmsdóttir och Ólafur Alexander i RÚV-programmet Miðstöðin ser Fleiri pabbahelgar, uppföljaren till dramakomedin Pabbahelgar från 2019, som ett välkommet tillskott. Serien följer trebarnsmamman Karen som slutar dejta för att lära sig älska sig själv.",
+   "url": "https://kvikmyndir.is/ruv-gagnrynendur-fleiri-pabbahelgar-kaerkomin-vidbot-i-floruna",
+   "source": "kvikmyndir.is",
+   "country": "IS",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-14T07:30:00+01:00"
+  },
+  {
+   "id": "3e79d384662d",
+   "published": "2026-12-13",
+   "title": "TV 2 kan skjuta upp nästa säsong av Forræder efter Wallbridgefallet",
+   "summary": "TV 2:s tillförordnade innehållschef Frederik Lauesen säger i Presselogen att kanalen ännu inte vet om nästa säsong av Forræder med Martin Johannes Larsen sänds som planerat. Larsen ska vara med och avgöra saken efter fallet Alle elsker Rasmus.",
+   "url": "https://soundvenue.com/film/2026/12/tv-2-overvejer-at-udskyde-eller-aflyse-forraeder-premiere-efter-alle-elsker-rasmus-sagen-709277",
+   "source": "Soundvenue",
+   "country": "DK",
+   "topics": [
+    "Distribution",
+    "Produktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-14T07:30:00+01:00"
+  },
+  {
+   "id": "4638daa3a33c",
+   "published": "2026-12-13",
+   "title": "Sveriges Oscarsbidrag Arkipelag kommer på strömning den 23 december",
+   "summary": "Alex Schulmans regidebut Arkipelag, med Gustaf Skarsgård, Fares Fares och Linus Wahlgren som tre pappor på en skolresa i skärgården, släpps för strömning 23 december. Filmen är Sveriges bidrag till Oscarsgalan.",
+   "url": "https://moviezine.se/nyheter/sveriges-oscarsbidrag-arkipelag-slapps-pa-streaming-lagom-till-jul",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Distribution",
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-14T07:30:00+01:00"
+  },
+  {
+   "id": "b8202469f261",
+   "published": "2026-12-13",
+   "title": "Drive Studios ber om ursäkt för samtal till Rasmus Wallbridges flickvän",
+   "summary": "Kasper Fredshavn, vd för Drive Studios och ordförande i Producentforeningen, säger till Politiken att bolagets samtal till Rasmus Wallbridges flickvän under Alle elsker Rasmus var fel och ber om ursäkt. Wallbridge berättade om samtalet i DR:s podcast Genstart.",
+   "url": "https://soundvenue.com/film/2026/12/drive-studios-kommenterer-kontroversielt-opkald-til-rasmus-wallbridges-kaereste-709280",
+   "source": "Soundvenue",
+   "country": "DK",
+   "topics": [
+    "Avtal & arbetsvillkor",
+    "Produktion"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-14T07:30:00+01:00"
+  },
   {
    "id": "3a9e4f24b337",
    "published": "2026-12-11",
@@ -381,64 +440,6 @@
     "Festivaler & priser"
    ],
    "format": "Dokumentär",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "8b0d8979def5",
-   "published": "2026-12-10",
-   "title": "TV 2 avskedar redaktören bakom idén till Alle elsker Rasmus",
-   "summary": "TV 2 har avskedat programredaktören Mads Elias Højbjerg Ravn, som var med och tog fram idén till Alle elsker Rasmus och var exekutiv producent. Enligt Ekko har fallet hittills kostat tre chefer på TV 2 jobbet.",
-   "url": "https://www.ekkofilm.dk/artikler/tv-2-fyrer-idemanden-bag-skandaleserie/",
-   "source": "Filmmagasinet Ekko",
-   "country": "DK",
-   "topics": [
-    "Personal & tillsättningar"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "b144e7e44f20",
-   "published": "2026-12-10",
-   "title": "TV 2:s granskning kallar Alle elsker Rasmus ett av de allvarligaste etiska fallen",
-   "summary": "TV 2 har publicerat sin interna rapport om dolda kameraserien Alle elsker Rasmus. Tittarnas redaktör Lars Bennike konstaterar att TV 2 och Drive Studios lät förväntningen om en kärleksförklaring till Rasmus Wallbridge ersätta de etiska övervägandena.",
-   "url": "https://www.ekkofilm.dk/artikler/en-af-de-alvorligste-medieetiske-sager/",
-   "source": "Filmmagasinet Ekko",
-   "country": "DK",
-   "topics": [
-    "Produktion",
-    "Politik & policy"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "c214dc5a3b62",
-   "published": "2026-12-10",
-   "title": "Isländska budgetutskottet vill höja filmfonden med 315,2 miljoner kronor",
-   "summary": "Majoriteten i Altingets budgetutskott föreslår att Kvikmyndasjóður får 1 677,5 miljoner ISK 2027, upp från 1 362,3 miljoner ISK, samt en ny festivalfond på 50 miljoner ISK som Kvikmyndamiðstöð Íslands ska fördela.",
-   "url": "https://klapptre.is/2026/12/10/fjarlaganefnd-leggur-til-ad-framlog-til-kvikmyndasjods-verdi-aukin/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Finansiering",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "c509da648a04",
-   "published": "2026-12-10",
-   "title": "Linda Hambäcks animerade Dante går upp på svenska biografer",
-   "summary": "Linda Hambäcks animerade långfilm Dante, i original Dante & miljonerna, har svensk biopremiär 11 december. LEE Film står för produktionen och manuset är skrivet av Jessika Jankert och Linda Hambäck.",
-   "url": "https://nordiskfilmogtvfond.com/trailer/dante",
-   "source": "Nordisk Film & TV Fond",
-   "country": "SE",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
    "addedAt": "2026-12-11T07:40:00+01:00"
   }
  ]
