@@ -1,7 +1,22 @@
 {
- "generatedAt": "2026-12-14T15:09:17+01:00",
+ "generatedAt": "2026-12-14T18:09:24+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "3ac3cacef635",
+   "published": "2026-12-14",
+   "title": "Henrik Norlén blir programledare för Guldbaggegalan 2027",
+   "summary": "Skådespelaren Henrik Norlén leder den 62:a Guldbaggegalan 25 januari 2027, meddelar Svenska Filminstitutet. Han är med när nomineringarna presenteras i Bio Victor på Filmhuset 15 december klockan 10.00.",
+   "url": "https://www.mynewsdesk.com/se/svenska-filminstitutet/pressreleases/henrik-norlen-leder-guldbaggegalan-3488123",
+   "source": "Svenska Filminstitutet",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Personal & tillsättningar"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-14T17:50:35+01:00"
+  },
   {
    "id": "3168d48ee867",
    "published": "2026-12-13",
@@ -428,20 +443,6 @@
     "Produktion"
    ],
    "format": "Serie",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "527ffb43d43e",
-   "published": "2026-12-10",
-   "title": "Gunnar Iversen kallar stödet till norsk dokumentärfilm kulturell säkerhet",
-   "summary": "Rushprints kritiker Gunnar Iversen menar att 2026 blev ett starkt dokumentärår och lyfter fram Hex, Mysteriepakken och Grete og den cubanske pianisten. Han hävdar att Norge inte har råd att försvaga stödet till dokumentärfilm.",
-   "url": "https://rushprint.no/2026/12/fornyelse-og-kultursikkerhet/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Politik & policy"
-   ],
-   "format": "Dokumentär",
    "addedAt": "2026-12-11T07:40:00+01:00"
   }
  ]
