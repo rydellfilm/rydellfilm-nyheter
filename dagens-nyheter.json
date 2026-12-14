@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T07:09:24+01:00",
+ "generatedAt": "2026-12-14T15:09:17+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
   {
@@ -60,6 +60,22 @@
    ],
    "format": "Serie",
    "addedAt": "2026-12-14T07:30:00+01:00"
+  },
+  {
+   "id": "126bff103eac",
+   "published": "2026-12-11",
+   "title": "Film i Väst åttadubblar sin insats i kortfilmstävlingen Startsladden",
+   "summary": "Film i Väst höjer sin samproduktionsinsats i Göteborg Film Festivals Startsladden från 25 000 SEK till 200 000 SEK. Fyra av de åtta nominerade kortfilmerna är samproducerade av Film i Väst, och vinnaren utses på Biograf Draken 31 januari 2027.",
+   "url": "https://www.mynewsdesk.com/se/filmivast/pressreleases/film-i-vaest-staerker-svensk-kortfilm-med-hoejd-insats-i-startsladden-3487222",
+   "source": "Film i Väst",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Finansiering",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-14T14:51:30+01:00"
   },
   {
    "id": "3a9e4f24b337",
@@ -424,20 +440,6 @@
    "country": "NO",
    "topics": [
     "Politik & policy"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "6ffb4b9791be",
-   "published": "2026-12-10",
-   "title": "Hollywood Reporter räknar Póstkort till möjliga Oscarskandidater",
-   "summary": "Freyja Kristinsdóttirs korta dokumentär Póstkort finns bland 59 filmer som Scott Feinberg på The Hollywood Reporter ser som tänkbara i kategorin kort dokumentärfilm. Akademien presenterar sin kortlista med 15 filmer den 15 december 2026.",
-   "url": "https://klapptre.is/2026/12/10/hollywood-reporter-telur-postkort-eiga-moguleika-a-oskarstilnefningu/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Festivaler & priser"
    ],
    "format": "Dokumentär",
    "addedAt": "2026-12-11T07:40:00+01:00"
