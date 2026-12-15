@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-15T07:09:21+01:00",
+ "generatedAt": "2026-12-15T09:09:18+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "112b062f3e3f",
+   "published": "2026-12-14",
+   "title": "Göteborg Film Festival presenterar fyra nya filmer och sin avslutningsfilm",
+   "summary": "Göteborg Film Festival visar Anton Källrots Tryck på knappen! som avslutningsfilm i världspremiär 6 februari 2027. Festivalen lägger också till Florian Zellers Bunker, Lance Hammers Queen at Sea och Grant Gees Everybody Digs Bill Evans med Anders Danielsen Lie.",
+   "url": "https://goteborgfilmfestival.se/en/news/four-new-films-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T08:55:00+01:00"
+  },
   {
    "id": "1427229b6cf7",
    "published": "2026-12-14",
@@ -433,21 +447,6 @@
     "Distribution"
    ],
    "format": "Bransch",
-   "addedAt": "2026-12-12T06:50:00+01:00"
-  },
-  {
-   "id": "22096a5d9e07",
-   "published": "2026-12-10",
-   "title": "Brittiska Slick Films tar option på danska kortfilmen A Family Woman",
-   "summary": "Londonbolaget Slick Films ska utveckla Anna och Linnea Ardens Oscarskvalificerade kortfilm A Family Woman, producerad av Kim Magnusson, till en miniserie. Kortfilmen har Christiane Gjellerup Koch och Mikael Persbrandt i huvudrollerna.",
-   "url": "https://deadline.com/2026/12/danish-short-family-woman-optioned-limited-series-1237246711/",
-   "source": "Deadline",
-   "country": "DK",
-   "topics": [
-    "Utveckling",
-    "Samproduktion"
-   ],
-   "format": "Serie",
    "addedAt": "2026-12-12T06:50:00+01:00"
   }
  ]
