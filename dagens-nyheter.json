@@ -1,7 +1,111 @@
 {
- "generatedAt": "2026-12-14T21:09:19+01:00",
+ "generatedAt": "2026-12-15T07:09:21+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "1427229b6cf7",
+   "published": "2026-12-14",
+   "title": "Film Stockholm öppnar ansökan till talangprogrammet Debut 6",
+   "summary": "Film Stockholm söker tre långfilmsprojekt från debuterande regissörer till Film Stockholm Debut 6 tillsammans med Stockholms Filmfestival och Centrum för Dramatik. Programmet startar våren 2027 och sista ansökningsdag är 24 februari 2027.",
+   "url": "https://filmstockholm.se/2026/12/14/sok-till-langfilmsprogrammet-film-stockholm-debut-3/",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Utveckling",
+    "Finansiering"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
+  {
+   "id": "4047789c6b20",
+   "published": "2026-12-14",
+   "title": "Två norska debutfilmer får premiär på Tromsø internasjonale filmfestival",
+   "summary": "Sonja Evang och Per Schreiner debuterar som långfilmsregissörer med Utro, sex monologer om otrohet producerade av Odd Einar Ingebretsen. Tone Grøttjord-Glennes dokumentär To av ti om ett gymnasieår har också premiär på festivalen.",
+   "url": "https://rushprint.no/2026/12/regidebut-av-schreiner-og-evang-far-premiere-pa-tiff/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
+  {
+   "id": "4e05021856c1",
+   "published": "2026-12-14",
+   "title": "Guttorm Petterson kritiserar planerna på ett nytt nationellt filmpris",
+   "summary": "Förre chefen för Film & Kino, Guttorm Petterson, menar i Rushprint att ett särskilt bidrag från Norsk filminstitutt för att rädda Amandaprisen bryter mot armlängdsprincipen. Han försvarar att priset delas ut i Haugesund.",
+   "url": "https://rushprint.no/2026/12/latterlig-argumentasjon/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Politik & policy",
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
+  {
+   "id": "625824fbf990",
+   "published": "2026-12-14",
+   "title": "Finsk thriller och svenskt projekt prisas i Les Arcs",
+   "summary": "Mikko Myllylahtis Mystery of the Autumn Killer från Aamu Film Company vann Eurimages utvecklingspris på 20 000 euro i Les Arcs. Svenska 18 Weeks tog ArteKinos internationella pris på 6 000 euro.",
+   "url": "https://deadline.com/2026/12/les-arcs-industry-village-2026-winners-mikko-myllylahti-1237249737/",
+   "source": "Deadline",
+   "country": "NORDEN",
+   "topics": [
+    "Festivaler & priser",
+    "Utveckling",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
+  {
+   "id": "70c504ecee59",
+   "published": "2026-12-14",
+   "title": "Norsk filminstitutt stöder fyra nordiska samproduktioner med norska delägare",
+   "summary": "Norsk filminstitutt ger 9 300 000 NOK till fyra spelfilmer med utländsk huvudproducent: Máttaráhkká, Miss Monty, Per Flys Peer Gynt-film och Frelle Petersens Verdensmand. Rundan fick 18 ansökningar.",
+   "url": "https://www.nfi.no/nyheter/9-3-millioner-kroner-til-fire-nordiske-samproduksjoner",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Finansiering",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
+  {
+   "id": "b2629af69052",
+   "published": "2026-12-14",
+   "title": "Anton Källrots satir Tryck på knappen avslutar Göteborg Film Festival",
+   "summary": "Anton Källrots satiriska roadmovie Tryck på knappen! får världspremiär som avslutningsfilm på Göteborg Film Festival 6 februari 2027 och går upp på bio i hela Sverige 23 april 2027. Noah Taylor och Ylva Olaison spelar i filmen.",
+   "url": "https://www.moviezine.se/nyheter/trailer-tryck-pa-knappen",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
+  {
+   "id": "f1dd9d189d6b",
+   "published": "2026-12-14",
+   "title": "Norska Low Expectations säljs till över 30 länder",
+   "summary": "Salaud Morisset har sålt Eivind Landsviks Low Expectations med Marie Ulven till bland annat Japan, Mexiko, Ukraina och Bulgarien. Filmen får nu premiär i över 30 länder, däribland USA via Sumerian Pictures och Storbritannien via Conic.",
+   "url": "https://www.screendaily.com/news/norwegian-music-drama-low-expectations-reaches-new-heights-with-sales-to-30-plus-territories/5223346.article",
+   "source": "Screen Daily",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
   {
    "id": "3ac3cacef635",
    "published": "2026-12-14",
@@ -271,6 +375,22 @@
    "addedAt": "2026-12-11T17:51:08+01:00"
   },
   {
+   "id": "7581c3648600",
+   "published": "2026-12-10",
+   "title": "Vestdanske filmpengar gav 279 miljoner kronor i regional omsättning",
+   "summary": "En rapport från Seismonaut visar att Den Vestdanske Filmpulje stödde 110 film- och tv-produktioner 2022 till 2025. De gav 279 000 000 DKK i regional omsättning och 929 årsverk; varje kommunal krona gav fem kronor tillbaka.",
+   "url": "https://filmpuljen.dk/nyheder/2026/dansk-film-har-slaaet-roedder-i-vestdanmark",
+   "source": "Den Vestdanske Filmpulje",
+   "country": "DK",
+   "topics": [
+    "Finansiering",
+    "Produktion",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-15T07:45:00+01:00"
+  },
+  {
    "id": "602a88c08824",
    "published": "2026-12-10",
    "title": "Skånska filmfestivaler samlades och redovisade jubileer och publikrekord",
@@ -329,121 +449,6 @@
    ],
    "format": "Serie",
    "addedAt": "2026-12-12T06:50:00+01:00"
-  },
-  {
-   "id": "483c5ccb5336",
-   "published": "2026-12-10",
-   "title": "Köpenhamns nya mediefond delar ut 1 620 000 DKK till fem projekt",
-   "summary": "Copenhagen Gaming, Film and Media Fund gör sin första utdelning: fem projekt delar 1 620 000 DKK, bland dem Filmtalents Creatorskolen, Fe Films festival för berättarvärldar och Arkaden Productions Copenhagen Gaming & Film Forum 2027. Resterande 1 380 000 DKK förs över till vårens omgång.",
-   "url": "https://via.ritzau.dk/pressemeddelelse/15336463/fem-nye-projekter-skal-saette-fart-pa-kobenhavns-ambitioner-inden-for-spil-film-og-medier?lang=da",
-   "source": "Copenhagen Capacity (Via Ritzau)",
-   "country": "DK",
-   "topics": [
-    "Finansiering",
-    "Utveckling"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-12T06:50:00+01:00"
-  },
-  {
-   "id": "4ab015d178e5",
-   "published": "2026-12-10",
-   "title": "Norsk filmforbund skjuter upp medlemsomröstning om fiktionsavtal och lågbudgetordning",
-   "summary": "Norsk filmforbund skjuter upp uromröstningen om det sammanslagna fiktionsavtalet och prövoordningen för lågbudgetfiktion, eftersom medlemmarna vill se en färdig vägledning först. Förbundet och Virke ska träffas igen och justera delar av prövoordningen. Nytt datum är inte satt.",
-   "url": "https://www.filmforbundet.no/nyheter/uravstemningen-om-fiksjonsoverenskomsten-og-proveordningen-utsettes",
-   "source": "Norsk filmforbund",
-   "country": "NO",
-   "topics": [
-    "Avtal & arbetsvillkor"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-12T06:50:00+01:00"
-  },
-  {
-   "id": "6fe2a5c4a2c3",
-   "published": "2026-12-10",
-   "title": "Ekko Shortlist Awards delade ut 17 priser till korta filmer",
-   "summary": "Filmtidningen Ekko delade ut 17 priser vid Ekko Shortlist Awards på Bremen Teater 19 november. Søren la Cour Frederiksens Mine øjne, i stykker vann bästa dokumentär, Rasmus Christian Pedersen fick musikpriset för Rødder för andra året i rad och A Good Boy publikens pris.",
-   "url": "https://www.ekkofilm.dk/artikler/den-store-prisfest/",
-   "source": "Ekko",
-   "country": "DK",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-12T06:50:00+01:00"
-  },
-  {
-   "id": "c20abb5b2354",
-   "published": "2026-12-10",
-   "title": "Tromsø internasjonale filmfestival presenterar hela programmet för 2027",
-   "summary": "Festivalen i Tromsø 18 till 24 januari 2027 öppnar med Amanda Kernells Brace Your Heart och avslutar med Elsinore. I tävlingen om Aurora-priset finns bland andra Luca Guadagnino, Hirokazu Kore-eda och Andrej Zvjagintsev. Biljettsläppet sker 9 januari.",
-   "url": "https://www.tiff.no/en/news/tiff-slipper-hele-programmet",
-   "source": "Tromsø internasjonale filmfestival",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-12T06:50:00+01:00"
-  },
-  {
-   "id": "1f2c882cb5e2",
-   "published": "2026-12-10",
-   "title": "Ulaa Salims Candy Kings öppnar filmfestivalen i Rotterdam",
-   "summary": "Ulaa Salims tredje långfilm Candy Kings får världspremiär som öppningsfilm på International Film Festival Rotterdam, som pågår 28 januari till 7 februari 2027. Det Danske Filminstitut lyfter valet som en stark internationell plattform för filmen.",
-   "url": "https://www.dfi.dk/english/news/candy-kings-open-international-film-festival-rotterdam",
-   "source": "Det Danske Filminstitut",
-   "country": "DK",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "3395f3888e5e",
-   "published": "2026-12-10",
-   "title": "Maria Sødahl får Europarådets Audentiapris för Paradis",
-   "summary": "Eurimages och filmfestivalen Crime and Punishment gav Audentiapriset för bästa kvinnliga regissör, 30 000 euro, till Maria Sødahl för den dansk-norska samproduktionen Paradis.",
-   "url": "https://rushprint.no/2026/12/maria-sodahl-er-tildelt-audentia-prisen/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "491dcae08a1b",
-   "published": "2026-12-10",
-   "title": "Anu Sinisalo ny i rollistan när Syke går in på säsong 25",
-   "summary": "Sjukhusdramat Syke, producerat av Yellow Film & TV, får premiär för sin 25:e säsong på Ruutu+ den 31 december, en vecka tidigare än planerat. Anu Sinisalo spelar en ny sjuksköterska på traumaavdelningen.",
-   "url": "https://www.episodi.fi/uutiset/anu-sinisalo-liittyy-suosikkisarjan-nayttelijakaartiin-sykkeessa-aloittaa-uusi-hoitaja/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Produktion",
-    "Distribution"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-11T07:40:00+01:00"
-  },
-  {
-   "id": "4a5e570ecc5f",
-   "published": "2026-12-10",
-   "title": "Rasmus Wallbridge berättar om ersättning och press kring TV 2-serien",
-   "summary": "Komikern Rasmus Wallbridge säger att han erbjöds 250 000 DKK för att godkänna att serien sändes. Drive Studios vd Kasper Fredshavn ber om ursäkt men bestrider villkoren och uppger att budgeten innehöll ett sexsiffrigt belopp till Wallbridge.",
-   "url": "https://www.ekkofilm.dk/artikler/de-har-ladet-mig-tro-at-jeg-var-noget/",
-   "source": "Filmmagasinet Ekko",
-   "country": "DK",
-   "topics": [
-    "Avtal & arbetsvillkor",
-    "Produktion"
-   ],
-   "format": "Serie",
-   "addedAt": "2026-12-11T07:40:00+01:00"
   }
  ]
 }
