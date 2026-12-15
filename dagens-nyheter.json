@@ -1,7 +1,50 @@
 {
- "generatedAt": "2026-12-15T09:09:18+01:00",
+ "generatedAt": "2026-12-15T12:09:26+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "18189f5b962b",
+   "published": "2026-12-15",
+   "title": "Nordisk Film & TV Fond skärper kraven för stöd till branschinitiativ",
+   "summary": "Från 1 mars 2027 kan arrangörer av branschinitiativ söka stöd från Nordisk Film & TV Fond först när minst 40 procent av budgeten är bekräftad. Finansieringsplanen ska anges i sökandens nationella valuta.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/upcoming-change-in-nordisk-film-tv-fonds-guidelines-for-industry-initiatives",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Finansiering",
+    "Politik & policy"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-15T11:52:00+01:00"
+  },
+  {
+   "id": "78773f409fc6",
+   "published": "2026-12-15",
+   "title": "Jävla karlar leder Guldbaggenomineringarna med nio nomineringar",
+   "summary": "Svenska Filminstitutet presenterar nomineringarna till den 62:a Guldbaggegalan på Cirkus 25 januari 2027. Jävla karlar får nio nomineringar, Arkipelag och Biodlaren åtta var och Arne Goes to Space fem. Totalt nomineras 23 svenska filmer.",
+   "url": "https://en.pressroom.filminstitutet.se/pressreleases/nominees-announced-for-the-2027-guldbagge-awards-3488282",
+   "source": "Svenska Filminstitutet",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-15T11:52:00+01:00"
+  },
+  {
+   "id": "88ef2d7e4a72",
+   "published": "2026-12-15",
+   "title": "Nordiska filmer och serier vann över 200 internationella priser 2026",
+   "summary": "Nordisk Film & TV Fond sammanställer årets internationella priser: två Oscar, en Guldpalm för Fjord, ett Guldlejon för Kvinde ukendt samt flera europeiska filmpriser. Affeksjonsverdi och Mr. Nobody Against Putin tog varsin Oscar.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/2026-overview-of-nordic-titles-winning-international-awards",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-15T11:52:00+01:00"
+  },
   {
    "id": "112b062f3e3f",
    "published": "2026-12-14",
@@ -403,51 +446,6 @@
    ],
    "format": "Bransch",
    "addedAt": "2026-12-15T07:45:00+01:00"
-  },
-  {
-   "id": "602a88c08824",
-   "published": "2026-12-10",
-   "title": "Skånska filmfestivaler samlades och redovisade jubileer och publikrekord",
-   "summary": "Film i Skånes festivalmöte 4 december samlade bland andra Lilla Filmfestivalen i Båstad, som fyllde 30 år, samt Doc Lounge och IFEMA+ i Malmö, som fyllde 20. Latinamerika i Fokus slog publikrekord med omkring 1 500 besökare.",
-   "url": "https://filmiskane.se/sv/?post_type=post&p=10700",
-   "source": "Film i Skåne",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-13T06:58:00+01:00"
-  },
-  {
-   "id": "cdc960ba93df",
-   "published": "2026-12-10",
-   "title": "Filmkraft Rogaland fördelar 1 000 000 NOK till fem av 22 projekt",
-   "summary": "Styrelsen för Filmkraft Rogaland beviljade 10 december 1 000 000 NOK till fem av 22 sökta projekt, tre utvecklingsstöd och två produktionsstöd. Dokumentärer fick 70 procent av beloppet och fiktion, inklusive dramaserier, 30 procent.",
-   "url": "https://filmkraft.no/uncategorized/tildelinger-etter-styremote-10-desember-2026/",
-   "source": "Filmkraft Rogaland",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Utveckling",
-    "Produktion"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-13T06:58:00+01:00"
-  },
-  {
-   "id": "0b89ffc8708e",
-   "published": "2026-12-10",
-   "title": "Hälften av norska hushåll har strömningsabonnemang med reklam",
-   "summary": "Enligt analysföretaget Mediavision har 49 procent av norska hushåll minst ett betalt strömningsabonnemang med reklam, mot 35 procent ett år tidigare. Det totala antalet betalda strömningsabonnemang i Norge ökade med 13 procent på ett år.",
-   "url": "https://senalnews.com/en/digital/ad-supported-streaming-reached-49-of-norwegian-households",
-   "source": "Señal News",
-   "country": "NO",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-12T06:50:00+01:00"
   }
  ]
 }
