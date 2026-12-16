@@ -1,7 +1,52 @@
 {
- "generatedAt": "2026-12-16T07:09:26+01:00",
+ "generatedAt": "2026-12-16T15:09:29+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "026cfbbebda9",
+   "published": "2026-12-16",
+   "title": "Film Stockholm söker dokumentärfilmare till Tempo Talent Lab 2027",
+   "summary": "Film Stockholm tar emot ansökningar till Tempo Talent Lab 2027, ett avgiftsfritt program för dokumentärfilmare i början av karriären i Stockholms län, knutet till Tempo dokumentärfestival. Sista ansökningsdag är 18 januari 2027.",
+   "url": "https://filmstockholm.se/2026/12/16/sok-till-tempo-talent-lab-2027/",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Utveckling",
+    "Festivaler & priser"
+   ],
+   "format": "Dokumentär",
+   "addedAt": "2026-12-16T14:52:00+01:00"
+  },
+  {
+   "id": "2c3a5b420a17",
+   "published": "2026-12-16",
+   "title": "Film Stockholm kräver hållbarhetsrapport enligt NES av sina samproduktioner",
+   "summary": "Film Stockholm tillämpar sedan 1 oktober 2026 den nordiska miljöstandarden NES. Långfilmer och tv-serier där Film Stockholm satsar mer än 500 000 kronor ska rapportera sitt hållbarhetsarbete enligt standarden till huvudfinansiären.",
+   "url": "https://filmstockholm.se/2026/12/16/film-stockholm-anvander-nes-for-hallbarhetsrapportering/",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Produktion",
+    "Politik & policy",
+    "Samproduktion"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-16T14:52:00+01:00"
+  },
+  {
+   "id": "24e23aa61a7e",
+   "published": "2026-12-15",
+   "title": "SF Studios får tolv Guldbaggenomineringar, nio för Jävla karlar",
+   "summary": "SF Studios filmer får tolv nomineringar till Guldbaggen 2027: Jävla karlar nio, Resan till Piemonte, Skurkarnas skurk och Flaggan en var. Vinnarna utses på galan på Cirkus i Stockholm den 25 januari 2027.",
+   "url": "https://press-international.sfstudios.se/post/bloody-men-leads-the-guldbaggen-race-with-nine-nominations-sf-st",
+   "source": "SF Studios",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-16T14:52:00+01:00"
+  },
   {
    "id": "076d12aef649",
    "published": "2026-12-15",
@@ -393,52 +438,6 @@
     "Festivaler & priser"
    ],
    "format": "Bransch",
-   "addedAt": "2026-12-15T07:45:00+01:00"
-  },
-  {
-   "id": "625824fbf990",
-   "published": "2026-12-14",
-   "title": "Finsk thriller och svenskt projekt prisas i Les Arcs",
-   "summary": "Mikko Myllylahtis Mystery of the Autumn Killer från Aamu Film Company vann Eurimages utvecklingspris på 20 000 euro i Les Arcs. Svenska 18 Weeks tog ArteKinos internationella pris på 6 000 euro.",
-   "url": "https://deadline.com/2026/12/les-arcs-industry-village-2026-winners-mikko-myllylahti-1237249737/",
-   "source": "Deadline",
-   "country": "NORDEN",
-   "topics": [
-    "Festivaler & priser",
-    "Utveckling",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-15T07:45:00+01:00"
-  },
-  {
-   "id": "70c504ecee59",
-   "published": "2026-12-14",
-   "title": "Norsk filminstitutt stöder fyra nordiska samproduktioner med norska delägare",
-   "summary": "Norsk filminstitutt ger 9 300 000 NOK till fyra spelfilmer med utländsk huvudproducent: Máttaráhkká, Miss Monty, Per Flys Peer Gynt-film och Frelle Petersens Verdensmand. Rundan fick 18 ansökningar.",
-   "url": "https://www.nfi.no/nyheter/9-3-millioner-kroner-til-fire-nordiske-samproduksjoner",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-15T07:45:00+01:00"
-  },
-  {
-   "id": "b2629af69052",
-   "published": "2026-12-14",
-   "title": "Anton Källrots satir Tryck på knappen avslutar Göteborg Film Festival",
-   "summary": "Anton Källrots satiriska roadmovie Tryck på knappen! får världspremiär som avslutningsfilm på Göteborg Film Festival 6 februari 2027 och går upp på bio i hela Sverige 23 april 2027. Noah Taylor och Ylva Olaison spelar i filmen.",
-   "url": "https://www.moviezine.se/nyheter/trailer-tryck-pa-knappen",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser",
-    "Distribution"
-   ],
-   "format": "Film",
    "addedAt": "2026-12-15T07:45:00+01:00"
   }
  ]
