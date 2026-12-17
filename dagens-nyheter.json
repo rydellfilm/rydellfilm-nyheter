@@ -1,7 +1,54 @@
 {
- "generatedAt": "2026-12-17T12:09:16+01:00",
+ "generatedAt": "2026-12-17T15:09:20+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "305efeb66b29",
+   "published": "2026-12-17",
+   "title": "Eye Eye Pictures bygger vidare på framgångarna med Fjord",
+   "summary": "Det norska bolaget, som leds av Andrea Berentsen Ottmar och Dyveke Bjørkly Graver, har ett tjugotal projekt i utveckling. Fjord finns på tre Oscarslistor och bolaget samproducerar Ruben Östlunds The Entertainment System is Down.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/from-fjord-to-the-oscars-eye-eye-pictures-rides-the-norwegian-wave",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NO",
+   "topics": [
+    "Samproduktion",
+    "Finansiering",
+    "Utveckling",
+    "Festivaler & priser"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-17T14:51:00+01:00"
+  },
+  {
+   "id": "857e1d4bcf75",
+   "published": "2026-12-17",
+   "title": "Juryn för Nordic Series Script Award 2027 är utsedd",
+   "summary": "Milad Alami, Alex Høgh Andersen, Marta Balaga och Irina Ignatiew-Lemke utser vinnaren av priset på 200 000 NOK. De nominerade presenteras 7 januari och vinnaren 2 februari 2027 på TV Drama Vision i Göteborg.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/jury-annoucement-for-the-nordic-series-script-award-2027",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Festivaler & priser"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-17T14:51:00+01:00"
+  },
+  {
+   "id": "8f6a8a3d99c2",
+   "published": "2026-12-17",
+   "title": "Nordisk Film & TV Fond beviljar cirka 39,7 miljoner NOK under fjärde kvartalet",
+   "summary": "Fonden gav 37 110 000 NOK i produktionsstöd till 21 projekt, däribland nio långfilmer, två dramaserier och tio dokumentärer. Störst belopp fick norska serien Royal Blood med 6 300 000 NOK, medan Stiklestad och Like a Brother fick 4 000 000 NOK var.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/nordisk-film-tv-fonds-support-during-the-fourth-quarter-of-2026",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Finansiering",
+    "Produktion",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-17T14:51:00+01:00"
+  },
   {
    "id": "88208ee0832f",
    "published": "2026-12-17",
@@ -394,50 +441,6 @@
    "country": "DK",
    "topics": [
     "Personal & tillsättningar"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-16T07:30:00+01:00"
-  },
-  {
-   "id": "69900c4a34d0",
-   "published": "2026-12-15",
-   "title": "Tre svenska filmer kvar på Oscarsakademins kortlistor",
-   "summary": "Alex Schulmans Arkipelag finns bland 15 filmer på kortlistan för bästa internationella film. De animerade kortfilmerna Please av Anna Mantzaris och The End av Niki Lindroth von Bahr går vidare i kortfilmskategorin. Nomineringarna presenteras 21 januari 2027.",
-   "url": "https://pressroom.filminstitutet.se/pressreleases/tre-svenska-filmer-paa-oscars-shortlists-3488577",
-   "source": "Svenska Filminstitutet",
-   "country": "SE",
-   "topics": [
-    "Festivaler & priser"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-16T07:30:00+01:00"
-  },
-  {
-   "id": "a11028814e00",
-   "published": "2026-12-15",
-   "title": "FilmFyns stöd gav upp till 172 årsverken på Fyn 2025",
-   "summary": "FilmFyn gav 40 700 000 DKK till 25 produktioner 2025, som väntas spendera 62 600 000 DKK på Fyn. Varje krona från kommunerna gav 4,11 kronor i lokal omsättning enligt rapporten Film bærer frugt, som presenterades för Folketingets kulturutskott.",
-   "url": "https://filmfyn.dk/op-til-172-arsvaerk-og-en-landsdel-pa-laerredet/",
-   "source": "FilmFyn",
-   "country": "DK",
-   "topics": [
-    "Finansiering",
-    "Politik & policy"
-   ],
-   "format": "Bransch",
-   "addedAt": "2026-12-16T07:30:00+01:00"
-  },
-  {
-   "id": "b37523375c92",
-   "published": "2026-12-15",
-   "title": "Finlands filmstiftelse gav 716 200 euro till biografutrustning 2026",
-   "summary": "Finlands filmstiftelse delade 2026 ut 716 200 EUR i utrustnings- och renoveringsstöd till biografer, varav 250 000 EUR var riksdagens särskilda anslag till 13 kommuner. Vid decembermötet fick elva projekt 114 300 EUR.",
-   "url": "https://www.ses.fi/ajankohtaista/laitehankintatuki-vahvisti-suomen-laajaa-elokuvateatterikenttaa-myos-vuonna-2026/",
-   "source": "Suomen elokuvasäätiö",
-   "country": "FI",
-   "topics": [
-    "Finansiering",
-    "Distribution"
    ],
    "format": "Bransch",
    "addedAt": "2026-12-16T07:30:00+01:00"
