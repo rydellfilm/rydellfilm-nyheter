@@ -1,7 +1,38 @@
 {
- "generatedAt": "2026-12-17T09:09:25+01:00",
+ "generatedAt": "2026-12-17T12:09:16+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "88208ee0832f",
+   "published": "2026-12-17",
+   "title": "Nordiska tv-kanaler håller nivån medan globala strömningstjänster drar ned på drama",
+   "summary": "Globala strömningstjänster släppte 25 procent färre nya nordiska dramatitlar 2026 än 2025, enligt Mediavision. Lokala tv-kanaler står nu för nära tre fjärdedelar av nyheterna, och danska fiktionsinvesteringar väntas sjunka från 674 till 624 miljoner DKK.",
+   "url": "https://nordiskfilmogtvfond.com/news/stories/scripted-nordic-broadcasters-hold-steady-as-global-streamers-scale-back",
+   "source": "Nordisk Film & TV Fond",
+   "country": "NORDEN",
+   "topics": [
+    "Produktion",
+    "Finansiering",
+    "Distribution"
+   ],
+   "format": "Bransch",
+   "addedAt": "2026-12-17T11:52:00+01:00"
+  },
+  {
+   "id": "f0cb2ee361c8",
+   "published": "2026-12-17",
+   "title": "Johannes Nyholms Weird Elliot öppnar Göteborg Film Festivals femtionde upplaga",
+   "summary": "Göteborg Film Festival öppnar den 29 januari 2027 med världspremiären av Johannes Nyholms Weird Elliot på Draken. HOBAB producerar med Film i Väst, Filmpool Nord, Sveriges Television och BALDR Film, och filmen tävlar även i den nordiska tävlingen.",
+   "url": "https://goteborgfilmfestival.se/en/news/johannes-nyholms-weird-elliot-inviger-festivalen-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivaler & priser",
+    "Samproduktion"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-17T11:52:00+01:00"
+  },
   {
    "id": "0b60523fbffd",
    "published": "2026-12-17",
@@ -409,36 +440,6 @@
     "Distribution"
    ],
    "format": "Bransch",
-   "addedAt": "2026-12-16T07:30:00+01:00"
-  },
-  {
-   "id": "d72593de45a3",
-   "published": "2026-12-15",
-   "title": "Norsk filminstitutt stöder två debutdokumentärer om lantbruk och skog",
-   "summary": "Norsk filminstitutt ger 1 500 000 NOK till Bonden Roxana från Indie Film AS om en rumänsk kvinna som blir bonde i Norge, och 965 000 NOK via debutordningen Neo till Even Grimsgaards Samliv från Mer Film AS.",
-   "url": "https://rushprint.no/2026/12/uvanlige-blikk-pa-norsk-landbruk-og-biologisk-mangfold/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Finansiering",
-    "Produktion"
-   ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-16T07:30:00+01:00"
-  },
-  {
-   "id": "d97585011d37",
-   "published": "2026-12-15",
-   "title": "Delvis norskproducerade Fjord på tre av Oscarsakademins kortlistor",
-   "summary": "Rumänska Fjord, inspelad i Norge, finns på kortlistorna för internationell film, rollbesättning och foto. Ben'Imana, samproducerad av norska DUOfilm via Sørfond, och den norska kortfilmen Trio går också vidare. Nomineringsomröstningen pågår 11 till 15 januari 2027.",
-   "url": "https://rushprint.no/2026/12/fjord-pa-tre-av-kortlistene-til-oscar/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
    "addedAt": "2026-12-16T07:30:00+01:00"
   }
  ]
