@@ -1,104 +1,122 @@
 {
- "generatedAt": "2026-12-17T15:09:20+01:00",
+ "generatedAt": "2026-12-17T18:09:23+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
   {
    "id": "305efeb66b29",
    "published": "2026-12-17",
-   "title": "Eye Eye Pictures bygger vidare på framgångarna med Fjord",
-   "summary": "Det norska bolaget, som leds av Andrea Berentsen Ottmar och Dyveke Bjørkly Graver, har ett tjugotal projekt i utveckling. Fjord finns på tre Oscarslistor och bolaget samproducerar Ruben Östlunds The Entertainment System is Down.",
+   "title": "Eye Eye Pictures builds on the success of Fjord",
+   "summary": "The Norwegian company, led by Andrea Berentsen Ottmar and Dyveke Bjørkly Graver, has around twenty projects in development. Fjord is on three Oscar shortlists, and the company is co-producing Ruben Östlund's The Entertainment System is Down.",
    "url": "https://nordiskfilmogtvfond.com/news/stories/from-fjord-to-the-oscars-eye-eye-pictures-rides-the-norwegian-wave",
    "source": "Nordisk Film & TV Fond",
    "country": "NO",
    "topics": [
-    "Samproduktion",
-    "Finansiering",
-    "Utveckling",
-    "Festivaler & priser"
+    "Co-production",
+    "Financing",
+    "Development",
+    "Festivals & awards"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T14:51:00+01:00"
+   "addedAt": "2026-12-17T14:51:00+01:00",
+   "title_sv": "Eye Eye Pictures bygger vidare på framgångarna med Fjord",
+   "summary_sv": "Det norska bolaget, som leds av Andrea Berentsen Ottmar och Dyveke Bjørkly Graver, har ett tjugotal projekt i utveckling. Fjord finns på tre Oscarslistor och bolaget samproducerar Ruben Östlunds The Entertainment System is Down.",
+   "lang": "en"
   },
   {
    "id": "857e1d4bcf75",
    "published": "2026-12-17",
-   "title": "Juryn för Nordic Series Script Award 2027 är utsedd",
-   "summary": "Milad Alami, Alex Høgh Andersen, Marta Balaga och Irina Ignatiew-Lemke utser vinnaren av priset på 200 000 NOK. De nominerade presenteras 7 januari och vinnaren 2 februari 2027 på TV Drama Vision i Göteborg.",
+   "title": "Jury named for the Nordic Series Script Award 2027",
+   "summary": "Milad Alami, Alex Høgh Andersen, Marta Balaga and Irina Ignatiew-Lemke will choose the winner of the 200 000 NOK prize. The nominees are announced on 7 January and the winner on 2 February 2027 at TV Drama Vision in Göteborg.",
    "url": "https://nordiskfilmogtvfond.com/news/stories/jury-annoucement-for-the-nordic-series-script-award-2027",
    "source": "Nordisk Film & TV Fond",
    "country": "NORDEN",
    "topics": [
-    "Festivaler & priser"
+    "Festivals & awards"
    ],
-   "format": "Serie",
-   "addedAt": "2026-12-17T14:51:00+01:00"
+   "format": "Series",
+   "addedAt": "2026-12-17T14:51:00+01:00",
+   "title_sv": "Juryn för Nordic Series Script Award 2027 är utsedd",
+   "summary_sv": "Milad Alami, Alex Høgh Andersen, Marta Balaga och Irina Ignatiew-Lemke utser vinnaren av priset på 200 000 NOK. De nominerade presenteras 7 januari och vinnaren 2 februari 2027 på TV Drama Vision i Göteborg.",
+   "lang": "en"
   },
   {
    "id": "8f6a8a3d99c2",
    "published": "2026-12-17",
-   "title": "Nordisk Film & TV Fond beviljar cirka 39,7 miljoner NOK under fjärde kvartalet",
-   "summary": "Fonden gav 37 110 000 NOK i produktionsstöd till 21 projekt, däribland nio långfilmer, två dramaserier och tio dokumentärer. Störst belopp fick norska serien Royal Blood med 6 300 000 NOK, medan Stiklestad och Like a Brother fick 4 000 000 NOK var.",
+   "title": "Nordisk Film & TV Fond awards about 39.7 million NOK in the fourth quarter",
+   "summary": "The fund gave 37 110 000 NOK in production support to 21 projects, including nine feature films, two drama series and ten documentaries. The largest sum, 6 300 000 NOK, went to the Norwegian series Royal Blood, while Stiklestad and Like a Brother received 4 000 000 NOK each.",
    "url": "https://nordiskfilmogtvfond.com/news/stories/nordisk-film-tv-fonds-support-during-the-fourth-quarter-of-2026",
    "source": "Nordisk Film & TV Fond",
    "country": "NORDEN",
    "topics": [
-    "Finansiering",
-    "Produktion",
+    "Financing",
+    "Production",
     "Distribution"
    ],
-   "format": "Bransch",
-   "addedAt": "2026-12-17T14:51:00+01:00"
+   "format": "Industry",
+   "addedAt": "2026-12-17T14:51:00+01:00",
+   "title_sv": "Nordisk Film & TV Fond beviljar cirka 39,7 miljoner NOK under fjärde kvartalet",
+   "summary_sv": "Fonden gav 37 110 000 NOK i produktionsstöd till 21 projekt, däribland nio långfilmer, två dramaserier och tio dokumentärer. Störst belopp fick norska serien Royal Blood med 6 300 000 NOK, medan Stiklestad och Like a Brother fick 4 000 000 NOK var.",
+   "lang": "en"
   },
   {
    "id": "88208ee0832f",
    "published": "2026-12-17",
-   "title": "Nordiska tv-kanaler håller nivån medan globala strömningstjänster drar ned på drama",
-   "summary": "Globala strömningstjänster släppte 25 procent färre nya nordiska dramatitlar 2026 än 2025, enligt Mediavision. Lokala tv-kanaler står nu för nära tre fjärdedelar av nyheterna, och danska fiktionsinvesteringar väntas sjunka från 674 till 624 miljoner DKK.",
+   "title": "Nordic TV channels hold steady while global streamers cut back on drama",
+   "summary": "Global streaming services released 25 percent fewer new Nordic drama titles in 2026 than in 2025, according to Mediavision. Local TV channels now account for nearly three quarters of new releases, and Danish fiction investment is expected to fall from 674 to 624 million DKK.",
    "url": "https://nordiskfilmogtvfond.com/news/stories/scripted-nordic-broadcasters-hold-steady-as-global-streamers-scale-back",
    "source": "Nordisk Film & TV Fond",
    "country": "NORDEN",
    "topics": [
-    "Produktion",
-    "Finansiering",
+    "Production",
+    "Financing",
     "Distribution"
    ],
-   "format": "Bransch",
-   "addedAt": "2026-12-17T11:52:00+01:00"
+   "format": "Industry",
+   "addedAt": "2026-12-17T11:52:00+01:00",
+   "title_sv": "Nordiska tv-kanaler håller nivån medan globala strömningstjänster drar ned på drama",
+   "summary_sv": "Globala strömningstjänster släppte 25 procent färre nya nordiska dramatitlar 2026 än 2025, enligt Mediavision. Lokala tv-kanaler står nu för nära tre fjärdedelar av nyheterna, och danska fiktionsinvesteringar väntas sjunka från 674 till 624 miljoner DKK.",
+   "lang": "en"
   },
   {
    "id": "f0cb2ee361c8",
    "published": "2026-12-17",
-   "title": "Johannes Nyholms Weird Elliot öppnar Göteborg Film Festivals femtionde upplaga",
-   "summary": "Göteborg Film Festival öppnar den 29 januari 2027 med världspremiären av Johannes Nyholms Weird Elliot på Draken. HOBAB producerar med Film i Väst, Filmpool Nord, Sveriges Television och BALDR Film, och filmen tävlar även i den nordiska tävlingen.",
+   "title": "Johannes Nyholm's Weird Elliot opens the 50th Göteborg Film Festival",
+   "summary": "Göteborg Film Festival opens on 29 January 2027 with the world premiere of Johannes Nyholm's Weird Elliot at Draken. HOBAB produces with Film i Väst, Filmpool Nord, Sveriges Television and BALDR Film, and the film also competes in the Nordic competition.",
    "url": "https://goteborgfilmfestival.se/en/news/johannes-nyholms-weird-elliot-inviger-festivalen-en",
    "source": "Göteborg Film Festival",
    "country": "SE",
    "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
+    "Festivals & awards",
+    "Co-production"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T11:52:00+01:00"
+   "addedAt": "2026-12-17T11:52:00+01:00",
+   "title_sv": "Johannes Nyholms Weird Elliot öppnar Göteborg Film Festivals femtionde upplaga",
+   "summary_sv": "Göteborg Film Festival öppnar den 29 januari 2027 med världspremiären av Johannes Nyholms Weird Elliot på Draken. HOBAB producerar med Film i Väst, Filmpool Nord, Sveriges Television och BALDR Film, och filmen tävlar även i den nordiska tävlingen.",
+   "lang": "en"
   },
   {
    "id": "0b60523fbffd",
    "published": "2026-12-17",
-   "title": "Sveriges Television startar eftersnacket Serienördarna kring nya Harry Potter-serien",
-   "summary": "Kulturnyheterna i Sveriges Television gör sju avsnitt av Serienördarna med kritikerna Lydia Farran-Lee och Kim Veerabuthroo Nordberg om HBO:s Harry Potter-serie. Premiär på SVT Play den 25 december och i SVT från den 30 december.",
+   "title": "Sveriges Television launches Serienördarna talk show about the new Harry Potter series",
+   "summary": "Kulturnyheterna at Sveriges Television is making seven episodes of Serienördarna with critics Lydia Farran-Lee and Kim Veerabuthroo Nordberg about HBO's Harry Potter series. It premieres on SVT Play on 25 December and on SVT from 30 December.",
    "url": "https://omoss.svt.se/arkiv/nyhetsarkiv/2026-12-17-svt-startar-bokcirkel-for-tv-serier.html",
    "source": "Sveriges Television",
    "country": "SE",
    "topics": [
     "Distribution"
    ],
-   "format": "Serie",
-   "addedAt": "2026-12-17T08:51:05+01:00"
+   "format": "Series",
+   "addedAt": "2026-12-17T08:51:05+01:00",
+   "title_sv": "Sveriges Television startar eftersnacket Serienördarna kring nya Harry Potter-serien",
+   "summary_sv": "Kulturnyheterna i Sveriges Television gör sju avsnitt av Serienördarna med kritikerna Lydia Farran-Lee och Kim Veerabuthroo Nordberg om HBO:s Harry Potter-serie. Premiär på SVT Play den 25 december och i SVT från den 30 december.",
+   "lang": "en"
   },
   {
    "id": "a4d031aa2e45",
    "published": "2026-12-17",
-   "title": "Resan till Piemonte släpps digitalt efter över 125 000 biobesök",
-   "summary": "Alexandra-Therese Keinings feelgoodfilm Resan till Piemonte får hempremiär på SF Anytime och för digitalt köp den 17 december. Filmen har sålt över 125 000 biobiljetter.",
+   "title": "Resan till Piemonte released digitally after more than 125 000 cinema admissions",
+   "summary": "Alexandra-Therese Keining's feel-good film Resan till Piemonte gets its home premiere on SF Anytime and for digital purchase on 17 December. The film has sold more than 125 000 cinema tickets.",
    "url": "https://www.moviezine.se/nyheter/feelgood-med-helena-bergstrom-nu-kan-du-se-resan-till-piemonte-hemma",
    "source": "MovieZine",
    "country": "SE",
@@ -106,73 +124,88 @@
     "Distribution"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Resan till Piemonte släpps digitalt efter över 125 000 biobesök",
+   "summary_sv": "Alexandra-Therese Keinings feelgoodfilm Resan till Piemonte får hempremiär på SF Anytime och för digitalt köp den 17 december. Filmen har sålt över 125 000 biobiljetter.",
+   "lang": "en"
   },
   {
    "id": "0167c5f86ad3",
    "published": "2026-12-16",
-   "title": "Fredrik S. Hana får Filmkrafts första motströmsstipendium",
-   "summary": "Filmkraft delar ut Vegar Hoels motströmsstipendium på 75 000 NOK för första gången, till Fredrik S. Hana. Han spelar just nu in långfilmen Planet i Norrköping med Magnus Krepper och utvecklar kortfilmen Mancave till långfilm.",
+   "title": "Fredrik S. Hana receives Filmkraft's first counter-current grant",
+   "summary": "Filmkraft awards Vegar Hoel's counter-current grant of 75 000 NOK for the first time, to Fredrik S. Hana. He is currently shooting the feature film Planet in Norrköping with Magnus Krepper and developing his short film Mancave into a feature.",
    "url": "https://filmkraft.no/fremsiden/fredrik-s-hana-far-det-forste-motstromsstipendet/",
    "source": "Filmkraft Rogaland",
    "country": "NO",
    "topics": [
-    "Festivaler & priser",
-    "Produktion"
+    "Festivals & awards",
+    "Production"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Fredrik S. Hana får Filmkrafts första motströmsstipendium",
+   "summary_sv": "Filmkraft delar ut Vegar Hoels motströmsstipendium på 75 000 NOK för första gången, till Fredrik S. Hana. Han spelar just nu in långfilmen Planet i Norrköping med Magnus Krepper och utvecklar kortfilmen Mancave till långfilm.",
+   "lang": "en"
   },
   {
    "id": "2f058abbed00",
    "published": "2026-12-16",
-   "title": "Danska kortfilmen En familiekvinde och American Doctor på Oscarslistor",
-   "summary": "Utöver Kvinde ukendt finns två filmer med danskt deltagande på Oscarsakademins korta listor: kortfilmen En familiekvinde av systrarna Anna och Linnea Arden, producerad med Kim Magnusson, samt dokumentären American Doctor med danska Kirstine Barfod som producent och Elk Film som samproducent. Nomineringarna kommer 21 januari 2027.",
+   "title": "Danish short En familiekvinde and American Doctor on Oscar shortlists",
+   "summary": "Besides Kvinde ukendt, two films with Danish involvement are on the Academy's shortlists: the short En familiekvinde by sisters Anna and Linnea Arden, produced with Kim Magnusson, and the documentary American Doctor with Danish producer Kirstine Barfod and Elk Film as co-producer. Nominations come on 21 January 2027.",
    "url": "https://www.ekkofilm.dk/artikler/flere-danskere-i-spil-til-oscar/",
    "source": "Ekko",
    "country": "DK",
    "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
+    "Festivals & awards",
+    "Co-production"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Danska kortfilmen En familiekvinde och American Doctor på Oscarslistor",
+   "summary_sv": "Utöver Kvinde ukendt finns två filmer med danskt deltagande på Oscarsakademins korta listor: kortfilmen En familiekvinde av systrarna Anna och Linnea Arden, producerad med Kim Magnusson, samt dokumentären American Doctor med danska Kirstine Barfod som producent och Elk Film som samproducent. Nomineringarna kommer 21 januari 2027.",
+   "lang": "en"
   },
   {
    "id": "2fa0ee86c134",
    "published": "2026-12-16",
-   "title": "Två norska långfilmer får världspremiär i Rotterdam",
-   "summary": "Camilla Figenschous Bekjennelsen tävlar i Tiger Competition och Arild Fröhlichs Vampyr i Big Screen Competition på filmfestivalen i Rotterdam 28 januari till 7 februari 2027. Norsk filminstitutt har stöttat filmerna med 7 700 000 NOK respektive 18 200 000 NOK.",
+   "title": "Two Norwegian feature films get world premieres in Rotterdam",
+   "summary": "Camilla Figenschou's Bekjennelsen competes in the Tiger Competition and Arild Fröhlich's Vampyr in the Big Screen Competition at the Rotterdam film festival, 28 January to 7 February 2027. The Norwegian Film Institute supported the films with 7 700 000 NOK and 18 200 000 NOK respectively.",
    "url": "https://www.nfi.no/nyheter/to-norske-spillefilmer-faar-verdenspremiere-paa-filmfestivalen-i-rotterdam",
    "source": "Norsk filminstitutt",
    "country": "NO",
    "topics": [
-    "Festivaler & priser",
-    "Finansiering"
+    "Festivals & awards",
+    "Financing"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Två norska långfilmer får världspremiär i Rotterdam",
+   "summary_sv": "Camilla Figenschous Bekjennelsen tävlar i Tiger Competition och Arild Fröhlichs Vampyr i Big Screen Competition på filmfestivalen i Rotterdam 28 januari till 7 februari 2027. Norsk filminstitutt har stöttat filmerna med 7 700 000 NOK respektive 18 200 000 NOK.",
+   "lang": "en"
   },
   {
    "id": "71cd7c8b72ae",
    "published": "2026-12-16",
-   "title": "Film Stockholm marknadsför regionen som inspelningsplats i Spanien",
-   "summary": "Film Stockholm höll 26 möten på Shooting Locations Marketplace i Valladolid och träffade Sveriges ambassadör i Madrid. I oktober visade Film Stockholm och Norwegian Film Commission sex utländska producenter och platsscouter skärgården och staden.",
+   "title": "Film Stockholm promotes the region as a filming location in Spain",
+   "summary": "Film Stockholm held 26 meetings at the Shooting Locations Marketplace in Valladolid and met Sweden's ambassador in Madrid. In October, Film Stockholm and Norwegian Film Commission showed six foreign producers and location scouts the archipelago and the city.",
    "url": "https://filmstockholm.se/?post_type=post&p=27912",
    "source": "Film Stockholm",
    "country": "SE",
    "topics": [
-    "Produktion",
-    "Samproduktion"
+    "Production",
+    "Co-production"
    ],
-   "format": "Bransch",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "format": "Industry",
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Film Stockholm marknadsför regionen som inspelningsplats i Spanien",
+   "summary_sv": "Film Stockholm höll 26 möten på Shooting Locations Marketplace i Valladolid och träffade Sveriges ambassadör i Madrid. I oktober visade Film Stockholm och Norwegian Film Commission sex utländska producenter och platsscouter skärgården och staden.",
+   "lang": "en"
   },
   {
    "id": "8251e5bf8ed7",
    "published": "2026-12-16",
-   "title": "Fyra examensfilmer från Filmhøjskolen Møn strömmas hos Ekko",
-   "summary": "Filmhøjskolen Møn i Stege visar höstterminens fyra examensfilmer, Drukner i os, Family Affair, Sparklers och En verden alene, enbart på Ekkos strömningstjänst till 29 december. Regissören Oliver Zahle handledde eleverna och skådespelare från Københavns Film- og Teaterskole spelar huvudrollerna.",
+   "title": "Four graduation films from Filmhøjskolen Møn stream on Ekko",
+   "summary": "Filmhøjskolen Møn in Stege is showing the autumn term's four graduation films, Drukner i os, Family Affair, Sparklers and En verden alene, exclusively on Ekko's streaming service until 29 December. Director Oliver Zahle supervised the students, and actors from Københavns Film- og Teaterskole play the leads.",
    "url": "https://www.ekkofilm.dk/artikler/kameralaekkerier-i-hojskolefilm-fra-mon/",
    "source": "Ekko",
    "country": "DK",
@@ -180,270 +213,327 @@
     "Distribution"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Fyra examensfilmer från Filmhøjskolen Møn strömmas hos Ekko",
+   "summary_sv": "Filmhøjskolen Møn i Stege visar höstterminens fyra examensfilmer, Drukner i os, Family Affair, Sparklers och En verden alene, enbart på Ekkos strömningstjänst till 29 december. Regissören Oliver Zahle handledde eleverna och skådespelare från Københavns Film- og Teaterskole spelar huvudrollerna.",
+   "lang": "en"
   },
   {
    "id": "837e2d2a800d",
    "published": "2026-12-16",
-   "title": "Nordiska filmer tävlar i Rotterdams huvudtävlingar 2027",
-   "summary": "IFFR har valt norska Confession av Camilla Figenschou och svensk-brittiska The Invisible Wall av Rasmus Lindgren till Tiger Competition. Vampyr av Arild Fröhlich och Michael Madsens Mr. Libeskind, Close Your Eyes tävlar i Big Screen. Festivalen pågår 28 januari till 7 februari 2027.",
+   "title": "Nordic films compete in Rotterdam's main competitions in 2027",
+   "summary": "IFFR has selected the Norwegian Confession by Camilla Figenschou and the Swedish-British The Invisible Wall by Rasmus Lindgren for the Tiger Competition. Vampyr by Arild Fröhlich and Michael Madsen's Mr. Libeskind, Close Your Eyes compete in Big Screen. The festival runs from 28 January to 7 February 2027.",
    "url": "https://www.yahoo.com/entertainment/movies/articles/rotterdam-international-film-festival-unveils-100143765.html",
    "source": "Deadline (via Yahoo Entertainment)",
    "country": "NORDEN",
    "topics": [
-    "Festivaler & priser"
+    "Festivals & awards"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Nordiska filmer tävlar i Rotterdams huvudtävlingar 2027",
+   "summary_sv": "IFFR har valt norska Confession av Camilla Figenschou och svensk-brittiska The Invisible Wall av Rasmus Lindgren till Tiger Competition. Vampyr av Arild Fröhlich och Michael Madsens Mr. Libeskind, Close Your Eyes tävlar i Big Screen. Festivalen pågår 28 januari till 7 februari 2027.",
+   "lang": "en"
   },
   {
    "id": "92397f2715be",
    "published": "2026-12-16",
-   "title": "Aamu Film siktar på inspelning 2028 för Mystery of the Autumn Killer",
-   "summary": "Producenterna Jussi Rantamäki och Emilia Haukka uppger budgeten till cirka 3 000 000 EUR för Mikko Myllylahtis andra långfilm. Danska Snowglobe samproducerar, finansieringen startar 2027 och bolaget söker ytterligare en samproducent, en internationell säljagent och distributörer, särskilt i Frankrike.",
+   "title": "Aamu Film aims to shoot Mystery of the Autumn Killer in 2028",
+   "summary": "Producers Jussi Rantamäki and Emilia Haukka put the budget at about 3 000 000 EUR for Mikko Myllylahti's second feature. Danish Snowglobe co-produces, financing starts in 2027, and the company is looking for another co-producer, an international sales agent and distributors, especially in France.",
    "url": "https://cineuropa.org/en/interview/498411/",
    "source": "Cineuropa",
    "country": "FI",
    "topics": [
-    "Samproduktion",
-    "Finansiering",
-    "Utveckling"
+    "Co-production",
+    "Financing",
+    "Development"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Aamu Film siktar på inspelning 2028 för Mystery of the Autumn Killer",
+   "summary_sv": "Producenterna Jussi Rantamäki och Emilia Haukka uppger budgeten till cirka 3 000 000 EUR för Mikko Myllylahtis andra långfilm. Danska Snowglobe samproducerar, finansieringen startar 2027 och bolaget söker ytterligare en samproducent, en internationell säljagent och distributörer, särskilt i Frankrike.",
+   "lang": "en"
   },
   {
    "id": "da5d03a4878f",
    "published": "2026-12-16",
-   "title": "NRK ser julkalendern som en samlande tradition",
-   "summary": "NRK:s innehållsredaktör Siril Heyerdahl berättar i Rushprint hur kanalen förvaltar julkalendertraditionen med nya Skimmer. Hon lyfter att erfarenheten av att göra 24 dramaavsnitt i ett svep är unik i världen.",
+   "title": "NRK sees the Christmas calendar as a unifying tradition",
+   "summary": "NRK content editor Siril Heyerdahl tells Rushprint how the broadcaster carries on the Christmas calendar tradition with the new Skimmer. She stresses that the experience of making 24 drama episodes in one go is unique in the world.",
    "url": "https://rushprint.no/2026/12/julekalenderne-skal-vaere-samlende-leirbal/",
    "source": "Rushprint",
    "country": "NO",
    "topics": [
-    "Produktion"
+    "Production"
    ],
-   "format": "Serie",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "format": "Series",
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "NRK ser julkalendern som en samlande tradition",
+   "summary_sv": "NRK:s innehållsredaktör Siril Heyerdahl berättar i Rushprint hur kanalen förvaltar julkalendertraditionen med nya Skimmer. Hon lyfter att erfarenheten av att göra 24 dramaavsnitt i ett svep är unik i världen.",
+   "lang": "en"
   },
   {
    "id": "e27a603c1ab3",
    "published": "2026-12-16",
-   "title": "Filmregion Sydost delar ut årets sista produktionsstöd",
-   "summary": "Filmregion Sydost beviljade sex projekt sammanlagt 300 000 SEK av 13 sökande, bland dem dokumentären The days I will forget och dokumentärserien Lilla Neapel om IK Oskarshamn. Nästa deadline för produktionsstöd är 15 februari.",
+   "title": "Filmregion Sydost awards its last production support of the year",
+   "summary": "Filmregion Sydost granted six projects a total of 300 000 SEK out of 13 applicants, among them the documentary The days I will forget and the documentary series Lilla Neapel about IK Oskarshamn. The next deadline for production support is 15 February.",
    "url": "https://filmregionsydost.se/aktuellt/arets-sista-produktionsstod-utdelade/",
    "source": "Filmregion Sydost",
    "country": "SE",
    "topics": [
-    "Finansiering",
-    "Produktion",
-    "Utveckling"
+    "Financing",
+    "Production",
+    "Development"
    ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "format": "Documentary",
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Filmregion Sydost delar ut årets sista produktionsstöd",
+   "summary_sv": "Filmregion Sydost beviljade sex projekt sammanlagt 300 000 SEK av 13 sökande, bland dem dokumentären The days I will forget och dokumentärserien Lilla Neapel om IK Oskarshamn. Nästa deadline för produktionsstöd är 15 februari.",
+   "lang": "en"
   },
   {
    "id": "edd335942b36",
    "published": "2026-12-16",
-   "title": "Andreas Beckert blir ny förbundsdirektör för Scen & Film",
-   "summary": "Fackförbundet Scen & Film har utsett Andreas Beckert från TCO till ny förbundsdirektör. Han tillträder i slutet av mars 2027 och efterträder Camilla Brown, som i april går till Fackförbundet ST som kanslichef.",
+   "title": "Andreas Beckert becomes new director of Scen & Film",
+   "summary": "The trade union Scen & Film has appointed Andreas Beckert from TCO as its new director. He starts at the end of March 2027 and succeeds Camilla Brown, who joins the union Fackförbundet ST as head of office in April.",
    "url": "https://scenochfilm.se/andreas-beckert-ny-forbundsdirektor-pa-scen-film/",
    "source": "Fackförbundet Scen & Film",
    "country": "SE",
    "topics": [
-    "Personal & tillsättningar"
+    "People & appointments"
    ],
-   "format": "Bransch",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "format": "Industry",
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Andreas Beckert blir ny förbundsdirektör för Scen & Film",
+   "summary_sv": "Fackförbundet Scen & Film har utsett Andreas Beckert från TCO till ny förbundsdirektör. Han tillträder i slutet av mars 2027 och efterträder Camilla Brown, som i april går till Fackförbundet ST som kanslichef.",
+   "lang": "en"
   },
   {
    "id": "026cfbbebda9",
    "published": "2026-12-16",
-   "title": "Film Stockholm söker dokumentärfilmare till Tempo Talent Lab 2027",
-   "summary": "Film Stockholm tar emot ansökningar till Tempo Talent Lab 2027, ett avgiftsfritt program för dokumentärfilmare i början av karriären i Stockholms län, knutet till Tempo dokumentärfestival. Sista ansökningsdag är 18 januari 2027.",
+   "title": "Film Stockholm seeks documentary makers for Tempo Talent Lab 2027",
+   "summary": "Film Stockholm is accepting applications for Tempo Talent Lab 2027, a free programme for early-career documentary makers in Stockholm County, linked to the Tempo documentary festival. The application deadline is 18 January 2027.",
    "url": "https://filmstockholm.se/2026/12/16/sok-till-tempo-talent-lab-2027/",
    "source": "Film Stockholm",
    "country": "SE",
    "topics": [
-    "Utveckling",
-    "Festivaler & priser"
+    "Development",
+    "Festivals & awards"
    ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-16T14:52:00+01:00"
+   "format": "Documentary",
+   "addedAt": "2026-12-16T14:52:00+01:00",
+   "title_sv": "Film Stockholm söker dokumentärfilmare till Tempo Talent Lab 2027",
+   "summary_sv": "Film Stockholm tar emot ansökningar till Tempo Talent Lab 2027, ett avgiftsfritt program för dokumentärfilmare i början av karriären i Stockholms län, knutet till Tempo dokumentärfestival. Sista ansökningsdag är 18 januari 2027.",
+   "lang": "en"
   },
   {
    "id": "2c3a5b420a17",
    "published": "2026-12-16",
-   "title": "Film Stockholm kräver hållbarhetsrapport enligt NES av sina samproduktioner",
-   "summary": "Film Stockholm tillämpar sedan 1 oktober 2026 den nordiska miljöstandarden NES. Långfilmer och tv-serier där Film Stockholm satsar mer än 500 000 kronor ska rapportera sitt hållbarhetsarbete enligt standarden till huvudfinansiären.",
+   "title": "Film Stockholm requires NES sustainability reports from its co-productions",
+   "summary": "Since 1 October 2026, Film Stockholm applies the Nordic environmental standard NES. Feature films and TV series in which Film Stockholm invests more than 500 000 kronor must report their sustainability work under the standard to the main financier.",
    "url": "https://filmstockholm.se/2026/12/16/film-stockholm-anvander-nes-for-hallbarhetsrapportering/",
    "source": "Film Stockholm",
    "country": "SE",
    "topics": [
-    "Produktion",
-    "Politik & policy",
-    "Samproduktion"
+    "Production",
+    "Politics & policy",
+    "Co-production"
    ],
-   "format": "Bransch",
-   "addedAt": "2026-12-16T14:52:00+01:00"
+   "format": "Industry",
+   "addedAt": "2026-12-16T14:52:00+01:00",
+   "title_sv": "Film Stockholm kräver hållbarhetsrapport enligt NES av sina samproduktioner",
+   "summary_sv": "Film Stockholm tillämpar sedan 1 oktober 2026 den nordiska miljöstandarden NES. Långfilmer och tv-serier där Film Stockholm satsar mer än 500 000 kronor ska rapportera sitt hållbarhetsarbete enligt standarden till huvudfinansiären.",
+   "lang": "en"
   },
   {
    "id": "072c5825c7ee",
    "published": "2026-12-15",
-   "title": "Blir du ledsen om jag dör? fick bara en Guldbaggenominering",
-   "summary": "Rojda Sekersöz film efter Nicolas Lunabbas roman nominerades enbart för bästa manus. MovieZine anser att filmen borde ha fått nomineringar för bland annat bästa film, regi och skådespeleri.",
+   "title": "Blir du ledsen om jag dör? received only one Guldbagge nomination",
+   "summary": "Rojda Sekersöz's film based on Nicolas Lunabba's novel was nominated only for best screenplay. MovieZine argues that the film should also have been nominated for best film, direction and acting, among other categories.",
    "url": "https://www.moviezine.se/nyheter/blir-du-ledsen-om-jag-dor-guldbaggen-nobbades",
    "source": "MovieZine",
    "country": "SE",
    "topics": [
-    "Festivaler & priser"
+    "Festivals & awards"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Blir du ledsen om jag dör? fick bara en Guldbaggenominering",
+   "summary_sv": "Rojda Sekersöz film efter Nicolas Lunabbas roman nominerades enbart för bästa manus. MovieZine anser att filmen borde ha fått nomineringar för bland annat bästa film, regi och skådespeleri.",
+   "lang": "en"
   },
   {
    "id": "76129e809eae",
    "published": "2026-12-15",
-   "title": "Tommy Wirkola kritiserar Norsk filminstitutts makt över norsk film",
-   "summary": "Regissören bakom Violent Night 2 menar i Rushprint att Norsk filminstitutt styr för mycket av vad som görs. Han saknar efterhandsstöd och en bättre incitamentsordning, men säger att nästa inspelning lika gärna kan ske i Alta som i Los Angeles.",
+   "title": "Tommy Wirkola criticises the Norwegian Film Institute's power over Norwegian film",
+   "summary": "The director of Violent Night 2 tells Rushprint that the Norwegian Film Institute controls too much of what gets made. He misses post-release support and a better incentive scheme, but says his next shoot could just as well happen in Alta as in Los Angeles.",
    "url": "https://rushprint.no/2026/12/nar-nfi-bestemmer-alt-som-lages-er-det-ikke-det-beste-for-kreativiteten-i-norsk-film/",
    "source": "Rushprint",
    "country": "NO",
    "topics": [
-    "Politik & policy",
-    "Produktionsincitament"
+    "Politics & policy",
+    "Production incentives"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Tommy Wirkola kritiserar Norsk filminstitutts makt över norsk film",
+   "summary_sv": "Regissören bakom Violent Night 2 menar i Rushprint att Norsk filminstitutt styr för mycket av vad som görs. Han saknar efterhandsstöd och en bättre incitamentsordning, men säger att nästa inspelning lika gärna kan ske i Alta som i Los Angeles.",
+   "lang": "en"
   },
   {
    "id": "8536b8bab089",
    "published": "2026-12-15",
-   "title": "Norsk filminstitutt söker ny filmkonsulent för fiktion",
-   "summary": "Norsk filminstitutt utlyser en fyraårig tjänst som filmkonsulent för fiktion med ansvar för stöd i alla faser och talangordningar. Tjänsten ersätter Thale Persen, som lämnar rollen som konsulent för kortfilm och Neo 15 februari 2027.",
+   "title": "Norwegian Film Institute seeks a new film commissioner for fiction",
+   "summary": "The Norwegian Film Institute is advertising a four-year post as film commissioner for fiction, responsible for support in all phases and talent schemes. The post replaces Thale Persen, who leaves her role as commissioner for short film and Neo on 15 February 2027.",
    "url": "https://www.nfi.no/nyheter/ledig-stilling-som-filmkonsulent-fiksjon",
    "source": "Norsk filminstitutt",
    "country": "NO",
    "topics": [
-    "Personal & tillsättningar"
+    "People & appointments"
    ],
-   "format": "Bransch",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "format": "Industry",
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Norsk filminstitutt söker ny filmkonsulent för fiktion",
+   "summary_sv": "Norsk filminstitutt utlyser en fyraårig tjänst som filmkonsulent för fiktion med ansvar för stöd i alla faser och talangordningar. Tjänsten ersätter Thale Persen, som lämnar rollen som konsulent för kortfilm och Neo 15 februari 2027.",
+   "lang": "en"
   },
   {
    "id": "8ef83b66cce0",
    "published": "2026-12-15",
-   "title": "Jonas Karlsson når åtta Guldbaggenomineringar",
-   "summary": "Jonas Karlsson är nominerad för bästa manliga biroll i Netflixkomedin Stormen. Det är hans åttonde Guldbaggenominering, lika många som Lena Endre och Mikael Persbrandt. Han tävlar mot Fares Fares, Lennart Jähkel och Filip Berg.",
+   "title": "Jonas Karlsson reaches eight Guldbagge nominations",
+   "summary": "Jonas Karlsson is nominated for best supporting actor in the Netflix comedy Stormen. It is his eighth Guldbagge nomination, as many as Lena Endre and Mikael Persbrandt. He competes against Fares Fares, Lennart Jähkel and Filip Berg.",
    "url": "https://www.moviezine.se/nyheter/jonas-karlsson-ar-redan-historisk-pa-2027-ars-guldbaggegala",
    "source": "MovieZine",
    "country": "SE",
    "topics": [
-    "Festivaler & priser"
+    "Festivals & awards"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Jonas Karlsson når åtta Guldbaggenomineringar",
+   "summary_sv": "Jonas Karlsson är nominerad för bästa manliga biroll i Netflixkomedin Stormen. Det är hans åttonde Guldbaggenominering, lika många som Lena Endre och Mikael Persbrandt. Han tävlar mot Fares Fares, Lennart Jähkel och Filip Berg.",
+   "lang": "en"
   },
   {
    "id": "a56a19c9db8e",
    "published": "2026-12-15",
-   "title": "Finska dokumentärfilmarna Adil och Hirvonen får Pro Feminismi-priset",
-   "summary": "Vänsterförbundets kvinnoorganisation Vasemmistonaiset ger 2026 års Pro Feminismi-pris till Shakiba Adil och Elina Hirvonen för dokumentären The Secret Reading Club of Kabul om unga kvinnor under talibanstyret. Filmen siktar på en Oscarsnominering för bästa långa dokumentär.",
+   "title": "Finnish documentary makers Adil and Hirvonen receive the Pro Feminismi award",
+   "summary": "Vasemmistonaiset, the women's organisation of the Left Alliance, gives its 2026 Pro Feminismi award to Shakiba Adil and Elina Hirvonen for the documentary The Secret Reading Club of Kabul about young women under Taliban rule. The film is aiming for an Oscar nomination for best documentary feature.",
    "url": "https://www.sttinfo.fi/tiedote/72595540/vasemmistonaisten-pro-feminismi-palkinto-shakiba-adilille-ja-elina-hirvoselle?lang=fi",
    "source": "STT Info / Vasemmistoliitto",
    "country": "FI",
    "topics": [
-    "Festivaler & priser"
+    "Festivals & awards"
    ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "format": "Documentary",
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Finska dokumentärfilmarna Adil och Hirvonen får Pro Feminismi-priset",
+   "summary_sv": "Vänsterförbundets kvinnoorganisation Vasemmistonaiset ger 2026 års Pro Feminismi-pris till Shakiba Adil och Elina Hirvonen för dokumentären The Secret Reading Club of Kabul om unga kvinnor under talibanstyret. Filmen siktar på en Oscarsnominering för bästa långa dokumentär.",
+   "lang": "en"
   },
   {
    "id": "b4d7a5b7036e",
    "published": "2026-12-15",
-   "title": "Norska kortfilmen Trio och tre samproduktioner på Oscarslistorna",
-   "summary": "Kortfilmen Trio av Morten Borgestad och Fridtjof Stenseth Josefsen är kortlistad till Oscar. Samproduktionerna Fjord, Ben'Imana och Please finns också med. Nomineringarna kommer 21 januari 2027 och galan hålls 14 mars 2027.",
+   "title": "Norwegian short Trio and three co-productions on the Oscar shortlists",
+   "summary": "The short film Trio by Morten Borgestad and Fridtjof Stenseth Josefsen is shortlisted for an Oscar. The co-productions Fjord, Ben'Imana and Please are also on the lists. Nominations come on 21 January 2027 and the ceremony is held on 14 March 2027.",
    "url": "https://www.nfi.no/nyheter/den-norske-kortfilmen-trio-og-tre-samproduksjoner-kortlistet-til-oscar-nominasjoner",
    "source": "Norsk filminstitutt",
    "country": "NO",
    "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
+    "Festivals & awards",
+    "Co-production"
    ],
    "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00"
+   "addedAt": "2026-12-17T08:30:00+01:00",
+   "title_sv": "Norska kortfilmen Trio och tre samproduktioner på Oscarslistorna",
+   "summary_sv": "Kortfilmen Trio av Morten Borgestad och Fridtjof Stenseth Josefsen är kortlistad till Oscar. Samproduktionerna Fjord, Ben'Imana och Please finns också med. Nomineringarna kommer 21 januari 2027 och galan hålls 14 mars 2027.",
+   "lang": "en"
   },
   {
    "id": "24e23aa61a7e",
    "published": "2026-12-15",
-   "title": "SF Studios får tolv Guldbaggenomineringar, nio för Jävla karlar",
-   "summary": "SF Studios filmer får tolv nomineringar till Guldbaggen 2027: Jävla karlar nio, Resan till Piemonte, Skurkarnas skurk och Flaggan en var. Vinnarna utses på galan på Cirkus i Stockholm den 25 januari 2027.",
+   "title": "SF Studios gets twelve Guldbagge nominations, nine for Jävla karlar",
+   "summary": "SF Studios films receive twelve nominations for the 2027 Guldbagge awards: nine for Jävla karlar, plus Resan till Piemonte, Skurkarnas skurk and Flaggan with one each. The winners are named at the gala at Cirkus in Stockholm on 25 January 2027.",
    "url": "https://press-international.sfstudios.se/post/bloody-men-leads-the-guldbaggen-race-with-nine-nominations-sf-st",
    "source": "SF Studios",
    "country": "SE",
    "topics": [
-    "Festivaler & priser"
+    "Festivals & awards"
    ],
    "format": "Film",
-   "addedAt": "2026-12-16T14:52:00+01:00"
+   "addedAt": "2026-12-16T14:52:00+01:00",
+   "title_sv": "SF Studios får tolv Guldbaggenomineringar, nio för Jävla karlar",
+   "summary_sv": "SF Studios filmer får tolv nomineringar till Guldbaggen 2027: Jävla karlar nio, Resan till Piemonte, Skurkarnas skurk och Flaggan en var. Vinnarna utses på galan på Cirkus i Stockholm den 25 januari 2027.",
+   "lang": "en"
   },
   {
    "id": "076d12aef649",
    "published": "2026-12-15",
-   "title": "Rekordmånga Guldbaggenomineringar för Film i Skånes samproduktioner",
-   "summary": "Sju långfilmer samproducerade med Film i Skåne får tolv nomineringar. Kärlek och andra diagnoser tävlar om bästa film, och tre av fyra nominerade dokumentärer är skånska samproduktioner: Första blatten på månen, Mördarens son och Yalla Parkour.",
+   "title": "Record number of Guldbagge nominations for Film i Skåne co-productions",
+   "summary": "Seven feature films co-produced with Film i Skåne receive twelve nominations. Kärlek och andra diagnoser competes for best film, and three of the four nominated documentaries are co-productions from Skåne: Första blatten på månen, Mördarens son and Yalla Parkour.",
    "url": "https://filmiskane.se/sv/artiklar/rekord-i-antal-guldbaggenomineringar-for-film-i-skanes-samproduktioner",
    "source": "Film i Skåne",
    "country": "SE",
    "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
+    "Festivals & awards",
+    "Co-production"
    ],
    "format": "Film",
-   "addedAt": "2026-12-16T07:30:00+01:00"
+   "addedAt": "2026-12-16T07:30:00+01:00",
+   "title_sv": "Rekordmånga Guldbaggenomineringar för Film i Skånes samproduktioner",
+   "summary_sv": "Sju långfilmer samproducerade med Film i Skåne får tolv nomineringar. Kärlek och andra diagnoser tävlar om bästa film, och tre av fyra nominerade dokumentärer är skånska samproduktioner: Första blatten på månen, Mördarens son och Yalla Parkour.",
+   "lang": "en"
   },
   {
    "id": "1f0e064828e6",
    "published": "2026-12-15",
-   "title": "Kvinde ukendt på Oscarsakademiens kortlista för bästa internationella film",
-   "summary": "May el-Toukhys Kvinde ukendt, producerad av Mikael Christian Rieks för Nordisk Film Production med stöd från Det Danske Filminstitut, är en av 15 filmer på kortlistan. Nomineringarna offentliggörs den 21 januari 2027 och dansk biopremiär är den 4 februari.",
+   "title": "Kvinde ukendt on the Academy shortlist for best international feature",
+   "summary": "May el-Toukhy's Kvinde ukendt, produced by Mikael Christian Rieks for Nordisk Film Production with support from the Danish Film Institute, is one of 15 films on the shortlist. Nominations are announced on 21 January 2027 and the Danish cinema release is on 4 February.",
    "url": "https://via.ritzau.dk/pressemeddelelse/15352136/kvinde-ukendt-shortlistet-til-en-oscar?publisherId=13560928",
    "source": "Det Danske Filminstitut (Ritzau)",
    "country": "DK",
    "topics": [
-    "Festivaler & priser"
+    "Festivals & awards"
    ],
    "format": "Film",
-   "addedAt": "2026-12-16T07:30:00+01:00"
+   "addedAt": "2026-12-16T07:30:00+01:00",
+   "title_sv": "Kvinde ukendt på Oscarsakademiens kortlista för bästa internationella film",
+   "summary_sv": "May el-Toukhys Kvinde ukendt, producerad av Mikael Christian Rieks för Nordisk Film Production med stöd från Det Danske Filminstitut, är en av 15 filmer på kortlistan. Nomineringarna offentliggörs den 21 januari 2027 och dansk biopremiär är den 4 februari.",
+   "lang": "en"
   },
   {
    "id": "49d6242e55e1",
    "published": "2026-12-15",
-   "title": "Straffrättsprofessorer anser att TV 2 ville underlätta brott i Den sorte svane",
-   "summary": "Ansökningshandlingar visar att TV 2 och Wingman Media ville att det dolda kontoret skulle locka till nya brott, och fyra professorer kallar upplägget olagligt. Det Danske Filminstitut, som beviljade 6 200 000 DKK, säger att TV 2 bar hela det redaktionella ansvaret.",
+   "title": "Criminal law professors say TV 2 wanted to facilitate crime in Den sorte svane",
+   "summary": "Application documents show that TV 2 and Wingman Media wanted the hidden office to attract new crimes, and four professors call the set-up illegal. The Danish Film Institute, which granted 6 200 000 DKK, says TV 2 carried full editorial responsibility.",
    "url": "https://www.ekkofilm.dk/artikler/den-sorte-svane-skulle-servicere-kriminelle/",
    "source": "Ekko",
    "country": "DK",
    "topics": [
-    "Politik & policy",
-    "Finansiering"
+    "Politics & policy",
+    "Financing"
    ],
-   "format": "Dokumentär",
-   "addedAt": "2026-12-16T07:30:00+01:00"
+   "format": "Documentary",
+   "addedAt": "2026-12-16T07:30:00+01:00",
+   "title_sv": "Straffrättsprofessorer anser att TV 2 ville underlätta brott i Den sorte svane",
+   "summary_sv": "Ansökningshandlingar visar att TV 2 och Wingman Media ville att det dolda kontoret skulle locka till nya brott, och fyra professorer kallar upplägget olagligt. Det Danske Filminstitut, som beviljade 6 200 000 DKK, säger att TV 2 bar hela det redaktionella ansvaret.",
+   "lang": "en"
   },
   {
    "id": "64283c0c21a4",
    "published": "2026-12-15",
-   "title": "Kasper Fredshavn lämnar ordförandeposten i Producentforeningen",
-   "summary": "Kasper Fredshavn, vd för Drive Studios, lämnar både ordförandeskapet och styrelsen i danska Producentforeningen och säger att oron kring hans person inte ska stå i vägen för föreningens arbete. Styrelsen utser en ny ordförande så snart som möjligt.",
+   "title": "Kasper Fredshavn steps down as chair of Producentforeningen",
+   "summary": "Kasper Fredshavn, CEO of Drive Studios, is leaving both the chair and the board of the Danish Producentforeningen, saying concerns about him should not stand in the way of the association's work. The board will appoint a new chair as soon as possible.",
    "url": "https://producentforeningen.dk/aktuelt/kasper-fredshavn-fratraeder-som-bestyrelsesleder-i-producentforeningen",
    "source": "Producentforeningen",
    "country": "DK",
    "topics": [
-    "Personal & tillsättningar"
+    "People & appointments"
    ],
-   "format": "Bransch",
-   "addedAt": "2026-12-16T07:30:00+01:00"
+   "format": "Industry",
+   "addedAt": "2026-12-16T07:30:00+01:00",
+   "title_sv": "Kasper Fredshavn lämnar ordförandeposten i Producentforeningen",
+   "summary_sv": "Kasper Fredshavn, vd för Drive Studios, lämnar både ordförandeskapet och styrelsen i danska Producentforeningen och säger att oron kring hans person inte ska stå i vägen för föreningens arbete. Styrelsen utser en ny ordförande så snart som möjligt.",
+   "lang": "en"
   }
  ]
 }
