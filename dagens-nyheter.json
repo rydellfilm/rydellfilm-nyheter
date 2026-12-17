@@ -1,7 +1,21 @@
 {
- "generatedAt": "2026-12-17T07:09:19+01:00",
+ "generatedAt": "2026-12-17T09:09:25+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "0b60523fbffd",
+   "published": "2026-12-17",
+   "title": "Sveriges Television startar eftersnacket Serienördarna kring nya Harry Potter-serien",
+   "summary": "Kulturnyheterna i Sveriges Television gör sju avsnitt av Serienördarna med kritikerna Lydia Farran-Lee och Kim Veerabuthroo Nordberg om HBO:s Harry Potter-serie. Premiär på SVT Play den 25 december och i SVT från den 30 december.",
+   "url": "https://omoss.svt.se/arkiv/nyhetsarkiv/2026-12-17-svt-startar-bokcirkel-for-tv-serier.html",
+   "source": "Sveriges Television",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Serie",
+   "addedAt": "2026-12-17T08:51:05+01:00"
+  },
   {
    "id": "a4d031aa2e45",
    "published": "2026-12-17",
@@ -420,21 +434,6 @@
    "url": "https://rushprint.no/2026/12/fjord-pa-tre-av-kortlistene-til-oscar/",
    "source": "Rushprint",
    "country": "NO",
-   "topics": [
-    "Festivaler & priser",
-    "Samproduktion"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-16T07:30:00+01:00"
-  },
-  {
-   "id": "e62851a31a08",
-   "published": "2026-12-15",
-   "title": "Arkipelag ger Film Stockholm tolv Guldbaggenomineringar",
-   "summary": "Film Stockholms samproduktioner får tolv nomineringar: åtta för Alex Schulmans Arkipelag, tre för Julia Thelins Mecenaten och en för Tova Mozards dokumentär ILOVERUSS. Kortfilmen Kära Melodybox från talangprogrammet Nya röster STHLM nomineras dessutom.",
-   "url": "https://filmstockholm.se/2026/12/15/tolv-guldbaggenomineringar-till-film-stockholms-samproduktioner",
-   "source": "Film Stockholm",
-   "country": "SE",
    "topics": [
     "Festivaler & priser",
     "Samproduktion"
