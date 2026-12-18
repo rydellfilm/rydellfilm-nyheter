@@ -1,7 +1,24 @@
 {
- "generatedAt": "2026-12-18T15:09:37+01:00",
+ "generatedAt": "2026-12-18T18:09:34+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "255592ff924c",
+   "published": "2026-12-18",
+   "title": "Göteborg Film Festival teams up with GeBlod on horror section Midnight Mania",
+   "summary": "Göteborg Film Festival has GeBlod, the regions' joint initiative to recruit blood donors, as partner for its new horror section Midnight Mania. GeBlod in Västra Götalandsregionen will be present at the festival's midnight screenings.",
+   "url": "https://goteborgfilmfestival.se/en/news/midnight-mania-i-samarbete-med-geblod-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-18T17:50:49+01:00",
+   "lang": "en",
+   "title_sv": "Göteborg Film Festival samarbetar med GeBlod kring skräcksektionen Midnight Mania",
+   "summary_sv": "Göteborg Film Festival får GeBlod, regionernas gemensamma satsning för att värva blodgivare, som partner till den nya skräcksektionen Midnight Mania. GeBlod i Västra Götalandsregionen finns på plats vid festivalens midnattsvisningar."
+  },
   {
    "id": "71e29936b933",
    "published": "2026-12-18",
@@ -516,24 +533,6 @@
    "lang": "en",
    "title_sv": "FilmFyn leder nationellt projekt för film- och tv-turism",
    "summary_sv": "Danmarks Erhvervsfremmebestyrelse ger 4 200 000 DKK till projektet FRAME, som FilmFyn leder med Destination Fyn, VisitDenmark och Wonderful Copenhagen. Projektet startar 1 januari 2027, pågår i tre år och ska ge Danmark en nationell modell för filmturism till 2029."
-  },
-  {
-   "id": "a1f9d6c323f3",
-   "published": "2026-12-16",
-   "title": "Finnish-Irish crime series Kylmään kadonneet reaches Ruutu after UK premiere",
-   "summary": "Elisa Viihde's six-part series directed by Teppo Airaksinen, based on Jo Spain's novel The Last to Disappear, started on ITV1 on 13 December and premieres in Finland on Ruutu Plus on 20 December. Acorn TV holds the rights in North America.",
-   "url": "https://www.episodi.fi/uutiset/suomessa-kuvattu-rikossarja-ehti-jo-britannian-televisioon-saapuu-sunnuntaina-ruutuun/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Distribution",
-    "Co-production"
-   ],
-   "format": "Series",
-   "addedAt": "2026-12-18T07:30:00+01:00",
-   "lang": "en",
-   "title_sv": "Finsk-irländska kriminalserien Kylmään kadonneet når Ruutu efter brittisk premiär",
-   "summary_sv": "Elisa Viihdes sexdelade serie i regi av Teppo Airaksinen, efter Jo Spains roman The Last to Disappear, startade på ITV1 13 december och har finsk premiär på Ruutu Plus 20 december. Acorn TV har rättigheterna i Nordamerika."
   }
  ]
 }
