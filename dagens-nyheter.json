@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:11:59+01:00",
+ "generatedAt": "2026-12-18T12:12:14+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
   {
@@ -15,9 +15,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Omröstningen om Guldbaggens publikpris har öppnat",
-   "summary_sv": "Publiken kan rösta på 53 svenska långfilmer från 2026 via Filmstaden fram till 3 januari. De tre filmer som får flest röster går till en final som pågår till 14 januari, och vinnaren tillkännages på galan på Cirkus den 25 januari 2027.",
-   "lang": "en"
+   "summary_sv": "Publiken kan rösta på 53 svenska långfilmer från 2026 via Filmstaden fram till 3 januari. De tre filmer som får flest röster går till en final som pågår till 14 januari, och vinnaren tillkännages på galan på Cirkus den 25 januari 2027."
   },
   {
    "id": "1a83da1f9e34",
@@ -33,9 +33,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Producent föreslår delat värdskap för nytt Amandapris",
-   "summary_sv": "Producenten Frederick P. N. Howard på Storm vill i ett öppet brev förnya Norges nationella filmpris Amanda. Han föreslår att Haugesund och Oslo turas om att stå värd och att galan hålls på Operan med fler priser till skådespelare och filmarbetare.",
-   "lang": "en"
+   "summary_sv": "Producenten Frederick P. N. Howard på Storm vill i ett öppet brev förnya Norges nationella filmpris Amanda. Han föreslår att Haugesund och Oslo turas om att stå värd och att galan hålls på Operan med fler priser till skådespelare och filmarbetare."
   },
   {
    "id": "2419063cd570",
@@ -50,9 +50,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Ulf Malmros Grannfejden visas på SVT Play från 18 december",
-   "summary_sv": "Grannfejden med Robert Gustafsson, Kjell Bergqvist, Ida Hallquist och Tuva Novotny hade biopremiär i februari 2026 och blir tillgänglig att strömma på SVT Play från fredagen den 18 december.",
-   "lang": "en"
+   "summary_sv": "Grannfejden med Robert Gustafsson, Kjell Bergqvist, Ida Hallquist och Tuva Novotny hade biopremiär i februari 2026 och blir tillgänglig att strömma på SVT Play från fredagen den 18 december."
   },
   {
    "id": "4156e8db5c54",
@@ -68,9 +68,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Krönikör: svensk filmfinansiering belönar fel saker",
-   "summary_sv": "Regissören Marcus Olsson menar i en gästkrönika i Film-Nyheterna att stödsystemet premierar färdig finansiering och hållen budget i stället för publik. Han vill att producenter ska dela i filmens hela livslängd och att fler filmer ska göras med mindre budgetar.",
-   "lang": "en"
+   "summary_sv": "Regissören Marcus Olsson menar i en gästkrönika i Film-Nyheterna att stödsystemet premierar färdig finansiering och hållen budget i stället för publik. Han vill att producenter ska dela i filmens hela livslängd och att fler filmer ska göras med mindre budgetar."
   },
   {
    "id": "4789fd3eaf85",
@@ -86,9 +86,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Alex Schulman förbereder en ny film om en familj som splittras",
-   "summary_sv": "Efter Arkipelag, som lockat omkring 200 000 biobesökare och fått åtta Guldbaggenomineringar, har Alex Schulman ett färdigt manus till ett familjedrama i samma värld. Inspelningen är planerad till sommaren 2027, och han väljer mellan Sverige och USA som inspelningsland.",
-   "lang": "en"
+   "summary_sv": "Efter Arkipelag, som lockat omkring 200 000 biobesökare och fått åtta Guldbaggenomineringar, har Alex Schulman ett färdigt manus till ett familjedrama i samma värld. Inspelningen är planerad till sommaren 2027, och han väljer mellan Sverige och USA som inspelningsland."
   },
   {
    "id": "761c0e0d0596",
@@ -103,9 +103,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Cinemateket ägnar vårens program åt tro på film",
-   "summary_sv": "Cinemateket i Stockholm visar under våren 2027 temat Tro, med premiär 15 januari på Filmhuset. Programmet rymmer bland annat fyra filmer i 70 mm, serier om Dreyer, Bergman och Kieślowski samt Murnaus Faust med orgel i S:ta Maria Magdalena kyrka.",
-   "lang": "en"
+   "summary_sv": "Cinemateket i Stockholm visar under våren 2027 temat Tro, med premiär 15 januari på Filmhuset. Programmet rymmer bland annat fyra filmer i 70 mm, serier om Dreyer, Bergman och Kieślowski samt Murnaus Faust med orgel i S:ta Maria Magdalena kyrka."
   },
   {
    "id": "84e9b354f5e4",
@@ -121,9 +121,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Svenska maskörerna bakom Dune 3 står utan uppdrag",
-   "summary_sv": "Eva von Bahr och Love Larsson gjorde maskeringen till Dune 3 och arbetade varje inspelningsdag i Ungern, Abu Dhabi och Island. De har inte haft något uppdrag på ett år, och von Bahr tror att producenter anser dem för dyra. Nästa premiär blir svenska Von Fersens.",
-   "lang": "en"
+   "summary_sv": "Eva von Bahr och Love Larsson gjorde maskeringen till Dune 3 och arbetade varje inspelningsdag i Ungern, Abu Dhabi och Island. De har inte haft något uppdrag på ett år, och von Bahr tror att producenter anser dem för dyra. Nästa premiär blir svenska Von Fersens."
   },
   {
    "id": "92e8da8b5458",
@@ -138,9 +138,9 @@
    ],
    "format": "Documentary",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "DocPoints Apollopris 2027 går till Yles beställare Sari Volanen",
-   "summary_sv": "DocPoints styrelse belönar Sari Volanen, som sedan 1999 leder Yle Teemas programplats Uusi Kino, för över 25 års arbete med kort- och dokumentärfilm. Hon får kuratera en Carte Blanche-visning på festivalen 5 till 14 februari 2027.",
-   "lang": "en"
+   "summary_sv": "DocPoints styrelse belönar Sari Volanen, som sedan 1999 leder Yle Teemas programplats Uusi Kino, för över 25 års arbete med kort- och dokumentärfilm. Hon får kuratera en Carte Blanche-visning på festivalen 5 till 14 februari 2027."
   },
   {
    "id": "9d20302bec6a",
@@ -155,9 +155,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Margit Klingen Daams blir ny branschchef för Virke Produsentforening",
-   "summary_sv": "Margit Klingen Daams, som i över tio år arbetat med kulturella och kreativa näringar på Innovasjon Norge, leder Virke Produsentforening från 5 januari 2027. Hon efterträder Åse Kringstad, som blir första vd för Filmregion Oslo og Viken.",
-   "lang": "en"
+   "summary_sv": "Margit Klingen Daams, som i över tio år arbetat med kulturella och kreativa näringar på Innovasjon Norge, leder Virke Produsentforening från 5 januari 2027. Hon efterträder Åse Kringstad, som blir första vd för Filmregion Oslo og Viken."
   },
   {
    "id": "b4b1ef742317",
@@ -172,9 +172,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Medieuppgörelse ger DR arkivkanal och kräver mer danskt innehåll från TV 2",
-   "summary_sv": "Enligt ett utkast som TV 2 har sett får DR en ny tv-kanal med arkivprogram som Matador och Huset på Christianshavn. TV 2 ska öka mängden nyproducerat danskt innehåll och TV 2 Kosmopol får 20 000 000 DKK extra per år.",
-   "lang": "en"
+   "summary_sv": "Enligt ett utkast som TV 2 har sett får DR en ny tv-kanal med arkivprogram som Matador och Huset på Christianshavn. TV 2 ska öka mängden nyproducerat danskt innehåll och TV 2 Kosmopol får 20 000 000 DKK extra per år."
   },
   {
    "id": "bd88299c82af",
@@ -190,9 +190,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Fjord och Woman Unknown högt på Cineuropas lista över årets bästa",
-   "summary_sv": "Cineuropas skribenter placerar Fjord som årets sjunde bästa film och Woman Unknown på plats 13. Även No Good Men och 9 Temples to Heaven, båda med nordiska samproducenter, finns bland de 25 utvalda filmerna.",
-   "lang": "en"
+   "summary_sv": "Cineuropas skribenter placerar Fjord som årets sjunde bästa film och Woman Unknown på plats 13. Även No Good Men och 9 Temples to Heaven, båda med nordiska samproducenter, finns bland de 25 utvalda filmerna."
   },
   {
    "id": "cbab41e3b710",
@@ -208,9 +208,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Trøndelag bjuder in till investerarpitch för film och spel",
-   "summary_sv": "Midtnorsk filmsenter, Midgard filmkommisjon, Filminvest och SpareBank 1 SMN söker fyra projekt från Trøndelag till Midtnorsk investorpitch 2027 den 10 mars under Kosmorama. Sista ansökningsdag är 1 februari och vinnaren får 120 000 NOK.",
-   "lang": "en"
+   "summary_sv": "Midtnorsk filmsenter, Midgard filmkommisjon, Filminvest och SpareBank 1 SMN söker fyra projekt från Trøndelag till Midtnorsk investorpitch 2027 den 10 mars under Kosmorama. Sista ansökningsdag är 1 februari och vinnaren får 120 000 NOK."
   },
   {
    "id": "cf7777b93153",
@@ -225,9 +225,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Mathilde Arcel utsedd till Shooting Star på Berlinale 2027",
-   "summary_sv": "Mathilde Arcel, huvudrollen i May el-Toukhys Kvinde ukendt, är en av tio europeiska skådespelare i European Film Promotions program Shooting Stars. Programmet pågår 12 till 15 februari 2027 och Det Danske Filminstitut nominerade henne.",
-   "lang": "en"
+   "summary_sv": "Mathilde Arcel, huvudrollen i May el-Toukhys Kvinde ukendt, är en av tio europeiska skådespelare i European Film Promotions program Shooting Stars. Programmet pågår 12 till 15 februari 2027 och Det Danske Filminstitut nominerade henne."
   },
   {
    "id": "d17bf5778b97",
@@ -244,9 +244,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "EU-stöd ger Kajsa Næss animerade långfilm skjuts framåt",
-   "summary_sv": "Kreativt Europa MEDIA ger Mikrofilm 180 000 EUR i samutvecklingsstöd för Kajsa Næss tecknade barnfilm Oppskrift mot ånder som knuser ting. Ytterligare fyra norska bolag får sammanlagt 247 969 EUR som partner i europeiska projekt.",
-   "lang": "en"
+   "summary_sv": "Kreativt Europa MEDIA ger Mikrofilm 180 000 EUR i samutvecklingsstöd för Kajsa Næss tecknade barnfilm Oppskrift mot ånder som knuser ting. Ytterligare fyra norska bolag får sammanlagt 247 969 EUR som partner i europeiska projekt."
   },
   {
    "id": "da9c46e75c92",
@@ -261,9 +261,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Sarah Francesca Brænne blir norsk Shooting Star i Berlin",
-   "summary_sv": "Skådespelaren Sarah Francesca Brænne är en av tio unga europeiska skådespelare som presenteras som Shooting Stars under Berlinalen i februari 2027. Norsk filminstitutt nominerar varje år en norsk kandidat och en jury gör det slutliga urvalet.",
-   "lang": "en"
+   "summary_sv": "Skådespelaren Sarah Francesca Brænne är en av tio unga europeiska skådespelare som presenteras som Shooting Stars under Berlinalen i februari 2027. Norsk filminstitutt nominerar varje år en norsk kandidat och en jury gör det slutliga urvalet."
   },
   {
    "id": "f11c5c7d2cb3",
@@ -279,9 +279,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Danska film- och tv-producenter omsatte 3,65 miljarder DKK 2025",
-   "summary_sv": "Producentforeningens årliga analys visar att branschens omsättning steg 4,5 procent från 2024 men ligger 13,4 procent under 2023. Sysselsättningen landade på 2 029 årsverken och exporten sjönk till 666 000 000 DKK.",
-   "lang": "en"
+   "summary_sv": "Producentforeningens årliga analys visar att branschens omsättning steg 4,5 procent från 2024 men ligger 13,4 procent under 2023. Sysselsättningen landade på 2 029 årsverken och exporten sjönk till 666 000 000 DKK."
   },
   {
    "id": "305efeb66b29",
@@ -299,9 +299,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-17T14:51:00+01:00",
+   "lang": "en",
    "title_sv": "Eye Eye Pictures bygger vidare på framgångarna med Fjord",
-   "summary_sv": "Det norska bolaget, som leds av Andrea Berentsen Ottmar och Dyveke Bjørkly Graver, har ett tjugotal projekt i utveckling. Fjord finns på tre Oscarslistor och bolaget samproducerar Ruben Östlunds The Entertainment System is Down.",
-   "lang": "en"
+   "summary_sv": "Det norska bolaget, som leds av Andrea Berentsen Ottmar och Dyveke Bjørkly Graver, har ett tjugotal projekt i utveckling. Fjord finns på tre Oscarslistor och bolaget samproducerar Ruben Östlunds The Entertainment System is Down."
   },
   {
    "id": "857e1d4bcf75",
@@ -316,9 +316,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-17T14:51:00+01:00",
+   "lang": "en",
    "title_sv": "Juryn för Nordic Series Script Award 2027 är utsedd",
-   "summary_sv": "Milad Alami, Alex Høgh Andersen, Marta Balaga och Irina Ignatiew-Lemke utser vinnaren av priset på 200 000 NOK. De nominerade presenteras 7 januari och vinnaren 2 februari 2027 på TV Drama Vision i Göteborg.",
-   "lang": "en"
+   "summary_sv": "Milad Alami, Alex Høgh Andersen, Marta Balaga och Irina Ignatiew-Lemke utser vinnaren av priset på 200 000 NOK. De nominerade presenteras 7 januari och vinnaren 2 februari 2027 på TV Drama Vision i Göteborg."
   },
   {
    "id": "8f6a8a3d99c2",
@@ -335,9 +335,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-17T14:51:00+01:00",
+   "lang": "en",
    "title_sv": "Nordisk Film & TV Fond beviljar cirka 39,7 miljoner NOK under fjärde kvartalet",
-   "summary_sv": "Fonden gav 37 110 000 NOK i produktionsstöd till 21 projekt, däribland nio långfilmer, två dramaserier och tio dokumentärer. Störst belopp fick norska serien Royal Blood med 6 300 000 NOK, medan Stiklestad och Like a Brother fick 4 000 000 NOK var.",
-   "lang": "en"
+   "summary_sv": "Fonden gav 37 110 000 NOK i produktionsstöd till 21 projekt, däribland nio långfilmer, två dramaserier och tio dokumentärer. Störst belopp fick norska serien Royal Blood med 6 300 000 NOK, medan Stiklestad och Like a Brother fick 4 000 000 NOK var."
   },
   {
    "id": "88208ee0832f",
@@ -354,9 +354,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-17T11:52:00+01:00",
+   "lang": "en",
    "title_sv": "Nordiska tv-kanaler håller nivån medan globala strömningstjänster drar ned på drama",
-   "summary_sv": "Globala strömningstjänster släppte 25 procent färre nya nordiska dramatitlar 2026 än 2025, enligt Mediavision. Lokala tv-kanaler står nu för nära tre fjärdedelar av nyheterna, och danska fiktionsinvesteringar väntas sjunka från 674 till 624 miljoner DKK.",
-   "lang": "en"
+   "summary_sv": "Globala strömningstjänster släppte 25 procent färre nya nordiska dramatitlar 2026 än 2025, enligt Mediavision. Lokala tv-kanaler står nu för nära tre fjärdedelar av nyheterna, och danska fiktionsinvesteringar väntas sjunka från 674 till 624 miljoner DKK."
   },
   {
    "id": "f0cb2ee361c8",
@@ -372,9 +372,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-17T11:52:00+01:00",
+   "lang": "en",
    "title_sv": "Johannes Nyholms Weird Elliot öppnar Göteborg Film Festivals femtionde upplaga",
-   "summary_sv": "Göteborg Film Festival öppnar den 29 januari 2027 med världspremiären av Johannes Nyholms Weird Elliot på Draken. HOBAB producerar med Film i Väst, Filmpool Nord, Sveriges Television och BALDR Film, och filmen tävlar även i den nordiska tävlingen.",
-   "lang": "en"
+   "summary_sv": "Göteborg Film Festival öppnar den 29 januari 2027 med världspremiären av Johannes Nyholms Weird Elliot på Draken. HOBAB producerar med Film i Väst, Filmpool Nord, Sveriges Television och BALDR Film, och filmen tävlar även i den nordiska tävlingen."
   },
   {
    "id": "0b60523fbffd",
@@ -389,9 +389,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-17T08:51:05+01:00",
+   "lang": "en",
    "title_sv": "Sveriges Television startar eftersnacket Serienördarna kring nya Harry Potter-serien",
-   "summary_sv": "Kulturnyheterna i Sveriges Television gör sju avsnitt av Serienördarna med kritikerna Lydia Farran-Lee och Kim Veerabuthroo Nordberg om HBO:s Harry Potter-serie. Premiär på SVT Play den 25 december och i SVT från den 30 december.",
-   "lang": "en"
+   "summary_sv": "Kulturnyheterna i Sveriges Television gör sju avsnitt av Serienördarna med kritikerna Lydia Farran-Lee och Kim Veerabuthroo Nordberg om HBO:s Harry Potter-serie. Premiär på SVT Play den 25 december och i SVT från den 30 december."
   },
   {
    "id": "a4d031aa2e45",
@@ -406,9 +406,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-17T08:30:00+01:00",
+   "lang": "en",
    "title_sv": "Resan till Piemonte släpps digitalt efter över 125 000 biobesök",
-   "summary_sv": "Alexandra-Therese Keinings feelgoodfilm Resan till Piemonte får hempremiär på SF Anytime och för digitalt köp den 17 december. Filmen har sålt över 125 000 biobiljetter.",
-   "lang": "en"
+   "summary_sv": "Alexandra-Therese Keinings feelgoodfilm Resan till Piemonte får hempremiär på SF Anytime och för digitalt köp den 17 december. Filmen har sålt över 125 000 biobiljetter."
   },
   {
    "id": "244442e928db",
@@ -423,9 +423,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Mobilen dominerar strömningen i Finland enligt Mediavision",
-   "summary_sv": "Mediavisions analys visar att mobiltelefonen står för över 40 procent av strömningstiden i Finland, mot omkring 30 procent för tv-skärmen. Finländarna strömmar i snitt cirka 90 minuter per dag, minst i Norden.",
-   "lang": "en"
+   "summary_sv": "Mediavisions analys visar att mobiltelefonen står för över 40 procent av strömningstiden i Finland, mot omkring 30 procent för tv-skärmen. Finländarna strömmar i snitt cirka 90 minuter per dag, minst i Norden."
   },
   {
    "id": "5739da3baa81",
@@ -442,9 +442,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Filmkraft Rogaland fördelar en miljon kronor på fem projekt",
-   "summary_sv": "Filmkraft Rogaland ger sammanlagt 1 000 000 NOK till fem projekt i årets sista runda. Största stödet, 500 000 NOK, går till dokumentären EatenFish från Final Cut for Real, och dramaserien Psykodrama får stöd för en andra säsong.",
-   "lang": "en"
+   "summary_sv": "Filmkraft Rogaland ger sammanlagt 1 000 000 NOK till fem projekt i årets sista runda. Största stödet, 500 000 NOK, går till dokumentären EatenFish från Final Cut for Real, och dramaserien Psykodrama får stöd för en andra säsong."
   },
   {
    "id": "681abc8473d6",
@@ -460,9 +460,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "FilmFyn leder nationellt projekt för film- och tv-turism",
-   "summary_sv": "Danmarks Erhvervsfremmebestyrelse ger 4 200 000 DKK till projektet FRAME, som FilmFyn leder med Destination Fyn, VisitDenmark och Wonderful Copenhagen. Projektet startar 1 januari 2027, pågår i tre år och ska ge Danmark en nationell modell för filmturism till 2029.",
-   "lang": "en"
+   "summary_sv": "Danmarks Erhvervsfremmebestyrelse ger 4 200 000 DKK till projektet FRAME, som FilmFyn leder med Destination Fyn, VisitDenmark och Wonderful Copenhagen. Projektet startar 1 januari 2027, pågår i tre år och ska ge Danmark en nationell modell för filmturism till 2029."
   },
   {
    "id": "a1f9d6c323f3",
@@ -478,9 +478,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-18T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Finsk-irländska kriminalserien Kylmään kadonneet når Ruutu efter brittisk premiär",
-   "summary_sv": "Elisa Viihdes sexdelade serie i regi av Teppo Airaksinen, efter Jo Spains roman The Last to Disappear, startade på ITV1 13 december och har finsk premiär på Ruutu Plus 20 december. Acorn TV har rättigheterna i Nordamerika.",
-   "lang": "en"
+   "summary_sv": "Elisa Viihdes sexdelade serie i regi av Teppo Airaksinen, efter Jo Spains roman The Last to Disappear, startade på ITV1 13 december och har finsk premiär på Ruutu Plus 20 december. Acorn TV har rättigheterna i Nordamerika."
   },
   {
    "id": "0167c5f86ad3",
@@ -496,9 +496,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-17T08:30:00+01:00",
+   "lang": "en",
    "title_sv": "Fredrik S. Hana får Filmkrafts första motströmsstipendium",
-   "summary_sv": "Filmkraft delar ut Vegar Hoels motströmsstipendium på 75 000 NOK för första gången, till Fredrik S. Hana. Han spelar just nu in långfilmen Planet i Norrköping med Magnus Krepper och utvecklar kortfilmen Mancave till långfilm.",
-   "lang": "en"
+   "summary_sv": "Filmkraft delar ut Vegar Hoels motströmsstipendium på 75 000 NOK för första gången, till Fredrik S. Hana. Han spelar just nu in långfilmen Planet i Norrköping med Magnus Krepper och utvecklar kortfilmen Mancave till långfilm."
   },
   {
    "id": "2f058abbed00",
@@ -514,9 +514,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-17T08:30:00+01:00",
+   "lang": "en",
    "title_sv": "Danska kortfilmen En familiekvinde och American Doctor på Oscarslistor",
-   "summary_sv": "Utöver Kvinde ukendt finns två filmer med danskt deltagande på Oscarsakademins korta listor: kortfilmen En familiekvinde av systrarna Anna och Linnea Arden, producerad med Kim Magnusson, samt dokumentären American Doctor med danska Kirstine Barfod som producent och Elk Film som samproducent. Nomineringarna kommer 21 januari 2027.",
-   "lang": "en"
+   "summary_sv": "Utöver Kvinde ukendt finns två filmer med danskt deltagande på Oscarsakademins korta listor: kortfilmen En familiekvinde av systrarna Anna och Linnea Arden, producerad med Kim Magnusson, samt dokumentären American Doctor med danska Kirstine Barfod som producent och Elk Film som samproducent. Nomineringarna kommer 21 januari 2027."
   },
   {
    "id": "2fa0ee86c134",
@@ -532,9 +532,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-17T08:30:00+01:00",
+   "lang": "en",
    "title_sv": "Två norska långfilmer får världspremiär i Rotterdam",
-   "summary_sv": "Camilla Figenschous Bekjennelsen tävlar i Tiger Competition och Arild Fröhlichs Vampyr i Big Screen Competition på filmfestivalen i Rotterdam 28 januari till 7 februari 2027. Norsk filminstitutt har stöttat filmerna med 7 700 000 NOK respektive 18 200 000 NOK.",
-   "lang": "en"
+   "summary_sv": "Camilla Figenschous Bekjennelsen tävlar i Tiger Competition och Arild Fröhlichs Vampyr i Big Screen Competition på filmfestivalen i Rotterdam 28 januari till 7 februari 2027. Norsk filminstitutt har stöttat filmerna med 7 700 000 NOK respektive 18 200 000 NOK."
   }
  ]
 }
