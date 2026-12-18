@@ -1,7 +1,60 @@
 {
- "generatedAt": "2026-12-18T12:12:14+01:00",
+ "generatedAt": "2026-12-18T15:09:37+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "71e29936b933",
+   "published": "2026-12-18",
+   "title": "Göteborg Film Festival seeks projects for The Story Elevator pitch",
+   "summary": "Five European filmmakers will each pitch a not yet shot project in 70 seconds inside an elevator at Clarion Hotel Draken on 1 February 2027. The winner receives 50 000 SEK from Canon. The application deadline is 7 January.",
+   "url": "https://goteborgfilmfestival.se/en/news/the-story-elevator--call-for-applications-",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Development",
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-18T14:52:00+01:00",
+   "lang": "en",
+   "title_sv": "Göteborg Film Festival söker projekt till hisspitchen The Story Elevator",
+   "summary_sv": "Fem europeiska filmskapare får pitcha ett projekt som ännu inte spelats in på 70 sekunder i en hiss på Clarion Hotel Draken den 1 februari 2027. Vinnaren får 50 000 SEK från Canon. Sista ansökningsdag är 7 januari."
+  },
+  {
+   "id": "ea7620143071",
+   "published": "2026-12-18",
+   "title": "Göteborg Film Festival gives horror its own section, Midnight Mania",
+   "summary": "The fiftieth Göteborg Film Festival gathers horror films in the new Midnight Mania section at Draken and Skeppet. Elin Grönblom's Bloodsuckers has its European premiere and Nicolas Winding Refn's Her Private Hell closes the section. GeBlod is a partner.",
+   "url": "https://goteborgfilmfestival.se/en/news/midnight-sektionen-en",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-18T14:52:00+01:00",
+   "lang": "en",
+   "title_sv": "Göteborg Film Festival ger skräckfilmen en egen sektion, Midnight Mania",
+   "summary_sv": "Den femtionde Göteborg Film Festival samlar skräckfilm i den nya sektionen Midnight Mania på Draken och Skeppet. Elin Grönbloms Bloodsuckers får europeisk premiär och Nicolas Winding Refns Her Private Hell avslutar. GeBlod är partner."
+  },
+  {
+   "id": "96598379e626",
+   "published": "2026-12-17",
+   "title": "Streamers and TV channels share their needs at TV Drama Vision",
+   "summary": "TV Drama Vision 2027 in Gothenburg brings together commissioners from Netflix, HBO Max, Amazon Prime, YouTube, SVT, DR, NRK, Yle, RÚV and TV4, among others, who explain which stories they are looking for and how they plan their content.",
+   "url": "https://goteborgfilmfestival.se/en/news/streamers-and-commissioners-take-the-tv-drama-vision-stage",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Distribution",
+    "Festivals & awards"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-18T14:52:00+01:00",
+   "lang": "en",
+   "title_sv": "Strömningstjänster och tv-kanaler berättar om sina behov på TV Drama Vision",
+   "summary_sv": "TV Drama Vision 2027 i Göteborg samlar beställare från bland andra Netflix, HBO Max, Amazon Prime, YouTube, SVT, DR, NRK, Yle, RÚV och TV4, som berättar vilka berättelser de söker och hur de planerar sitt innehåll."
+  },
   {
    "id": "17b0c884cf4f",
    "published": "2026-12-17",
@@ -481,60 +534,6 @@
    "lang": "en",
    "title_sv": "Finsk-irländska kriminalserien Kylmään kadonneet når Ruutu efter brittisk premiär",
    "summary_sv": "Elisa Viihdes sexdelade serie i regi av Teppo Airaksinen, efter Jo Spains roman The Last to Disappear, startade på ITV1 13 december och har finsk premiär på Ruutu Plus 20 december. Acorn TV har rättigheterna i Nordamerika."
-  },
-  {
-   "id": "0167c5f86ad3",
-   "published": "2026-12-16",
-   "title": "Fredrik S. Hana receives Filmkraft's first counter-current grant",
-   "summary": "Filmkraft awards Vegar Hoel's counter-current grant of 75 000 NOK for the first time, to Fredrik S. Hana. He is currently shooting the feature film Planet in Norrköping with Magnus Krepper and developing his short film Mancave into a feature.",
-   "url": "https://filmkraft.no/fremsiden/fredrik-s-hana-far-det-forste-motstromsstipendet/",
-   "source": "Filmkraft Rogaland",
-   "country": "NO",
-   "topics": [
-    "Festivals & awards",
-    "Production"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00",
-   "lang": "en",
-   "title_sv": "Fredrik S. Hana får Filmkrafts första motströmsstipendium",
-   "summary_sv": "Filmkraft delar ut Vegar Hoels motströmsstipendium på 75 000 NOK för första gången, till Fredrik S. Hana. Han spelar just nu in långfilmen Planet i Norrköping med Magnus Krepper och utvecklar kortfilmen Mancave till långfilm."
-  },
-  {
-   "id": "2f058abbed00",
-   "published": "2026-12-16",
-   "title": "Danish short En familiekvinde and American Doctor on Oscar shortlists",
-   "summary": "Besides Kvinde ukendt, two films with Danish involvement are on the Academy's shortlists: the short En familiekvinde by sisters Anna and Linnea Arden, produced with Kim Magnusson, and the documentary American Doctor with Danish producer Kirstine Barfod and Elk Film as co-producer. Nominations come on 21 January 2027.",
-   "url": "https://www.ekkofilm.dk/artikler/flere-danskere-i-spil-til-oscar/",
-   "source": "Ekko",
-   "country": "DK",
-   "topics": [
-    "Festivals & awards",
-    "Co-production"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00",
-   "lang": "en",
-   "title_sv": "Danska kortfilmen En familiekvinde och American Doctor på Oscarslistor",
-   "summary_sv": "Utöver Kvinde ukendt finns två filmer med danskt deltagande på Oscarsakademins korta listor: kortfilmen En familiekvinde av systrarna Anna och Linnea Arden, producerad med Kim Magnusson, samt dokumentären American Doctor med danska Kirstine Barfod som producent och Elk Film som samproducent. Nomineringarna kommer 21 januari 2027."
-  },
-  {
-   "id": "2fa0ee86c134",
-   "published": "2026-12-16",
-   "title": "Two Norwegian feature films get world premieres in Rotterdam",
-   "summary": "Camilla Figenschou's Bekjennelsen competes in the Tiger Competition and Arild Fröhlich's Vampyr in the Big Screen Competition at the Rotterdam film festival, 28 January to 7 February 2027. The Norwegian Film Institute supported the films with 7 700 000 NOK and 18 200 000 NOK respectively.",
-   "url": "https://www.nfi.no/nyheter/to-norske-spillefilmer-faar-verdenspremiere-paa-filmfestivalen-i-rotterdam",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Festivals & awards",
-    "Financing"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-17T08:30:00+01:00",
-   "lang": "en",
-   "title_sv": "Två norska långfilmer får världspremiär i Rotterdam",
-   "summary_sv": "Camilla Figenschous Bekjennelsen tävlar i Tiger Competition och Arild Fröhlichs Vampyr i Big Screen Competition på filmfestivalen i Rotterdam 28 januari till 7 februari 2027. Norsk filminstitutt har stöttat filmerna med 7 700 000 NOK respektive 18 200 000 NOK."
   }
  ]
 }
