@@ -1,7 +1,24 @@
 {
- "generatedAt": "2026-12-20T07:09:44+01:00",
+ "generatedAt": "2026-12-21T07:09:36+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "ba7ee695b7ba",
+   "published": "2026-12-19",
+   "title": "Icelandic media plan: levy on streaming services still not ready",
+   "summary": "Iceland's Ministry of Culture reports that five of the 17 measures in the government's media plan have been carried out and that support for private media is secured until 2030. The proposals on RÚV's advertising revenue and a levy on streaming services, however, are not yet finished.",
+   "url": "https://www.icelandreview.com/news/iceland-media-action-plan-progress-december-2026/",
+   "source": "Iceland Review",
+   "country": "IS",
+   "topics": [
+    "Politics & policy"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-21T07:40:00+01:00",
+   "title_sv": "Isländsk medieplan: avgift på strömningstjänster fortfarande inte klar",
+   "summary_sv": "Islands kulturministerium redovisar att fem av 17 åtgärder i regeringens medieplan är genomförda och att stödet till privata medier är säkrat till 2030. Förslagen om RÚV:s reklamintäkter och en avgift på strömningstjänster är däremot inte färdiga.",
+   "lang": "en"
+  },
   {
    "id": "7e87c022be67",
    "published": "2026-12-19",
@@ -17,6 +34,58 @@
    "addedAt": "2026-12-20T07:50:00+01:00",
    "title_sv": "Lapin sota närmar sig Apocalypse Now på listan över krigsfilmer",
    "summary_sv": "Aku Louhimies Lapin sota har 365 939 biobesökare enligt Finlands filmstiftelses statistik 14 december och ligger sjua bland krigsfilmer i Finland sedan 1972, 3 246 besökare efter Apocalypse Now.",
+   "lang": "en"
+  },
+  {
+   "id": "471e12164f75",
+   "published": "2026-12-18",
+   "title": "Yle Areena opens its own section for micro series",
+   "summary": "Yle has opened a dedicated section for micro series on Yle Areena, made mainly for mobile viewing. Eight series in drama, comedy, documentary and animation are available from the start, many made by young creators from the Instagram project Areena Stories.",
+   "url": "https://www.sttinfo.fi/tiedote/72605865/ylen-ainutlaatuiset-mikrosarjat-ovat-nyt-yle-areenassa?publisherId=69820698",
+   "source": "Yleisradio (STT Info)",
+   "country": "FI",
+   "topics": [
+    "Distribution",
+    "Development"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-21T07:40:00+01:00",
+   "title_sv": "Yle Areena öppnar egen avdelning för mikroserier",
+   "summary_sv": "Yle har öppnat en egen avdelning för mikroserier på Yle Areena, gjorda främst för mobilen. Åtta serier inom drama, komedi, dokumentär och animation finns från start, många gjorda av unga upphovspersoner från Instagramprojektet Areena Stories.",
+   "lang": "en"
+  },
+  {
+   "id": "9899c52c0b87",
+   "published": "2026-12-18",
+   "title": "Amanda Kernell's Gör hjärtat hårt wins the main prize in Les Arcs",
+   "summary": "Amanda Kernell's Sámi drama Gör hjärtat hårt received the Crystal Arrow for best film at the 18th Les Arcs film festival. Norway's Ingrid Runde Saxegaard won the short film jury's prize for Sandy Fannies. TrustNordisk handles international sales of the feature.",
+   "url": "https://cineuropa.org/en/newsdetail/498502",
+   "source": "Cineuropa",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-21T07:40:00+01:00",
+   "title_sv": "Amanda Kernells Gör hjärtat hårt vinner huvudpriset i Les Arcs",
+   "summary_sv": "Amanda Kernells samiska drama Gör hjärtat hårt fick Kristallpilen för bästa film vid den 18:e filmfestivalen i Les Arcs. Norska Ingrid Runde Saxegaard vann kortfilmsjuryns pris för Sandy Fannies. TrustNordisk säljer långfilmen internationellt.",
+   "lang": "en"
+  },
+  {
+   "id": "9c5c45ff8413",
+   "published": "2026-12-18",
+   "title": "Finnish Christmas film Tonttu now on Viaplay",
+   "summary": "Joonas Berghäll and Hannes Vartiainen's family film Tonttu, which opened in Finnish cinemas in November 2025, has been available on Viaplay since 17 December. The film was shot in English and then dubbed into Finnish.",
+   "url": "https://www.episodi.fi/uutiset/kotimainen-tonttu-elokuva-saapui-suoratoistoon-orpotytot-paatyvat-jouluisaan-seikkailuun/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-21T07:40:00+01:00",
+   "title_sv": "Finska julfilmen Tonttu finns nu på Viaplay",
+   "summary_sv": "Joonas Berghälls och Hannes Vartiainens familjefilm Tonttu, som hade biopremiär i Finland i november 2025, finns sedan 17 december på Viaplay. Filmen spelades in på engelska och dubbades sedan till finska.",
    "lang": "en"
   },
   {
@@ -459,79 +528,6 @@
    "addedAt": "2026-12-19T07:30:00+01:00",
    "title_sv": "Norsk filminstitutt fördelar 17,2 miljoner NOK i ramstöd till 18 bolag",
    "summary_sv": "Norsk filminstitutt ger 17 200 000 NOK i ramstöd för 2026 till 18 produktionsbolag av 24 sökande. Maipo Film, Mer Film, Motlys och Upnorth Film får 1 250 000 NOK var, och Motlys får även 500 000 NOK för dokumentär.",
-   "lang": "en"
-  },
-  {
-   "id": "c14d4b3f5e8f",
-   "published": "2026-12-17",
-   "title": "Five Nordic series selected for Berlinale Series Market Selects 2027",
-   "summary": "Danish Becoming Queen and De bedste familier, Finnish Crème de la Crème, Norwegian Henki and German-Icelandic Berlin/Reykjavik will be shown to buyers at Berlinale Series Market, 14 to 16 February 2027. Apple Tree Productions, which produces De bedste familier, closes at the turn of the year.",
-   "url": "https://variety.com/2026/film/global/berlinale-series-market-selects-2027-lineup-1236977762",
-   "source": "Variety",
-   "country": "NORDEN",
-   "topics": [
-    "Festivals & awards",
-    "Distribution",
-    "Co-production"
-   ],
-   "format": "Series",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Fem nordiska serier valda till Berlinale Series Market Selects 2027",
-   "summary_sv": "Danska Becoming Queen och De bedste familier, finska Crème de la Crème, norska Henki och tysk-isländska Berlin/Reykjavik visas för köpare på Berlinale Series Market 14 till 16 februari 2027. Apple Tree Productions, som producerar De bedste familier, stänger vid årsskiftet.",
-   "lang": "en"
-  },
-  {
-   "id": "cfbca18691ca",
-   "published": "2026-12-17",
-   "title": "Norwegian Film Institute invites the industry to a new meeting on development support",
-   "summary": "The Norwegian Film Institute has posted the recording of the December meeting on the simplified development schemes. A new online information meeting on the two new schemes for fiction and documentary takes place on 8 February 2027, and in March the industry meets the film commissioners at Cinemateket in Oslo.",
-   "url": "https://nfi.no/nyheter/se-opptak-fra-informasjonsmoete-om-utviklingsordninger",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Development",
-    "Politics & policy"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Norsk filminstitutt bjuder in till nytt möte om utvecklingsstöd",
-   "summary_sv": "Norsk filminstitutt har lagt ut inspelningen från decembermötet om de förenklade utvecklingsstöden. Ett nytt digitalt informationsmöte om de två nya stöden för fiktion och dokumentär hålls 8 februari 2027, och i mars träffar branschen filmkonsulenterna på Cinemateket i Oslo.",
-   "lang": "en"
-  },
-  {
-   "id": "d17f30ff01f9",
-   "published": "2026-12-17",
-   "title": "Vestnorsk filmsenter opens funding for talent development and film culture",
-   "summary": "Vestnorsk filmsenter is accepting applications for Talent Ung, for courses and workshops for young people aged 12 to 30, and for film and game culture initiatives. The deadline for both schemes is 1 February 2027 at 14:00.",
-   "url": "https://vestnorskfilm.no/nyheter/talent-ung-og-film-og-spillkulturelle-tiltak",
-   "source": "Vestnorsk filmsenter",
-   "country": "NO",
-   "topics": [
-    "Financing",
-    "Development"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Vestnorsk filmsenter öppnar stöd till talangutveckling och filmkultur",
-   "summary_sv": "Vestnorsk filmsenter tar emot ansökningar till Talent Ung, för kurser och verkstäder för unga mellan 12 och 30 år, och till film- och spelkulturella insatser. Sista ansökningsdag för båda stöden är 1 februari 2027 klockan 14.",
-   "lang": "en"
-  },
-  {
-   "id": "96598379e626",
-   "published": "2026-12-17",
-   "title": "Streamers and TV channels share their needs at TV Drama Vision",
-   "summary": "TV Drama Vision 2027 in Gothenburg brings together commissioners from Netflix, HBO Max, Amazon Prime, YouTube, SVT, DR, NRK, Yle, RÚV and TV4, among others, who explain which stories they are looking for and how they plan their content.",
-   "url": "https://goteborgfilmfestival.se/en/news/streamers-and-commissioners-take-the-tv-drama-vision-stage",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Distribution",
-    "Festivals & awards"
-   ],
-   "format": "Series",
-   "addedAt": "2026-12-18T14:52:00+01:00",
-   "title_sv": "Strömningstjänster och tv-kanaler berättar om sina behov på TV Drama Vision",
-   "summary_sv": "TV Drama Vision 2027 i Göteborg samlar beställare från bland andra Netflix, HBO Max, Amazon Prime, YouTube, SVT, DR, NRK, Yle, RÚV och TV4, som berättar vilka berättelser de söker och hur de planerar sitt innehåll.",
    "lang": "en"
   }
  ]
