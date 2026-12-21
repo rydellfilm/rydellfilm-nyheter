@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T07:09:36+01:00",
+ "generatedAt": "2026-12-21T09:09:37+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
   {
@@ -34,6 +34,42 @@
    "addedAt": "2026-12-20T07:50:00+01:00",
    "title_sv": "Lapin sota närmar sig Apocalypse Now på listan över krigsfilmer",
    "summary_sv": "Aku Louhimies Lapin sota har 365 939 biobesökare enligt Finlands filmstiftelses statistik 14 december och ligger sjua bland krigsfilmer i Finland sedan 1972, 3 246 besökare efter Apocalypse Now.",
+   "lang": "en"
+  },
+  {
+   "id": "47f1dd5fe17f",
+   "published": "2026-12-18",
+   "title": "Two short films from Film Stockholm compete in Startsladden",
+   "summary": "Film Stockholm's co-productions Temporary Protection by Vladyslav Kamensky and Skavfötter by Willy Fermelin are among eight films selected from 380 submissions to Startsladden. The winners share SEK 600,000, and the programme premieres at Biograf Draken on 31 January.",
+   "url": "https://filmstockholm.se/2026/12/18/tva-av-film-stockholms-samproduktioner-tavlar-i-startsladden-pa-goteborg-film-festival/",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards",
+    "Co-production"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-21T07:52:00Z",
+   "title_sv": "Två kortfilmer från Film Stockholm tävlar i Startsladden",
+   "summary_sv": "Film Stockholms samproduktioner Temporary Protection av Vladyslav Kamensky och Skavfötter av Willy Fermelin är bland åtta filmer av 380 inskickade i Startsladden. Vinnarna delar 600 000 SEK och programmet har premiär på Biograf Draken 31 januari.",
+   "lang": "en"
+  },
+  {
+   "id": "d9e69fa3c8a6",
+   "published": "2026-12-18",
+   "title": "Film Stockholm highlights Arkipelag's place on the Academy shortlist",
+   "summary": "Alex Schulman's directorial debut Arkipelag, co-produced by Film Stockholm, is one of 15 films left out of 104 in the Best International Feature category. The film has drawn almost 200,000 cinemagoers since its premiere on 9 October. Nominations are announced on 21 January.",
+   "url": "https://filmstockholm.se/2026/12/18/arkipelag-vidare-i-oscars-racet-pa-shortlist/",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards",
+    "Co-production"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-21T07:52:00Z",
+   "title_sv": "Film Stockholm lyfter Arkipelags plats på Oscarsakademins kortlista",
+   "summary_sv": "Alex Schulmans regidebut Arkipelag, samproducerad av Film Stockholm, är en av 15 filmer kvar av 104 i kategorin bästa internationella film. Filmen har nästan 200 000 biobesökare sedan premiären 9 oktober. Nomineringarna kommer 21 januari.",
    "lang": "en"
   },
   {
@@ -184,7 +220,7 @@
    "country": "SE",
    "topics": [
     "Development",
-    "Agreements & working conditions"
+    "Labour agreements"
    ],
    "format": "Industry",
    "addedAt": "2026-12-20T07:50:00+01:00",
@@ -203,7 +239,7 @@
    "topics": [
     "Politics & policy",
     "Financing",
-    "Agreements & working conditions"
+    "Labour agreements"
    ],
    "format": "Industry",
    "addedAt": "2026-12-20T07:50:00+01:00",
@@ -221,7 +257,7 @@
    "country": "DK",
    "topics": [
     "Politics & policy",
-    "Agreements & working conditions"
+    "Labour agreements"
    ],
    "format": "Industry",
    "addedAt": "2026-12-20T07:50:00+01:00",
@@ -291,7 +327,7 @@
    "country": "DK",
    "topics": [
     "Politics & policy",
-    "Agreements & working conditions"
+    "Labour agreements"
    ],
    "format": "Industry",
    "addedAt": "2026-12-19T07:30:00+01:00",
@@ -381,7 +417,7 @@
    "country": "DK",
    "topics": [
     "People & appointments",
-    "Agreements & working conditions"
+    "Labour agreements"
    ],
    "format": "Industry",
    "addedAt": "2026-12-19T07:30:00+01:00",
@@ -493,41 +529,6 @@
    "addedAt": "2026-12-19T07:30:00+01:00",
    "title_sv": "Vestnorsk filmsenter summerar ett historiskt filmår med 22 titlar",
    "summary_sv": "Vestnorsk filmsenter listar 22 filmer med premiär eller genomslag under 2026, bland dem Fjord av Cristian Mungiu och Kjærast av Erik Poppe. Kjærast fick senast 1 000 000 NOK i stöd från centrumet, det största beloppet på listan.",
-   "lang": "en"
-  },
-  {
-   "id": "5112a6600238",
-   "published": "2026-12-17",
-   "title": "CPH:DOX presents first events ahead of the 2027 festival",
-   "summary": "CPH:DOX has released tickets for the first events ahead of the festival, 10 to 21 March 2027, including screenings with talks at Rundetårn and Empire Bio. The full programme will be presented on 17 February 2027.",
-   "url": "https://cphdox.dk/discover-the-first-events-of-cphdox-2027/",
-   "source": "CPH:DOX",
-   "country": "DK",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Documentary",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "CPH:DOX presenterar första evenemangen inför festivalen 2027",
-   "summary_sv": "CPH:DOX har släppt biljetter till de första evenemangen inför festivalen 10 till 21 mars 2027, bland annat visningar med samtal i Rundetårn och Empire Bio. Hela programmet presenteras 17 februari 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "9c859ca53eb5",
-   "published": "2026-12-17",
-   "title": "Norwegian Film Institute awards 17.2 million NOK in slate funding to 18 companies",
-   "summary": "The Norwegian Film Institute is giving 17 200 000 NOK in slate funding for 2026 to 18 production companies out of 24 applicants. Maipo Film, Mer Film, Motlys and Upnorth Film receive 1 250 000 NOK each, and Motlys also gets 500 000 NOK for documentary.",
-   "url": "https://nfi.no/nyheter/rammetilskudd-2026-her-er-tildelingene",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Financing",
-    "Development"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Norsk filminstitutt fördelar 17,2 miljoner NOK i ramstöd till 18 bolag",
-   "summary_sv": "Norsk filminstitutt ger 17 200 000 NOK i ramstöd för 2026 till 18 produktionsbolag av 24 sökande. Maipo Film, Mer Film, Motlys och Upnorth Film får 1 250 000 NOK var, och Motlys får även 500 000 NOK för dokumentär.",
    "lang": "en"
   }
  ]
