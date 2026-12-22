@@ -1,7 +1,184 @@
 {
- "generatedAt": "2026-12-21T09:09:37+01:00",
+ "generatedAt": "2026-12-22T07:09:46+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "017c123bc34a",
+   "published": "2026-12-21",
+   "title": "Icelandic Sara Gunnarsdóttir takes part in new animated Netflix series",
+   "summary": "Sara Gunnarsdóttir is one of the creators behind the anthology series Cyberpunk: Night City Stories on Netflix, eight standalone episodes premiering in 2027.",
+   "url": "https://klapptre.is/2026/12/21/sara-gunnarsdottir-medal-hofunda-nyrrar-teiknimyndaseriu-a-netflix/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Production"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Isländska Sara Gunnarsdóttir medverkar i ny animerad Netflixserie",
+   "summary_sv": "Sara Gunnarsdóttir är en av upphovspersonerna bakom antologiserien Cyberpunk: Night City Stories på Netflix, åtta fristående avsnitt som har premiär under 2027.",
+   "lang": "en"
+  },
+  {
+   "id": "5493454e5483",
+   "published": "2026-12-21",
+   "title": "Avengers: Doomsday and Dune: Part Three top the Norwegian box office",
+   "summary": "Avengers: Doomsday drew more than 205,000 cinemagoers in Norway on its opening weekend, and Dune: Part Three around 86,000. No Norwegian film is mentioned among the top titles.",
+   "url": "https://rushprint.no/2026/12/dunesday-inntar-kinotoppen/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Avengers: Doomsday och Dune: Part Three toppar norska biolistan",
+   "summary_sv": "Avengers: Doomsday drog över 205 000 biobesökare i Norge under premiärhelgen och Dune: Part Three omkring 86 000. Ingen norsk film nämns bland toppfilmerna.",
+   "lang": "en"
+  },
+  {
+   "id": "882d956ee826",
+   "published": "2026-12-21",
+   "title": "Finnish Film Foundation awards almost 6.4 million euros in December",
+   "summary": "The Finnish Film Foundation made 474 decisions and granted EUR 6,388,305. Thirteen films receive a total of EUR 4,749,500 in production support, among them Häyhä, Aalto by AJ Annila and Rautahäät by Aleksi Salmenperä.",
+   "url": "https://www.ses.fi/ajankohtaista/vuoden-viimeiset-tukipaatokset-julkaistu-joulukuussa-tukea-lahes-64-miljoonaa-euroa/",
+   "source": "Suomen elokuvasäätiö",
+   "country": "FI",
+   "topics": [
+    "Financing",
+    "Production",
+    "Development"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Finlands filmstiftelse delar ut nästan 6,4 miljoner euro i december",
+   "summary_sv": "Finlands filmstiftelse fattade 474 beslut och beviljade 6 388 305 EUR. Tretton filmer får sammanlagt 4 749 500 EUR i produktionsstöd, bland dem Häyhä, Aalto av AJ Annila och Rautahäät av Aleksi Salmenperä.",
+   "lang": "en"
+  },
+  {
+   "id": "9f89754229e3",
+   "published": "2026-12-21",
+   "title": "Netflix orders a second season of Jo Nesbø's Harry Hole",
+   "summary": "Netflix has confirmed a seven-episode second season based on the novel Frelseren. Working Title produces, Øystein Karlsen directs, and filming starts in Oslo in summer 2027 with Tobias Santelmann and Pia Tjelta.",
+   "url": "https://rushprint.no/2026/12/harry-har-fortsatt-mye-morke-i-seg/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Production"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Netflix beställer en andra säsong av Jo Nesbøs Harry Hole",
+   "summary_sv": "Netflix har bekräftat en andra säsong i sju avsnitt, byggd på romanen Frelseren. Working Title producerar, Øystein Karlsen regisserar och inspelningen börjar i Oslo sommaren 2027 med Tobias Santelmann och Pia Tjelta.",
+   "lang": "en"
+  },
+  {
+   "id": "a42197d1186b",
+   "published": "2026-12-21",
+   "title": "Icelandic drama series Truflun premieres in January",
+   "summary": "Sagafilm's eight-episode series Truflun, directed by Óskar Jónasson, is about cyberattacks against Icelandic society. It is made for Síminn, SkyShowtime and Polish CANAL+ and premieres on Sjónvarp Símans Premium on 21 January 2027.",
+   "url": "https://klapptre.is/2026/12/21/stikla-netarasir-skekja-islenskt-samfelag-i-nyrri-thattarod-truflun/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Production",
+    "Distribution"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Isländska dramaserien Truflun har premiär i januari",
+   "summary_sv": "Sagafilms serie Truflun i åtta avsnitt, regisserad av Óskar Jónasson, handlar om dataattacker mot det isländska samhället. Den görs för Síminn, SkyShowtime och polska CANAL+ och har premiär på Sjónvarp Símans Premium den 21 januari 2027.",
+   "lang": "en"
+  },
+  {
+   "id": "af843797d8a3",
+   "published": "2026-12-21",
+   "title": "Napóleonsskjölin 2 opens in Icelandic cinemas on 21 January",
+   "summary": "The sequel Napóleonsskjölin 2: Tár úlfsins, directed by Finnish filmmaker Jyri Kähönen, is produced by Sagafilm, Splendid Entertainment, Elsani Film and Take Two Studios and was shot in Iceland, Finland and Germany.",
+   "url": "https://klapptre.is/2026/12/21/stikla-napoleonsskjolin-2-tar-ulfsins-kemur-i-bio-21-januar-2027/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Distribution",
+    "Co-production"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Napóleonsskjölin 2 får biopremiär på Island den 21 januari",
+   "summary_sv": "Uppföljaren Napóleonsskjölin 2: Tár úlfsins, regisserad av finländaren Jyri Kähönen, är producerad av Sagafilm, Splendid Entertainment, Elsani Film och Take Two Studios och inspelad på Island, i Finland och i Tyskland.",
+   "lang": "en"
+  },
+  {
+   "id": "b30527e2139e",
+   "published": "2026-12-21",
+   "title": "Tyrone Michele makes his directing debut with the short film Bastun in Sörmland",
+   "summary": "Minute Studios and Unga Scener are launching a long-term talent initiative for young filmmakers outside the big cities. The first project is the short film Bastun, directed by Tyrone Michele, backed by Film i Sörmland and shooting in Flen and Katrineholm from 29 January 2027.",
+   "url": "https://www.film-nyheterna.se/artikel/ny-talangsatsning-i-sormland-inleds-med-tyrone-micheles-regidebut-3tztd",
+   "source": "Film-Nyheterna",
+   "country": "SE",
+   "topics": [
+    "Development",
+    "Production",
+    "Financing"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Tyrone Michele regidebuterar med kortfilmen Bastun i Sörmland",
+   "summary_sv": "Minute Studios och Unga Scener startar en långsiktig talangsatsning för unga filmare utanför storstäderna. Första projektet är kortfilmen Bastun i regi av Tyrone Michele, med stöd från Film i Sörmland och inspelning i Flen och Katrineholm från 29 januari 2027.",
+   "lang": "en"
+  },
+  {
+   "id": "c8a69833a5f0",
+   "published": "2026-12-21",
+   "title": "Harald Zwart shot ViQueens in ten days without a storyboard",
+   "summary": "Harald Zwart and VFX supervisor Torgeir Sanders tell Rushprint how ViQueens was shot in ten days with mimes, dancers and handheld camera, which saved roughly two years of work.",
+   "url": "https://rushprint.no/2026/12/viqueens-er-summen-av-alle-filmene-jeg-har-gjort/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Production"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Harald Zwart spelade in ViQueens på tio dagar utan storyboard",
+   "summary_sv": "Harald Zwart och VFX-ansvarige Torgeir Sanders berättar för Rushprint hur ViQueens spelades in på tio dagar med mimare, dansare och handkamera, vilket sparade ungefär två års arbete.",
+   "lang": "en"
+  },
+  {
+   "id": "fcd7ef7c3bca",
+   "published": "2026-12-21",
+   "title": "Danish Film Institute recruits new deputy director from DR",
+   "summary": "Mette Skou Lauridsen, currently acting director of Publicering og Brugere at DR, becomes deputy director of the Danish Film Institute from 1 February 2027. She has worked as a manager at DR for more than ten years.",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15364276/filminstituttet-ansaetter-ny-vicedirektor?publisherId=13560928&lang=da",
+   "source": "Det Danske Filminstitut (Ritzau)",
+   "country": "DK",
+   "topics": [
+    "People & appointments"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Det Danske Filminstitut hämtar ny vicedirektör från DR",
+   "summary_sv": "Mette Skou Lauridsen, i dag tillförordnad direktör för Publicering og Brugere på DR, blir vicedirektör på Det Danske Filminstitut från den 1 februari 2027. Hon har arbetat över tio år som chef på DR.",
+   "lang": "en"
+  },
+  {
+   "id": "ff21725138f8",
+   "published": "2026-12-21",
+   "title": "Swedish Short Film Festival hosts Stockholm qualifier for Novemberfestivalen",
+   "summary": "Film Stockholm and the Swedish Short Film Festival accept entries for the Stockholm qualifier for Novemberfestivalen 2027 until 15 January 2027. The winner in the Tungvikt class receives a 20,000 SEK grant for their next film.",
+   "url": "https://filmstockholm.se/?post_type=post&p=27949",
+   "source": "Film Stockholm",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards",
+    "Development"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-22T06:50:00+01:00",
+   "title_sv": "Sveriges kortfilmfestival håller Stockholms uttagning till Novemberfestivalen",
+   "summary_sv": "Film Stockholm och Sveriges kortfilmfestival tar emot bidrag till Stockholms uttagning till Novemberfestivalen 2027 fram till 15 januari 2027. Vinnaren i klassen Tungvikt får ett stipendium på 20 000 SEK till nästa film.",
+   "lang": "en"
+  },
   {
    "id": "ba7ee695b7ba",
    "published": "2026-12-19",
@@ -350,185 +527,6 @@
    "addedAt": "2026-12-19T07:30:00+01:00",
    "title_sv": "Trailer för Iris Olssons Osmo ja Peltsi med premiär i april",
    "summary_sv": "Iris Olssons film Osmo ja Peltsi – Peikkovuoren valloittajat om en far och sons cykelresa genom Sverige och Norge till Trolltunga har fått trailer. Nordisk Film har premiär 2 april 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "e7a8a74a83be",
-   "published": "2026-12-18",
-   "title": "Teaser for 200 litraa sahtia, in cinemas March 2027",
-   "summary": "Teemu Nikki's sequel 200 litraa sahtia from It's Alive Films has its first teaser and opens in Finnish cinemas on 24 March 2027. The Finnish Film Foundation gave 600 000 EUR in production support, and Nelonen Media is distributing.",
-   "url": "https://www.episodi.fi/uutiset/sahtisiskot-palaavat-200-litraa-sahtia-on-synkempi-hauskempi-ja-isompi/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Production",
-    "Distribution",
-    "Financing"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Teaser för 200 litraa sahtia med biopremiär i mars 2027",
-   "summary_sv": "Teemu Nikkis uppföljare 200 litraa sahtia från It's Alive Films har fått sin första teaser och har premiär på finska biografer 24 mars 2027. Finlands filmstiftelse gav 600 000 EUR i produktionsstöd och Nelonen Media distribuerar.",
-   "lang": "en"
-  },
-  {
-   "id": "ec06c63fed29",
-   "published": "2026-12-18",
-   "title": "Eight Norwegian producers form regional delegation to CPH:DOX 2027",
-   "summary": "Five of Norway's seven regional film centres are sending eight documentary producers to the CPH:DOX industry days, 15 to 17 March 2027. Østnorsk Filmsenter launched the initiative with the festival, and Linda Steinhoff and Anders Hereid lead the delegation.",
-   "url": "https://ostnorskfilm.no/dette-er-delegasjonen-for-cphdox-2027",
-   "source": "Østnorsk Filmsenter",
-   "country": "NO",
-   "topics": [
-    "Festivals & awards",
-    "Co-production"
-   ],
-   "format": "Documentary",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Åtta norska producenter bildar regional delegation till CPH:DOX 2027",
-   "summary_sv": "Fem av Norges sju regionala filmcentrum skickar åtta dokumentärproducenter till CPH:DOX branschdagar 15 till 17 mars 2027. Østnorsk Filmsenter tog initiativet tillsammans med festivalen, och Linda Steinhoff och Anders Hereid leder delegationen.",
-   "lang": "en"
-  },
-  {
-   "id": "f1216a68681e",
-   "published": "2026-12-18",
-   "title": "Tunna blå linjen Christmas special screened for an audience in Malmö",
-   "summary": "Anagram Sverige, Film i Skåne and the City of Malmö screened the Christmas special of Tunna blå linjen at Biograf Panora in Malmö on Thursday evening. Series creator Cilla Jackert, several cast members and producers Erik Magnusson and Martin Persson attended.",
-   "url": "https://filmiskane.se/sv/artiklar/skansk-premiar-for-tunna-bla-linjens-julspecial-pa-panora-i-malmo",
-   "source": "Film i Skåne",
-   "country": "SE",
-   "topics": [
-    "Distribution",
-    "Production"
-   ],
-   "format": "Series",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Tunna blå linjens julspecial visades för publik i Malmö",
-   "summary_sv": "Anagram Sverige, Film i Skåne och Malmö stad visade julspecialen av Tunna blå linjen på Biograf Panora i Malmö på torsdagskvällen. Seriens skapare Cilla Jackert, flera skådespelare och producenterna Erik Magnusson och Martin Persson deltog.",
-   "lang": "en"
-  },
-  {
-   "id": "f99b4ff4a1df",
-   "published": "2026-12-18",
-   "title": "Nordisk Film asks Drive Studios CEO Kasper Fredshavn to step down",
-   "summary": "Nordisk Film, majority owner of Drive Studios, has asked CEO Kasper Fredshavn and the company's creative director to resign following the TV series Alle elsker Rasmus and the handling of an older staff matter that Ekko has investigated.",
-   "url": "https://www.ekkofilm.dk/artikler/drive-studios/",
-   "source": "Filmmagasinet Ekko",
-   "country": "DK",
-   "topics": [
-    "People & appointments",
-    "Labour agreements"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Nordisk Film ber Drive Studios vd Kasper Fredshavn att lämna",
-   "summary_sv": "Nordisk Film, majoritetsägare i Drive Studios, har bett vd Kasper Fredshavn och bolagets kreativa chef att avgå efter tv-serien Alle elsker Rasmus och hanteringen av ett äldre personalärende som Ekko har granskat.",
-   "lang": "en"
-  },
-  {
-   "id": "255592ff924c",
-   "published": "2026-12-18",
-   "title": "Göteborg Film Festival teams up with GeBlod on horror section Midnight Mania",
-   "summary": "Göteborg Film Festival has GeBlod, the regions' joint initiative to recruit blood donors, as partner for its new horror section Midnight Mania. GeBlod in Västra Götalandsregionen will be present at the festival's midnight screenings.",
-   "url": "https://goteborgfilmfestival.se/en/news/midnight-mania-i-samarbete-med-geblod-en",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-18T17:50:49+01:00",
-   "title_sv": "Göteborg Film Festival samarbetar med GeBlod kring skräcksektionen Midnight Mania",
-   "summary_sv": "Göteborg Film Festival får GeBlod, regionernas gemensamma satsning för att värva blodgivare, som partner till den nya skräcksektionen Midnight Mania. GeBlod i Västra Götalandsregionen finns på plats vid festivalens midnattsvisningar.",
-   "lang": "en"
-  },
-  {
-   "id": "71e29936b933",
-   "published": "2026-12-18",
-   "title": "Göteborg Film Festival seeks projects for The Story Elevator pitch",
-   "summary": "Five European filmmakers will each pitch a not yet shot project in 70 seconds inside an elevator at Clarion Hotel Draken on 1 February 2027. The winner receives 50 000 SEK from Canon. The application deadline is 7 January.",
-   "url": "https://goteborgfilmfestival.se/en/news/the-story-elevator--call-for-applications-",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Development",
-    "Festivals & awards"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-18T14:52:00+01:00",
-   "title_sv": "Göteborg Film Festival söker projekt till hisspitchen The Story Elevator",
-   "summary_sv": "Fem europeiska filmskapare får pitcha ett projekt som ännu inte spelats in på 70 sekunder i en hiss på Clarion Hotel Draken den 1 februari 2027. Vinnaren får 50 000 SEK från Canon. Sista ansökningsdag är 7 januari.",
-   "lang": "en"
-  },
-  {
-   "id": "ea7620143071",
-   "published": "2026-12-18",
-   "title": "Göteborg Film Festival gives horror its own section, Midnight Mania",
-   "summary": "The fiftieth Göteborg Film Festival gathers horror films in the new Midnight Mania section at Draken and Skeppet. Elin Grönblom's Bloodsuckers has its European premiere and Nicolas Winding Refn's Her Private Hell closes the section. GeBlod is a partner.",
-   "url": "https://goteborgfilmfestival.se/en/news/midnight-sektionen-en",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-18T14:52:00+01:00",
-   "title_sv": "Göteborg Film Festival ger skräckfilmen en egen sektion, Midnight Mania",
-   "summary_sv": "Den femtionde Göteborg Film Festival samlar skräckfilm i den nya sektionen Midnight Mania på Draken och Skeppet. Elin Grönbloms Bloodsuckers får europeisk premiär och Nicolas Winding Refns Her Private Hell avslutar. GeBlod är partner.",
-   "lang": "en"
-  },
-  {
-   "id": "0355718e9fff",
-   "published": "2026-12-17",
-   "title": "Norwegian Film Institute seeks documentary producers for DocEdge Kolkata 2027",
-   "summary": "The Norwegian Film Institute will select up to four experienced Norwegian documentary producers for DocEdge Kolkata in India, 4 to 8 March 2027. The deadline is 7 January 2027 at 12:00, and those selected can apply for travel support.",
-   "url": "https://nfi.no/nyheter/utlysning-norsk-produsentdelegasjon-til-docedge-kolkata-2027",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Co-production",
-    "Festivals & awards"
-   ],
-   "format": "Documentary",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Norsk filminstitutt söker dokumentärproducenter till DocEdge Kolkata 2027",
-   "summary_sv": "Norsk filminstitutt tar ut upp till fyra erfarna norska dokumentärproducenter till DocEdge Kolkata i Indien 4 till 8 mars 2027. Sista ansökningsdag är 7 januari 2027 klockan 12, och de utvalda kan söka resebidrag.",
-   "lang": "en"
-  },
-  {
-   "id": "250e9bc1252b",
-   "published": "2026-12-17",
-   "title": "Göteborg Film Festival ends podcast series Nostradamus Talks on cultural value",
-   "summary": "Göteborg Film Festival Industry released the third and final episode of Nostradamus Talks: Culture on Screen. The episode discusses the cultural value of storytelling beyond viewing figures, with guests from The CoPro Agency and the Council of Europe pilot programme for series co-productions.",
-   "url": "https://www.goteborgfilmfestival.se/en/news/final-nostradamus-talks-episode-redefining-cultural-value",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards",
-    "Politics & policy"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Göteborg Film Festival avslutar poddserien Nostradamus Talks om kulturellt värde",
-   "summary_sv": "Göteborg Film Festival Industry släppte tredje och sista avsnittet av Nostradamus Talks: Culture on Screen. Avsnittet diskuterar berättandets kulturella värde bortom tittarsiffror, med gäster från The CoPro Agency och Europarådets pilotprogram för seriesamproduktioner.",
-   "lang": "en"
-  },
-  {
-   "id": "3609ab37a8ea",
-   "published": "2026-12-17",
-   "title": "Vestnorsk filmsenter sums up a historic film year with 22 titles",
-   "summary": "Vestnorsk filmsenter lists 22 films that premiered or made an impact in 2026, among them Fjord by Cristian Mungiu and Kjærast by Erik Poppe. Kjærast most recently received 1 000 000 NOK in support from the centre, the largest amount on the list.",
-   "url": "https://vestnorskfilm.no/nyheter/takk-for-eit-historisk-filmaar",
-   "source": "Vestnorsk filmsenter",
-   "country": "NO",
-   "topics": [
-    "Production",
-    "Festivals & awards"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Vestnorsk filmsenter summerar ett historiskt filmår med 22 titlar",
-   "summary_sv": "Vestnorsk filmsenter listar 22 filmer med premiär eller genomslag under 2026, bland dem Fjord av Cristian Mungiu och Kjærast av Erik Poppe. Kjærast fick senast 1 000 000 NOK i stöd från centrumet, det största beloppet på listan.",
    "lang": "en"
   }
  ]
