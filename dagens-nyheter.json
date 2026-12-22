@@ -1,7 +1,25 @@
 {
- "generatedAt": "2026-12-22T07:09:46+01:00",
+ "generatedAt": "2026-12-22T09:09:40+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "5ec0941ea4a0",
+   "published": "2026-12-22",
+   "title": "Göteborg Film Festival is looking for a new head of its industry programme",
+   "summary": "Göteborg Film Festival is recruiting a Head of Industry to lead Nordic Film Market, TV Drama Vision, Nostradamus and the festival's seminars. The position is permanent and based in Gothenburg, and the application deadline is 18 January 2027.",
+   "url": "https://goteborgfilmfestival.se/nyheter/head-of-industry",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "People & appointments",
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-22T08:51:07+01:00",
+   "title_sv": "Göteborg Film Festival söker ny chef för festivalens branschprogram",
+   "summary_sv": "Göteborg Film Festival rekryterar en Head of Industry som ska leda Nordic Film Market, TV Drama Vision, Nostradamus och festivalens seminarier. Tjänsten är fast och placerad i Göteborg, och sista ansökningsdag är 18 januari 2027.",
+   "lang": "en"
+  },
   {
    "id": "017c123bc34a",
    "published": "2026-12-21",
@@ -510,23 +528,6 @@
    "addedAt": "2026-12-19T07:30:00+01:00",
    "title_sv": "Brett danskt medieavtal för 2027 till 2030 klart efter förhandlingar",
    "summary_sv": "Nio partier har enats om ett danskt medieavtal för 2027 till 2030. DR och TV 2 ska kräva skäliga löne- och arbetsvillkor i avtal med externa producenter, och mediestödet blir 481 300 000 DKK per år.",
-   "lang": "en"
-  },
-  {
-   "id": "b044f5be3126",
-   "published": "2026-12-18",
-   "title": "Trailer out for Iris Olsson's Osmo ja Peltsi, opening in April",
-   "summary": "Iris Olsson's film Osmo ja Peltsi – Peikkovuoren valloittajat, about a father and son cycling through Sweden and Norway to Trolltunga, has a trailer. Nordisk Film releases it on 2 April 2027.",
-   "url": "https://www.episodi.fi/uutiset/peltsi-vie-poikansa-osmon-700-metrin-pudotuksen-aarelle-kaksikon-elokuvasta-julkaistiin-traileri/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Trailer för Iris Olssons Osmo ja Peltsi med premiär i april",
-   "summary_sv": "Iris Olssons film Osmo ja Peltsi – Peikkovuoren valloittajat om en far och sons cykelresa genom Sverige och Norge till Trolltunga har fått trailer. Nordisk Film har premiär 2 april 2027.",
    "lang": "en"
   }
  ]
