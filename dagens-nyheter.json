@@ -1,7 +1,95 @@
 {
- "generatedAt": "2026-12-22T09:09:40+01:00",
+ "generatedAt": "2026-12-23T07:09:19+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "25a6dd96a0b3",
+   "published": "2026-12-22",
+   "title": "Tromsø internasjonale filmfestival presents eleven special screenings",
+   "summary": "Tromsø internasjonale filmfestival, 18 to 24 January 2027, will show among other things Sondre K. Jensen's Heroinbyen with ELSK and Arktisk Filharmoni performing live, and Dreyer's silent film Glomdalsbruden with newly written music in a swimming hall. Mer Film celebrates 15 years with Mot naturen.",
+   "url": "https://www.tiff.no/nyheter/dette-er-tiffs-spesialvisninger",
+   "source": "Tromsø internasjonale filmfestival",
+   "country": "NO",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "Tromsø internasjonale filmfestival presenterar elva specialvisningar",
+   "summary_sv": "Tromsø internasjonale filmfestival, 18 till 24 januari 2027, visar bland annat Sondre K. Jensens Heroinbyen med ELSK och Arktisk Filharmoni live och Dreyers stumfilm Glomdalsbruden med nyskriven musik i en simhall. Mer Film firar 15 år med Mot naturen."
+  },
+  {
+   "id": "26c7357486a1",
+   "published": "2026-12-22",
+   "title": "Østnorsk Filmsenter awards two screenwriting grants to Innlandet",
+   "summary": "Marius Vibe (Vibe film) and Kaja Vik (Frys Film) each receive 75 000 NOK to develop feature film or series projects. Twelve applied, five pitched to Østnorsk Filmsenter on 21 December, and Filminvest contributed an external assessment.",
+   "url": "https://www.ostnorskfilm.no/vinnere-av-manusstipend-2026/",
+   "source": "Østnorsk Filmsenter",
+   "country": "NO",
+   "topics": [
+    "Development",
+    "Financing"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "Østnorsk Filmsenter delar ut två manusstipendier till Innlandet",
+   "summary_sv": "Marius Vibe (Vibe film) och Kaja Vik (Frys Film) får 75 000 NOK var för att utveckla spelfilms- eller serieprojekt. Tolv sökte, fem pitchade för Østnorsk Filmsenter den 21 december och Filminvest bidrog med extern bedömning."
+  },
+  {
+   "id": "2cb3cac03508",
+   "published": "2026-12-22",
+   "title": "Lapin sota became the most watched film in Finnish cinemas this year",
+   "summary": "Aku Louhimies' war drama Lapin sota had drawn 373 063 cinemagoers in Finland up to 21 December, according to the distributor Nordisk Film. The film from Backmann & Hoderoff screens at Palm Springs International Film Festival in January.",
+   "url": "https://www.sttinfo.fi/tiedote/72615225/korjaus-edelliseen-aku-louhimiehen-lapin-sota-elokuva-on-vuoden-katsotuin-elokuva-suomessa-373-063-katsojalla?lang=fi",
+   "source": "Nordisk Film (STT Info)",
+   "country": "FI",
+   "topics": [
+    "Distribution",
+    "Festivals & awards"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "Lapin sota blev årets mest sedda film på bio i Finland",
+   "summary_sv": "Aku Louhimies krigsdrama Lapin sota hade lockat 373 063 biobesökare i Finland till och med 21 december, enligt distributören Nordisk Film. Filmen från Backmann & Hoderoff visas på Palm Springs International Film Festival i januari."
+  },
+  {
+   "id": "85e90b407e4b",
+   "published": "2026-12-22",
+   "title": "MyAnna Buring plays the US president in Hösten med Göran",
+   "summary": "MyAnna Buring plays President Rebecca Bracamontes in the sequel to Sommaren med Göran, written by Peter Magnusson and David Hellenius. The Oval Office was built at a hotel outside Linköping, and the film opens in cinemas on 25 December.",
+   "url": "https://www.moviezine.se/nyheter/hon-spelar-usas-president-i-svenska-komedin-hosten-med-goran",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Production",
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "MyAnna Buring spelar USA:s president i Hösten med Göran",
+   "summary_sv": "MyAnna Buring gör rollen som presidenten Rebecca Bracamontes i uppföljaren till Sommaren med Göran, skriven av Peter Magnusson och David Hellenius. Ovala rummet byggdes upp på ett hotell utanför Linköping och filmen får biopremiär den 25 december."
+  },
+  {
+   "id": "fb494833c444",
+   "published": "2026-12-22",
+   "title": "Danish Ministry of Culture criticises Den Danske Filmskole over fuel card handling",
+   "summary": "At the request of the Ministry of Culture, Den Danske Filmskole has reported to the police a suspected misuse of 61 023 DKK in state funds through a spare fuel card. The ministry criticises the school for its delay in informing the ministry and reporting the matter.",
+   "url": "https://www.ekkofilm.dk/artikler/ministerium-revser-filmskolens-handtering-af-pengesag/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Politics & policy"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "Kulturministeriet kritiserar Den Danske Filmskoles hantering av drivmedelskort",
+   "summary_sv": "Den Danske Filmskole har på Kulturministeriets begäran polisanmält misstänkt missbruk av 61 023 DKK i statliga medel via ett reservkort för drivmedel. Ministeriet kritiserar att skolan dröjde med att informera ministeriet och att anmäla saken."
+  },
   {
    "id": "5ec0941ea4a0",
    "published": "2026-12-22",
@@ -16,9 +104,63 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-22T08:51:07+01:00",
+   "lang": "en",
    "title_sv": "Göteborg Film Festival söker ny chef för festivalens branschprogram",
-   "summary_sv": "Göteborg Film Festival rekryterar en Head of Industry som ska leda Nordic Film Market, TV Drama Vision, Nostradamus och festivalens seminarier. Tjänsten är fast och placerad i Göteborg, och sista ansökningsdag är 18 januari 2027.",
-   "lang": "en"
+   "summary_sv": "Göteborg Film Festival rekryterar en Head of Industry som ska leda Nordic Film Market, TV Drama Vision, Nostradamus och festivalens seminarier. Tjänsten är fast och placerad i Göteborg, och sista ansökningsdag är 18 januari 2027."
+  },
+  {
+   "id": "1f7d445550cf",
+   "published": "2026-12-21",
+   "title": "Norwegian short films and documentaries move to the streaming service Filmoteket",
+   "summary": "The Norwegian Film Institute has agreed with Norgesfilm AS that around 450 films from the purchasing scheme for short films and documentaries will get their own section in Filmoteket from the start of 2027. The films remain free through libraries and can be used in schools.",
+   "url": "https://www.nfi.no/nyheter/norsk-kort-og-dokumentarfilm-flyttes-til-bibliotektjenesten-filmoteket",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Distribution",
+    "Politics & policy"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "Norsk kortfilm och dokumentär flyttar till strömningstjänsten Filmoteket",
+   "summary_sv": "Norsk filminstitutt har avtalat med Norgesfilm AS att omkring 450 filmer från inköpsordningen för kortfilm och dokumentär får en egen avdelning i Filmoteket från början av 2027. Filmerna förblir gratis via biblioteken och kan användas i skolan."
+  },
+  {
+   "id": "3d1b96677ff9",
+   "published": "2026-12-21",
+   "title": "Filminvest gives record support to the Viking film Stiklestad",
+   "summary": "Filminvest is investing 2 000 000 NOK for 2027 and intends the same amount for 2028 in Erik Skjoldbjærg's Stiklestad, within a total of 5 000 000 NOK. As a result, Nordisk Film Production will shoot large parts of the film in Trøndelag.",
+   "url": "https://filminvest.no/2026/12/stiklestad/",
+   "source": "Filminvest",
+   "country": "NO",
+   "topics": [
+    "Financing",
+    "Production"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "Filminvest ger rekordstort stöd till vikingafilmen Stiklestad",
+   "summary_sv": "Filminvest satsar 2 000 000 NOK för 2027 och avser lika mycket för 2028 i Erik Skjoldbjærgs Stiklestad, inom en ram på 5 000 000 NOK. Nordisk Film Production förlägger därmed stora delar av inspelningen i Trøndelag."
+  },
+  {
+   "id": "427f348642e6",
+   "published": "2026-12-21",
+   "title": "Kvinde ukendt gets a UK cinema release on 5 March through Vue Lumiere",
+   "summary": "May el-Toukhy's Danish Golden Lion winner Kvinde ukendt, on the Academy's shortlist for international feature, opens in UK cinemas on 5 March 2027 through Vue Lumiere. Cohen Media Group distributes the film in the US.",
+   "url": "https://www.screendaily.com/features/screens-guide-to-the-2027-international-feature-oscar-shortlist/5223608.article",
+   "source": "Screen International",
+   "country": "DK",
+   "topics": [
+    "Distribution",
+    "Festivals & awards"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
+   "title_sv": "Kvinde ukendt får brittisk biopremiär den 5 mars genom Vue Lumiere",
+   "summary_sv": "May el-Toukhys danska Guldlejonvinnare Kvinde ukendt, som finns på Oscarsakademins kortlista för internationell film, får biopremiär i Storbritannien den 5 mars 2027 genom Vue Lumiere. Cohen Media Group distribuerar filmen i USA."
   },
   {
    "id": "017c123bc34a",
@@ -33,9 +175,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Isländska Sara Gunnarsdóttir medverkar i ny animerad Netflixserie",
-   "summary_sv": "Sara Gunnarsdóttir är en av upphovspersonerna bakom antologiserien Cyberpunk: Night City Stories på Netflix, åtta fristående avsnitt som har premiär under 2027.",
-   "lang": "en"
+   "summary_sv": "Sara Gunnarsdóttir är en av upphovspersonerna bakom antologiserien Cyberpunk: Night City Stories på Netflix, åtta fristående avsnitt som har premiär under 2027."
   },
   {
    "id": "5493454e5483",
@@ -50,9 +192,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Avengers: Doomsday och Dune: Part Three toppar norska biolistan",
-   "summary_sv": "Avengers: Doomsday drog över 205 000 biobesökare i Norge under premiärhelgen och Dune: Part Three omkring 86 000. Ingen norsk film nämns bland toppfilmerna.",
-   "lang": "en"
+   "summary_sv": "Avengers: Doomsday drog över 205 000 biobesökare i Norge under premiärhelgen och Dune: Part Three omkring 86 000. Ingen norsk film nämns bland toppfilmerna."
   },
   {
    "id": "882d956ee826",
@@ -69,9 +211,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Finlands filmstiftelse delar ut nästan 6,4 miljoner euro i december",
-   "summary_sv": "Finlands filmstiftelse fattade 474 beslut och beviljade 6 388 305 EUR. Tretton filmer får sammanlagt 4 749 500 EUR i produktionsstöd, bland dem Häyhä, Aalto av AJ Annila och Rautahäät av Aleksi Salmenperä.",
-   "lang": "en"
+   "summary_sv": "Finlands filmstiftelse fattade 474 beslut och beviljade 6 388 305 EUR. Tretton filmer får sammanlagt 4 749 500 EUR i produktionsstöd, bland dem Häyhä, Aalto av AJ Annila och Rautahäät av Aleksi Salmenperä."
   },
   {
    "id": "9f89754229e3",
@@ -86,9 +228,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Netflix beställer en andra säsong av Jo Nesbøs Harry Hole",
-   "summary_sv": "Netflix har bekräftat en andra säsong i sju avsnitt, byggd på romanen Frelseren. Working Title producerar, Øystein Karlsen regisserar och inspelningen börjar i Oslo sommaren 2027 med Tobias Santelmann och Pia Tjelta.",
-   "lang": "en"
+   "summary_sv": "Netflix har bekräftat en andra säsong i sju avsnitt, byggd på romanen Frelseren. Working Title producerar, Øystein Karlsen regisserar och inspelningen börjar i Oslo sommaren 2027 med Tobias Santelmann och Pia Tjelta."
   },
   {
    "id": "a42197d1186b",
@@ -104,9 +246,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Isländska dramaserien Truflun har premiär i januari",
-   "summary_sv": "Sagafilms serie Truflun i åtta avsnitt, regisserad av Óskar Jónasson, handlar om dataattacker mot det isländska samhället. Den görs för Síminn, SkyShowtime och polska CANAL+ och har premiär på Sjónvarp Símans Premium den 21 januari 2027.",
-   "lang": "en"
+   "summary_sv": "Sagafilms serie Truflun i åtta avsnitt, regisserad av Óskar Jónasson, handlar om dataattacker mot det isländska samhället. Den görs för Síminn, SkyShowtime och polska CANAL+ och har premiär på Sjónvarp Símans Premium den 21 januari 2027."
   },
   {
    "id": "af843797d8a3",
@@ -122,9 +264,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Napóleonsskjölin 2 får biopremiär på Island den 21 januari",
-   "summary_sv": "Uppföljaren Napóleonsskjölin 2: Tár úlfsins, regisserad av finländaren Jyri Kähönen, är producerad av Sagafilm, Splendid Entertainment, Elsani Film och Take Two Studios och inspelad på Island, i Finland och i Tyskland.",
-   "lang": "en"
+   "summary_sv": "Uppföljaren Napóleonsskjölin 2: Tár úlfsins, regisserad av finländaren Jyri Kähönen, är producerad av Sagafilm, Splendid Entertainment, Elsani Film och Take Two Studios och inspelad på Island, i Finland och i Tyskland."
   },
   {
    "id": "b30527e2139e",
@@ -141,9 +283,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Tyrone Michele regidebuterar med kortfilmen Bastun i Sörmland",
-   "summary_sv": "Minute Studios och Unga Scener startar en långsiktig talangsatsning för unga filmare utanför storstäderna. Första projektet är kortfilmen Bastun i regi av Tyrone Michele, med stöd från Film i Sörmland och inspelning i Flen och Katrineholm från 29 januari 2027.",
-   "lang": "en"
+   "summary_sv": "Minute Studios och Unga Scener startar en långsiktig talangsatsning för unga filmare utanför storstäderna. Första projektet är kortfilmen Bastun i regi av Tyrone Michele, med stöd från Film i Sörmland och inspelning i Flen och Katrineholm från 29 januari 2027."
   },
   {
    "id": "c8a69833a5f0",
@@ -158,9 +300,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Harald Zwart spelade in ViQueens på tio dagar utan storyboard",
-   "summary_sv": "Harald Zwart och VFX-ansvarige Torgeir Sanders berättar för Rushprint hur ViQueens spelades in på tio dagar med mimare, dansare och handkamera, vilket sparade ungefär två års arbete.",
-   "lang": "en"
+   "summary_sv": "Harald Zwart och VFX-ansvarige Torgeir Sanders berättar för Rushprint hur ViQueens spelades in på tio dagar med mimare, dansare och handkamera, vilket sparade ungefär två års arbete."
   },
   {
    "id": "fcd7ef7c3bca",
@@ -175,9 +317,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Det Danske Filminstitut hämtar ny vicedirektör från DR",
-   "summary_sv": "Mette Skou Lauridsen, i dag tillförordnad direktör för Publicering og Brugere på DR, blir vicedirektör på Det Danske Filminstitut från den 1 februari 2027. Hon har arbetat över tio år som chef på DR.",
-   "lang": "en"
+   "summary_sv": "Mette Skou Lauridsen, i dag tillförordnad direktör för Publicering og Brugere på DR, blir vicedirektör på Det Danske Filminstitut från den 1 februari 2027. Hon har arbetat över tio år som chef på DR."
   },
   {
    "id": "ff21725138f8",
@@ -193,9 +335,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Sveriges kortfilmfestival håller Stockholms uttagning till Novemberfestivalen",
-   "summary_sv": "Film Stockholm och Sveriges kortfilmfestival tar emot bidrag till Stockholms uttagning till Novemberfestivalen 2027 fram till 15 januari 2027. Vinnaren i klassen Tungvikt får ett stipendium på 20 000 SEK till nästa film.",
-   "lang": "en"
+   "summary_sv": "Film Stockholm och Sveriges kortfilmfestival tar emot bidrag till Stockholms uttagning till Novemberfestivalen 2027 fram till 15 januari 2027. Vinnaren i klassen Tungvikt får ett stipendium på 20 000 SEK till nästa film."
   },
   {
    "id": "ba7ee695b7ba",
@@ -210,9 +352,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-21T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Isländsk medieplan: avgift på strömningstjänster fortfarande inte klar",
-   "summary_sv": "Islands kulturministerium redovisar att fem av 17 åtgärder i regeringens medieplan är genomförda och att stödet till privata medier är säkrat till 2030. Förslagen om RÚV:s reklamintäkter och en avgift på strömningstjänster är däremot inte färdiga.",
-   "lang": "en"
+   "summary_sv": "Islands kulturministerium redovisar att fem av 17 åtgärder i regeringens medieplan är genomförda och att stödet till privata medier är säkrat till 2030. Förslagen om RÚV:s reklamintäkter och en avgift på strömningstjänster är däremot inte färdiga."
   },
   {
    "id": "7e87c022be67",
@@ -227,9 +369,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-20T07:50:00+01:00",
+   "lang": "en",
    "title_sv": "Lapin sota närmar sig Apocalypse Now på listan över krigsfilmer",
-   "summary_sv": "Aku Louhimies Lapin sota har 365 939 biobesökare enligt Finlands filmstiftelses statistik 14 december och ligger sjua bland krigsfilmer i Finland sedan 1972, 3 246 besökare efter Apocalypse Now.",
-   "lang": "en"
+   "summary_sv": "Aku Louhimies Lapin sota har 365 939 biobesökare enligt Finlands filmstiftelses statistik 14 december och ligger sjua bland krigsfilmer i Finland sedan 1972, 3 246 besökare efter Apocalypse Now."
   },
   {
    "id": "47f1dd5fe17f",
@@ -245,9 +387,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-21T07:52:00Z",
+   "lang": "en",
    "title_sv": "Två kortfilmer från Film Stockholm tävlar i Startsladden",
-   "summary_sv": "Film Stockholms samproduktioner Temporary Protection av Vladyslav Kamensky och Skavfötter av Willy Fermelin är bland åtta filmer av 380 inskickade i Startsladden. Vinnarna delar 600 000 SEK och programmet har premiär på Biograf Draken 31 januari.",
-   "lang": "en"
+   "summary_sv": "Film Stockholms samproduktioner Temporary Protection av Vladyslav Kamensky och Skavfötter av Willy Fermelin är bland åtta filmer av 380 inskickade i Startsladden. Vinnarna delar 600 000 SEK och programmet har premiär på Biograf Draken 31 januari."
   },
   {
    "id": "d9e69fa3c8a6",
@@ -263,9 +405,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-21T07:52:00Z",
+   "lang": "en",
    "title_sv": "Film Stockholm lyfter Arkipelags plats på Oscarsakademins kortlista",
-   "summary_sv": "Alex Schulmans regidebut Arkipelag, samproducerad av Film Stockholm, är en av 15 filmer kvar av 104 i kategorin bästa internationella film. Filmen har nästan 200 000 biobesökare sedan premiären 9 oktober. Nomineringarna kommer 21 januari.",
-   "lang": "en"
+   "summary_sv": "Alex Schulmans regidebut Arkipelag, samproducerad av Film Stockholm, är en av 15 filmer kvar av 104 i kategorin bästa internationella film. Filmen har nästan 200 000 biobesökare sedan premiären 9 oktober. Nomineringarna kommer 21 januari."
   },
   {
    "id": "471e12164f75",
@@ -281,9 +423,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-21T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Yle Areena öppnar egen avdelning för mikroserier",
-   "summary_sv": "Yle har öppnat en egen avdelning för mikroserier på Yle Areena, gjorda främst för mobilen. Åtta serier inom drama, komedi, dokumentär och animation finns från start, många gjorda av unga upphovspersoner från Instagramprojektet Areena Stories.",
-   "lang": "en"
+   "summary_sv": "Yle har öppnat en egen avdelning för mikroserier på Yle Areena, gjorda främst för mobilen. Åtta serier inom drama, komedi, dokumentär och animation finns från start, många gjorda av unga upphovspersoner från Instagramprojektet Areena Stories."
   },
   {
    "id": "9899c52c0b87",
@@ -298,9 +440,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-21T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Amanda Kernells Gör hjärtat hårt vinner huvudpriset i Les Arcs",
-   "summary_sv": "Amanda Kernells samiska drama Gör hjärtat hårt fick Kristallpilen för bästa film vid den 18:e filmfestivalen i Les Arcs. Norska Ingrid Runde Saxegaard vann kortfilmsjuryns pris för Sandy Fannies. TrustNordisk säljer långfilmen internationellt.",
-   "lang": "en"
+   "summary_sv": "Amanda Kernells samiska drama Gör hjärtat hårt fick Kristallpilen för bästa film vid den 18:e filmfestivalen i Les Arcs. Norska Ingrid Runde Saxegaard vann kortfilmsjuryns pris för Sandy Fannies. TrustNordisk säljer långfilmen internationellt."
   },
   {
    "id": "9c5c45ff8413",
@@ -315,9 +457,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-21T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Finska julfilmen Tonttu finns nu på Viaplay",
-   "summary_sv": "Joonas Berghälls och Hannes Vartiainens familjefilm Tonttu, som hade biopremiär i Finland i november 2025, finns sedan 17 december på Viaplay. Filmen spelades in på engelska och dubbades sedan till finska.",
-   "lang": "en"
+   "summary_sv": "Joonas Berghälls och Hannes Vartiainens familjefilm Tonttu, som hade biopremiär i Finland i november 2025, finns sedan 17 december på Viaplay. Filmen spelades in på engelska och dubbades sedan till finska."
   },
   {
    "id": "164961b400aa",
@@ -333,9 +475,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-20T07:50:00+01:00",
+   "lang": "en",
    "title_sv": "Canon och Göteborg Film Festival instiftar pris för hisspitchar",
-   "summary_sv": "Fem nya berättare får 70 sekunder i en hiss att pitcha en idé för en branschperson, och filmerna visas under TV Drama Vision 1 till 3 februari 2027. Vinnaren får Elevator Pitch Award på 50 000 SEK. Sista dag för ansökan är 7 januari.",
-   "lang": "en"
+   "summary_sv": "Fem nya berättare får 70 sekunder i en hiss att pitcha en idé för en branschperson, och filmerna visas under TV Drama Vision 1 till 3 februari 2027. Vinnaren får Elevator Pitch Award på 50 000 SEK. Sista dag för ansökan är 7 januari."
   },
   {
    "id": "1e0bd5d57b29",
@@ -350,9 +492,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-20T07:50:00+01:00",
+   "lang": "en",
    "title_sv": "Ulaa Salims Candy Kings får biopremiär 18 mars 2027",
-   "summary_sv": "Första trailern till Ulaa Salims Candy Kings är släppt. Besir Zeciri spelar en nyss frigiven man som säljer utgånget tyskt godis, med Sofie Torp i en av rollerna. Nordisk Film Distribution har dansk premiär 18 mars 2027.",
-   "lang": "en"
+   "summary_sv": "Första trailern till Ulaa Salims Candy Kings är släppt. Besir Zeciri spelar en nyss frigiven man som säljer utgånget tyskt godis, med Sofie Torp i en av rollerna. Nordisk Film Distribution har dansk premiär 18 mars 2027."
   },
   {
    "id": "543e90f88198",
@@ -367,9 +509,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-20T07:50:00+01:00",
+   "lang": "en",
    "title_sv": "Filmkraft Rogaland anställer Roy Anderson och Egil Håskjold Larsen",
-   "summary_sv": "Filmkraft Rogaland anställer från 1 januari 2027 Roy Anderson som produktionsrådgivare för fiktion och fotografen och regissören Egil Håskjold Larsen som dokumentärkonsulent. Mette Cheng Munthe-Kaas får nytt kontrakt som produktionsrådgivare för dokumentär.",
-   "lang": "en"
+   "summary_sv": "Filmkraft Rogaland anställer från 1 januari 2027 Roy Anderson som produktionsrådgivare för fiktion och fotografen och regissören Egil Håskjold Larsen som dokumentärkonsulent. Mette Cheng Munthe-Kaas får nytt kontrakt som produktionsrådgivare för dokumentär."
   },
   {
    "id": "5c20beab42fe",
@@ -384,151 +526,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-20T07:50:00+01:00",
+   "lang": "en",
    "title_sv": "Festivaler i Helsingfors och Haugesund startar nätverk för unga filmälskare",
-   "summary_sv": "Love & Anarchy i Helsingfors och Den norske filmfestivalen i Haugesund ingår i SHIFT, ett nätverk av sex europeiska festivaler med stöd från Creative Europe MEDIA. Tolv unga filmälskare ska leda visningar och samtal med publik mellan 14 och 24 år från 2027 till 2028.",
-   "lang": "en"
-  },
-  {
-   "id": "6c1093ea223c",
-   "published": "2026-12-18",
-   "title": "Signe Leick Jensen leads the Producentforeningen board until the annual meeting",
-   "summary": "On 17 December the board of Producentforeningen appointed vice chair Signe Leick Jensen as acting chair until the annual meeting on 31 March 2027. Jens Villebro becomes new vice chair alongside Malene Flindt Pedersen.",
-   "url": "https://producentforeningen.dk/medlemsorientering/signe-leick-jensen-ny-bestyrelsesleder",
-   "source": "Producentforeningen",
-   "country": "DK",
-   "topics": [
-    "People & appointments"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Signe Leick Jensen leder Producentforeningens styrelse fram till årsmötet",
-   "summary_sv": "Styrelsen i Producentforeningen utsåg 17 december vice ordföranden Signe Leick Jensen till tillförordnad ordförande fram till årsmötet 31 mars 2027. Jens Villebro blir ny vice ordförande vid sidan av Malene Flindt Pedersen.",
-   "lang": "en"
-  },
-  {
-   "id": "ac626ab892ba",
-   "published": "2026-12-18",
-   "title": "Lisa Henni builds a production company with four projects in development",
-   "summary": "Actor Lisa Henni runs the production company House of Henni with four projects in development and is now seeking financing. In spring 2027 she completes her producer training with an internship at newly founded Alba Film, and calls for more focus on social sustainability in the industry.",
-   "url": "https://www.film-nyheterna.se/artikel/lisa-henni-om-producentrollen-jag-tror-att-snallisens-tid-ar-nu-7xclt",
-   "source": "Film-Nyheterna",
-   "country": "SE",
-   "topics": [
-    "Development",
-    "Labour agreements"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Lisa Henni bygger producentbolag med fyra projekt i utveckling",
-   "summary_sv": "Skådespelaren Lisa Henni driver produktionsbolaget House of Henni med fyra projekt i utveckling och söker nu finansiering. Våren 2027 avslutar hon sin producentutbildning med praktik hos nystartade Alba Film och efterlyser mer fokus på social hållbarhet i branschen.",
-   "lang": "en"
-  },
-  {
-   "id": "af98e3adafb3",
-   "published": "2026-12-18",
-   "title": "Producentforeningen welcomes media agreement with more commissions for independent companies",
-   "summary": "The media agreement for 2027 to 2030 raises DR's requirement for external production from 43 to 45 percent and requires at least 24 hours of new Danish TV drama per year. The Public Service-Puljen fund receives DKK 35,500,000 per year.",
-   "url": "https://producentforeningen.dk/aktuelt/god-bred-medieaftale-med-mere-udlaegning-til-uafhaengige-producenter",
-   "source": "Producentforeningen",
-   "country": "DK",
-   "topics": [
-    "Politics & policy",
-    "Financing",
-    "Labour agreements"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Producentforeningen välkomnar medieavtal med mer beställning till oberoende bolag",
-   "summary_sv": "Medieavtalet för 2027 till 2030 höjer DR:s krav på extern produktion från 43 till 45 procent och kräver minst 24 timmar ny dansk tv-drama per år. Public Service-Puljen får 35 500 000 DKK per år.",
-   "lang": "en"
-  },
-  {
-   "id": "eb181f3a4c25",
-   "published": "2026-12-18",
-   "title": "Dansk Skuespillerforbund praises media agreement's demands on drama and working conditions",
-   "summary": "Dansk Skuespillerforbund welcomes that DR must produce at least 24 hours of new Danish TV drama per year, up from 20, that TV 2 must show more Danish fiction, and that the channels must require fair pay from external producers.",
-   "url": "https://skuespillerforbundet.dk/nyheder/modigt-medieforlig-slaar-ring-om-de-danske-fortaellinger-og-dem-der-skaber-dem",
-   "source": "Dansk Skuespillerforbund",
-   "country": "DK",
-   "topics": [
-    "Politics & policy",
-    "Labour agreements"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Dansk Skuespillerforbund hyllar medieavtalets krav på drama och arbetsvillkor",
-   "summary_sv": "Dansk Skuespillerforbund välkomnar att DR ska producera minst 24 timmar nytt danskt tv-drama per år mot tidigare 20, att TV 2 måste visa mer dansk fiktion och att kanalerna ska kräva skäliga löner av externa producenter.",
-   "lang": "en"
-  },
-  {
-   "id": "1cf79bffb878",
-   "published": "2026-12-18",
-   "title": "Prime Video releases 17 Johan Falk films before Christmas",
-   "summary": "Prime Video has made 17 Johan Falk films from 2009 to 2015 available in Sweden. Jakob Eklund plays the lead role, and three new films in the series are expected during 2027.",
-   "url": "https://www.moviezine.se/nyheter/julens-stora-actionmaraton-nu-finns-17-johan-falk-filmer-pa-en-ny-streamingtjanst",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Prime Video lägger ut 17 Johan Falk-filmer före jul",
-   "summary_sv": "Prime Video har gjort 17 Johan Falk-filmer från 2009 till 2015 tillgängliga i Sverige. Jakob Eklund spelar huvudrollen, och tre nya filmer i serien väntas under 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "35d4e8b57f44",
-   "published": "2026-12-18",
-   "title": "Anna Croneman calls for a culture levy on streamers in Christmas message",
-   "summary": "Swedish Film Institute CEO Anna Croneman sums up the year: cinema admissions for Swedish films rose 99 percent from January to October. Sweden invested 278 million SEK in development and production in 2025, against 500 to 570 million in Norway and Denmark. She wants a culture levy on streaming services.",
-   "url": "https://pressroom.filminstitutet.se/news/en-julhaelsning-fraan-svenska-filminstitutet-516271",
-   "source": "Svenska Filminstitutet",
-   "country": "SE",
-   "topics": [
-    "Politics & policy",
-    "Financing"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Anna Croneman kräver kulturavgift på strömningstjänster i julhälsning",
-   "summary_sv": "Svenska Filminstitutets vd Anna Croneman summerar året: biobesöken på svensk film ökade 99 procent januari till oktober. Sverige satsade 278 miljoner SEK på utveckling och produktion 2025 mot 500 till 570 miljoner i Norge och Danmark. Hon vill se en kulturavgift på strömningstjänster.",
-   "lang": "en"
-  },
-  {
-   "id": "a40db3151f7a",
-   "published": "2026-12-18",
-   "title": "Ilja Rautsi named guest of honour at Tampere Film Festival 2027",
-   "summary": "Screenwriter and director Ilja Rautsi will be guest of honour at Tampere Film Festival, 10 to 14 March 2027, with a retrospective and a short film programme he has curated himself. The full programme and tickets are released on 16 February 2027.",
-   "url": "https://tamperefilmfestival.fi/en/star-guest-ilja-rautsi-offers-a-dive-into-the-dark-side-of-finnish-identity/",
-   "source": "Tampere Film Festival",
-   "country": "FI",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Ilja Rautsi blir hedersgäst på Tampere Film Festival 2027",
-   "summary_sv": "Manusförfattaren och regissören Ilja Rautsi blir hedersgäst på Tampere Film Festival 10 till 14 mars 2027 med en retrospektiv och ett egenkurerat kortfilmsprogram. Hela programmet och biljetterna släpps 16 februari 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "ab3f9f97fd3a",
-   "published": "2026-12-18",
-   "title": "Broad Danish media agreement for 2027 to 2030 reached after negotiations",
-   "summary": "Nine parties have agreed on a Danish media agreement for 2027 to 2030. DR and TV 2 must require reasonable pay and working conditions in contracts with external producers, and media support will be 481 300 000 DKK per year.",
-   "url": "https://www.ekkofilm.dk/artikler/bredt-medieforlig-landet-efter-hektiske-forhandlinger/",
-   "source": "Filmmagasinet Ekko",
-   "country": "DK",
-   "topics": [
-    "Politics & policy",
-    "Labour agreements"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-19T07:30:00+01:00",
-   "title_sv": "Brett danskt medieavtal för 2027 till 2030 klart efter förhandlingar",
-   "summary_sv": "Nio partier har enats om ett danskt medieavtal för 2027 till 2030. DR och TV 2 ska kräva skäliga löne- och arbetsvillkor i avtal med externa producenter, och mediestödet blir 481 300 000 DKK per år.",
-   "lang": "en"
+   "summary_sv": "Love & Anarchy i Helsingfors och Den norske filmfestivalen i Haugesund ingår i SHIFT, ett nätverk av sex europeiska festivaler med stöd från Creative Europe MEDIA. Tolv unga filmälskare ska leda visningar och samtal med publik mellan 14 och 24 år från 2027 till 2028."
   }
  ]
 }
