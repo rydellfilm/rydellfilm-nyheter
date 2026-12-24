@@ -1,7 +1,42 @@
 {
- "generatedAt": "2026-12-23T09:09:48+01:00",
+ "generatedAt": "2026-12-24T07:09:45+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "12a5d382bb8c",
+   "published": "2026-12-22",
+   "title": "Music documentary about Styva Linan gets world premiere at Göteborg Film Festival",
+   "summary": "Tom Bergqvist's documentary Sagan om den Styva Linan screens for the first time on 5 February 2027 at Stora Teatern in Gothenburg. The band will play live after the screening, and general ticket sales open on 8 January.",
+   "url": "https://goteborgfilmfestival.se/nyheter/sagan-om-den-styva-linan",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Documentary",
+   "addedAt": "2026-12-24T07:45:00+01:00",
+   "title_sv": "Musikdokumentär om Styva Linan får världspremiär på Göteborg Film Festival",
+   "summary_sv": "Tom Bergqvists dokumentär Sagan om den Styva Linan visas första gången 5 februari 2027 på Stora Teatern i Göteborg. Bandet spelar live efter visningen, och den allmänna biljettförsäljningen startar 8 januari.",
+   "lang": "en"
+  },
+  {
+   "id": "a6198b4d8db7",
+   "published": "2026-12-22",
+   "title": "EU support for New Nordic Films and two Norwegian festivals",
+   "summary": "Creative Europe MEDIA is giving EUR 140,000 in two-year support to the New Nordic Films market in Haugesund. Den norske filmfestivalen and Barnefilmfestivalen receive two-year network support as members of European festival networks, the Norwegian Film Institute reports.",
+   "url": "https://nfi.no/nyheter/media-tilskudd-til-new-nordic-films-den-norske-filmfestivalen-og-barnefilmfestivalen",
+   "source": "Norsk filminstitutt",
+   "country": "NO",
+   "topics": [
+    "Financing",
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-24T07:45:00+01:00",
+   "title_sv": "EU-stöd till New Nordic Films och två norska festivaler",
+   "summary_sv": "Kreativt Europa MEDIA ger 140 000 EUR i tvåårigt stöd till marknaden New Nordic Films i Haugesund. Den norske filmfestivalen och Barnefilmfestivalen får tvååriga nätverksstöd som medlemmar i europeiska festivalnätverk, meddelar Norsk filminstitutt.",
+   "lang": "en"
+  },
   {
    "id": "d0c17c075b57",
    "published": "2026-12-22",
@@ -495,40 +530,6 @@
    "addedAt": "2026-12-20T07:50:00+01:00",
    "title_sv": "Canon och Göteborg Film Festival instiftar pris för hisspitchar",
    "summary_sv": "Fem nya berättare får 70 sekunder i en hiss att pitcha en idé för en branschperson, och filmerna visas under TV Drama Vision 1 till 3 februari 2027. Vinnaren får Elevator Pitch Award på 50 000 SEK. Sista dag för ansökan är 7 januari.",
-   "lang": "en"
-  },
-  {
-   "id": "1e0bd5d57b29",
-   "published": "2026-12-18",
-   "title": "Ulaa Salim's Candy Kings opens in cinemas on 18 March 2027",
-   "summary": "The first trailer for Ulaa Salim's Candy Kings has been released. Besir Zeciri plays a recently released man who sells expired German sweets, with Sofie Torp in one of the roles. Nordisk Film Distribution opens it in Denmark on 18 March 2027.",
-   "url": "https://kino.dk/nyheder/er-det-her-den-danske-scarface-se-forste-trailer-til-ny-film",
-   "source": "Kino.dk",
-   "country": "DK",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Ulaa Salims Candy Kings får biopremiär 18 mars 2027",
-   "summary_sv": "Första trailern till Ulaa Salims Candy Kings är släppt. Besir Zeciri spelar en nyss frigiven man som säljer utgånget tyskt godis, med Sofie Torp i en av rollerna. Nordisk Film Distribution har dansk premiär 18 mars 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "543e90f88198",
-   "published": "2026-12-18",
-   "title": "Filmkraft Rogaland hires Roy Anderson and Egil Håskjold Larsen",
-   "summary": "From 1 January 2027, Filmkraft Rogaland hires Roy Anderson as production adviser for fiction and the cinematographer and director Egil Håskjold Larsen as documentary consultant. Mette Cheng Munthe-Kaas gets a new contract as production adviser for documentary.",
-   "url": "https://filmkraft.no/fremsiden/nye-medarbeidere-i-filmkraft",
-   "source": "Filmkraft Rogaland",
-   "country": "NO",
-   "topics": [
-    "People & appointments"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Filmkraft Rogaland anställer Roy Anderson och Egil Håskjold Larsen",
-   "summary_sv": "Filmkraft Rogaland anställer från 1 januari 2027 Roy Anderson som produktionsrådgivare för fiktion och fotografen och regissören Egil Håskjold Larsen som dokumentärkonsulent. Mette Cheng Munthe-Kaas får nytt kontrakt som produktionsrådgivare för dokumentär.",
    "lang": "en"
   }
  ]
