@@ -1,7 +1,41 @@
 {
- "generatedAt": "2026-12-24T07:09:45+01:00",
+ "generatedAt": "2026-12-24T09:09:49+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "4b98b9bc840f",
+   "published": "2026-12-23",
+   "title": "Hotel Draken becomes the festival's evening stage with free entry",
+   "summary": "Göteborg Film Festival fills Hotel Draken with live music, film quizzes and podcasts from 30 January to 6 February. On 1 February, actors and director Pella Kågerman discuss Falk Forever, three new films premiering on TV4 in 2027.",
+   "url": "https://goteborgfilmfestival.se/nyheter/festivalkvallar_hotel_draken",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-24T08:51:05+01:00",
+   "title_sv": "Hotel Draken blir festivalens kvällsscen med fri entré",
+   "summary_sv": "Göteborg Film Festival fyller Hotel Draken med livemusik, filmquiz och poddar 30 januari till 6 februari. Skådespelare och regissören Pella Kågerman samtalar 1 februari om Falk Forever, tre nya filmer med premiär på TV4 2027.",
+   "lang": "en"
+  },
+  {
+   "id": "855f60e70092",
+   "published": "2026-12-23",
+   "title": "Göteborg Film Festival invites to programme launch for its 50th edition",
+   "summary": "Göteborg Film Festival presents the programme for its anniversary edition on Wednesday 6 January 2027 at Auktionsverket Kulturarena in Gothenburg. Doors open at 17.00, and the programme team goes through the films from the stage at 18.00.",
+   "url": "https://goteborgfilmfestival.se/nyheter/programslpp-06012027",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-24T08:51:05+01:00",
+   "title_sv": "Göteborg Film Festival bjuder in till programsläpp för 50:e festivalen",
+   "summary_sv": "Göteborg Film Festival presenterar programmet för jubileumsupplagan onsdagen den 6 januari 2027 på Auktionsverket Kulturarena i Göteborg. Dörrarna öppnar 17.00 och programgruppen går igenom filmerna från scenen 18.00.",
+   "lang": "en"
+  },
   {
    "id": "12a5d382bb8c",
    "published": "2026-12-22",
@@ -495,41 +529,6 @@
    "addedAt": "2026-12-21T07:40:00+01:00",
    "title_sv": "Amanda Kernells Gör hjärtat hårt vinner huvudpriset i Les Arcs",
    "summary_sv": "Amanda Kernells samiska drama Gör hjärtat hårt fick Kristallpilen för bästa film vid den 18:e filmfestivalen i Les Arcs. Norska Ingrid Runde Saxegaard vann kortfilmsjuryns pris för Sandy Fannies. TrustNordisk säljer långfilmen internationellt.",
-   "lang": "en"
-  },
-  {
-   "id": "9c5c45ff8413",
-   "published": "2026-12-18",
-   "title": "Finnish Christmas film Tonttu now on Viaplay",
-   "summary": "Joonas Berghäll and Hannes Vartiainen's family film Tonttu, which opened in Finnish cinemas in November 2025, has been available on Viaplay since 17 December. The film was shot in English and then dubbed into Finnish.",
-   "url": "https://www.episodi.fi/uutiset/kotimainen-tonttu-elokuva-saapui-suoratoistoon-orpotytot-paatyvat-jouluisaan-seikkailuun/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-21T07:40:00+01:00",
-   "title_sv": "Finska julfilmen Tonttu finns nu på Viaplay",
-   "summary_sv": "Joonas Berghälls och Hannes Vartiainens familjefilm Tonttu, som hade biopremiär i Finland i november 2025, finns sedan 17 december på Viaplay. Filmen spelades in på engelska och dubbades sedan till finska.",
-   "lang": "en"
-  },
-  {
-   "id": "164961b400aa",
-   "published": "2026-12-18",
-   "title": "Canon and Göteborg Film Festival launch an award for elevator pitches",
-   "summary": "Five new storytellers get 70 seconds in a lift to pitch an idea to an industry figure, and the films are shown during TV Drama Vision on 1 to 3 February 2027. The winner receives the Elevator Pitch Award of SEK 50,000. The application deadline is 7 January.",
-   "url": "https://goteborgfilmfestival.se/en/news/press-release-story-elevator",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards",
-    "Development"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Canon och Göteborg Film Festival instiftar pris för hisspitchar",
-   "summary_sv": "Fem nya berättare får 70 sekunder i en hiss att pitcha en idé för en branschperson, och filmerna visas under TV Drama Vision 1 till 3 februari 2027. Vinnaren får Elevator Pitch Award på 50 000 SEK. Sista dag för ansökan är 7 januari.",
    "lang": "en"
   }
  ]
