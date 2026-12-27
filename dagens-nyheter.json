@@ -1,7 +1,25 @@
 {
- "generatedAt": "2026-12-26T07:09:44+01:00",
+ "generatedAt": "2026-12-27T07:09:46+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "fbd348ccf6a7",
+   "published": "2026-12-25",
+   "title": "Leif & Billy gets an eighth season on SVT in spring 2027",
+   "summary": "SVT is making six new episodes of the comedy series Leif & Billy with Klas Eriksson and Alfred Svensson, four years after the previous season. It premieres on SVT in spring 2027.",
+   "url": "https://www.moviezine.se/nyheter/efrer-4-ar-leif-billy-kommer-tillbaka-pa-svt",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Production",
+    "Distribution"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-27T07:30:00+01:00",
+   "title_sv": "Leif & Billy får en åttonde säsong på SVT våren 2027",
+   "summary_sv": "SVT gör sex nya avsnitt av komediserien Leif & Billy med Klas Eriksson och Alfred Svensson, fyra år efter förra säsongen. Premiären sker på SVT våren 2027.",
+   "lang": "en"
+  },
   {
    "id": "c163c224885c",
    "published": "2026-12-24",
@@ -17,6 +35,23 @@
    "addedAt": "2026-12-25T07:40:00+01:00",
    "title_sv": "Sjóns och Robert Eggers skräckfilm Werwulf når isländska biografer i januari",
    "summary_sv": "Den isländske författaren Sjón har skrivit manus till Werwulf tillsammans med Robert Eggers och är en av filmens producenter. Filmen hade amerikansk premiär på juldagen och visas på Island från januari 2027, med Aaron Taylor-Johnson, Lily-Rose Depp och Willem Dafoe.",
+   "lang": "en"
+  },
+  {
+   "id": "a151afe130b9",
+   "published": "2026-12-23",
+   "title": "DocPoint opens industry accreditation with a lower price until New Year",
+   "summary": "DocPoint is selling industry accreditation for the 2027 festival in Helsinki for 70 EUR, or 30 EUR for students, with an early bird price until 31 December 2026. The pass gives three screenings per day and access to the industry days on 8 to 10 February 2027.",
+   "url": "https://docpoint.fi/uutiset/early-bird-industry-akkreditointi-on-nyt-auki",
+   "source": "DocPoint",
+   "country": "FI",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Documentary",
+   "addedAt": "2026-12-27T07:30:00+01:00",
+   "title_sv": "DocPoint öppnar ackreditering för branschfolk med lägre pris till nyår",
+   "summary_sv": "DocPoint säljer branschackreditering till festivalen i Helsingfors 2027 för 70 EUR, 30 EUR för studenter, med early bird-pris till 31 december 2026. Passet ger tre visningar per dag och tillträde till branschdagarna 8 till 10 februari 2027.",
    "lang": "en"
   },
   {
@@ -210,6 +245,25 @@
    "addedAt": "2026-12-22T08:51:07+01:00",
    "title_sv": "Göteborg Film Festival söker ny chef för festivalens branschprogram",
    "summary_sv": "Göteborg Film Festival rekryterar en Head of Industry som ska leda Nordic Film Market, TV Drama Vision, Nostradamus och festivalens seminarier. Tjänsten är fast och placerad i Göteborg, och sista ansökningsdag är 18 januari 2027.",
+   "lang": "en"
+  },
+  {
+   "id": "0d6f6ccf82f4",
+   "published": "2026-12-21",
+   "title": "Eurimages sums up 2026 with Nordic wins in Venice and at the Oscars",
+   "summary": "Eurimages supported 72 co-productions selected for major festivals in 2026, which won 49 awards. Among them are the Norwegian Affeksjonsverdi, which won the Oscar for best international film, and the Danish Kvinde ukendt, which won the Golden Lion in Venice.",
+   "url": "https://www.coe.int/web/portal/-/eurimages-backed-films-sweep-top-international-cinema-awards-in-remarkable-2026",
+   "source": "Eurimages (Europarådet)",
+   "country": "NORDEN",
+   "topics": [
+    "Festivals & awards",
+    "Co-production",
+    "Financing"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-27T07:30:00+01:00",
+   "title_sv": "Eurimages sammanfattar 2026 med nordiska segrar i Venedig och vid Oscarsgalan",
+   "summary_sv": "Eurimages stödde 72 samproduktioner som valdes ut till stora festivaler 2026 och som fick 49 priser. Bland dem finns norska Affeksjonsverdi, som vann Oscar för bästa internationella film, och danska Kvinde ukendt, som vann Guldlejonet i Venedig.",
    "lang": "en"
   },
   {
@@ -475,59 +529,6 @@
    "addedAt": "2026-12-21T07:40:00+01:00",
    "title_sv": "Isländsk medieplan: avgift på strömningstjänster fortfarande inte klar",
    "summary_sv": "Islands kulturministerium redovisar att fem av 17 åtgärder i regeringens medieplan är genomförda och att stödet till privata medier är säkrat till 2030. Förslagen om RÚV:s reklamintäkter och en avgift på strömningstjänster är däremot inte färdiga.",
-   "lang": "en"
-  },
-  {
-   "id": "7e87c022be67",
-   "published": "2026-12-19",
-   "title": "Lapin sota closes in on Apocalypse Now on the list of war films",
-   "summary": "Aku Louhimies' Lapin sota has 365,939 cinema admissions according to the Finnish Film Foundation's statistics of 14 December. It ranks seventh among war films in Finland since 1972, 3,246 admissions behind Apocalypse Now.",
-   "url": "https://www.episodi.fi/uutiset/tassa-ovat-suomen-katsotuimmat-sotaelokuvat-yli-50-vuoden-ajalta-lapin-sota-lahestyy-hollywood-klassikkoa/",
-   "source": "Episodi",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-20T07:50:00+01:00",
-   "title_sv": "Lapin sota närmar sig Apocalypse Now på listan över krigsfilmer",
-   "summary_sv": "Aku Louhimies Lapin sota har 365 939 biobesökare enligt Finlands filmstiftelses statistik 14 december och ligger sjua bland krigsfilmer i Finland sedan 1972, 3 246 besökare efter Apocalypse Now.",
-   "lang": "en"
-  },
-  {
-   "id": "47f1dd5fe17f",
-   "published": "2026-12-18",
-   "title": "Two short films from Film Stockholm compete in Startsladden",
-   "summary": "Film Stockholm's co-productions Temporary Protection by Vladyslav Kamensky and Skavfötter by Willy Fermelin are among eight films selected from 380 submissions to Startsladden. The winners share SEK 600,000, and the programme premieres at Biograf Draken on 31 January.",
-   "url": "https://filmstockholm.se/2026/12/18/tva-av-film-stockholms-samproduktioner-tavlar-i-startsladden-pa-goteborg-film-festival/",
-   "source": "Film Stockholm",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards",
-    "Co-production"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-21T07:52:00Z",
-   "title_sv": "Två kortfilmer från Film Stockholm tävlar i Startsladden",
-   "summary_sv": "Film Stockholms samproduktioner Temporary Protection av Vladyslav Kamensky och Skavfötter av Willy Fermelin är bland åtta filmer av 380 inskickade i Startsladden. Vinnarna delar 600 000 SEK och programmet har premiär på Biograf Draken 31 januari.",
-   "lang": "en"
-  },
-  {
-   "id": "d9e69fa3c8a6",
-   "published": "2026-12-18",
-   "title": "Film Stockholm highlights Arkipelag's place on the Academy shortlist",
-   "summary": "Alex Schulman's directorial debut Arkipelag, co-produced by Film Stockholm, is one of 15 films left out of 104 in the Best International Feature category. The film has drawn almost 200,000 cinemagoers since its premiere on 9 October. Nominations are announced on 21 January.",
-   "url": "https://filmstockholm.se/2026/12/18/arkipelag-vidare-i-oscars-racet-pa-shortlist/",
-   "source": "Film Stockholm",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards",
-    "Co-production"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-21T07:52:00Z",
-   "title_sv": "Film Stockholm lyfter Arkipelags plats på Oscarsakademins kortlista",
-   "summary_sv": "Alex Schulmans regidebut Arkipelag, samproducerad av Film Stockholm, är en av 15 filmer kvar av 104 i kategorin bästa internationella film. Filmen har nästan 200 000 biobesökare sedan premiären 9 oktober. Nomineringarna kommer 21 januari.",
    "lang": "en"
   }
  ]
