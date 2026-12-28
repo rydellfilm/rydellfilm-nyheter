@@ -1,7 +1,128 @@
 {
- "generatedAt": "2026-12-27T07:09:46+01:00",
+ "generatedAt": "2026-12-28T07:09:22+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "b201127bef90",
+   "published": "2026-12-28",
+   "title": "Beck 55 now available to rent on SF Anytime, Beck 56 coming in spring",
+   "summary": "Beck: Syndens lön can now be rented on SF Anytime after a month on TV4 Play Plus. Beck 56 has finished shooting and will be released in spring 2027, and two more films are planned to be shot this spring.",
+   "url": "https://www.moviezine.se/nyheter/nu-kan-du-se-senaste-beck-filmen-aven-utan-abonnemang",
+   "source": "MovieZine, svensk film",
+   "country": "SE",
+   "topics": [
+    "Distribution",
+    "Production"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-28T07:20:00+01:00",
+   "lang": "en",
+   "title_sv": "Beck 55 hyrs nu på SF Anytime och Beck 56 kommer i vår",
+   "summary_sv": "Beck: Syndens lön finns nu att hyra på SF Anytime efter en månad på TV4 Play Plus. Beck 56 är färdiginspelad och släpps våren 2027, och två filmer till planeras spelas in i vår."
+  },
+  {
+   "id": "4ffe7be18c0f",
+   "published": "2026-12-27",
+   "title": "New Sune film opens in cinemas on 4 June 2027",
+   "summary": "Johan Rosell's film about Sune, written by Björn Edgren, opens in Swedish cinemas on 4 June 2027. Elis Guldevall plays Sune, with Hanna Alström and David Wiberg as his parents.",
+   "url": "https://www.moviezine.se/nyheter/klart-sune-ar-tillbaka-pa-bio-sommaren-2027-mot-den-nya-familjen",
+   "source": "MovieZine, svensk film",
+   "country": "SE",
+   "topics": [
+    "Distribution",
+    "Production"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-28T07:20:00+01:00",
+   "lang": "en",
+   "title_sv": "Nya Sune-filmen får biopremiär 4 juni 2027",
+   "summary_sv": "Johan Rosells film om Sune med manus av Björn Edgren har premiär på svenska biografer 4 juni 2027. Elis Guldevall spelar Sune, och Hanna Alström och David Wiberg spelar föräldrarna."
+  },
+  {
+   "id": "30f2732136b2",
+   "published": "2026-12-26",
+   "title": "MovieZine lists 22 Norwegian feature films opening in 2027",
+   "summary": "MovieZine.no has compiled 22 Norwegian films with release dates in 2027, from the documentary Forbannelsen Kane on 15 January to Hvis ingen går i fella 2 on 25 December. The list also includes Vampyr, Bergenstoget plyndret i natt and Elling – Ekko av en venn.",
+   "url": "https://www.moviezine.no/nyheter/21-kommende-norske-filmer-i-2027-spektakulaert-togran-vampyr-munch-og-pizza-hyllest",
+   "source": "MovieZine.no",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-28T07:20:00+01:00",
+   "lang": "en",
+   "title_sv": "MovieZine listar 22 norska biofilmer med premiär under 2027",
+   "summary_sv": "MovieZine.no har sammanställt 22 norska filmer med premiärdatum 2027, från dokumentären Forbannelsen Kane den 15 januari till Hvis ingen går i fella 2 den 25 december. Listan omfattar även Vampyr, Bergenstoget plyndret i natt och Elling – Ekko av en venn."
+  },
+  {
+   "id": "f6430f749936",
+   "published": "2026-12-26",
+   "title": "Rinnan moves from Prime Video to TV 2",
+   "summary": "The drama series Rinnan, first shown on Prime Video, is available on TV 2 Play and airs on TV 2 Direkte from 27 December. Director Kenneth Karlstad calls the TV 2 broadcast a kind of relaunch.",
+   "url": "https://www.moviezine.no/nyheter/haper-serien-blir-julens-store-tv-snakkis-det-hadde-vaert-noe",
+   "source": "MovieZine.no",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-28T07:20:00+01:00",
+   "lang": "en",
+   "title_sv": "Rinnan flyttar från Prime Video till TV 2",
+   "summary_sv": "Dramaserien Rinnan, som först visades på Prime Video, finns på TV 2 Play och sänds i TV 2 Direkte från den 27 december. Regissören Kenneth Karlstad kallar sändningen i TV 2 en sorts nylansering."
+  },
+  {
+   "id": "ff31501169fd",
+   "published": "2026-12-26",
+   "title": "Pia Tjelta wraps the NRK series Grønne fingre",
+   "summary": "Shooting has wrapped on the NRK crime series Grønne fingre, directed by Eva Sørhaug and produced by Rubicon, with a premiere planned for the fourth quarter of 2027. Pia Tjelta plays the lead opposite her daughter Sofia Tjelta Sydness.",
+   "url": "https://www.moviezine.no/nyheter/pia-tjelta-klar-med-bade-familiedrama-og-internasjonal-thriller-det-blir-veldig-spennende",
+   "source": "MovieZine.no",
+   "country": "NO",
+   "topics": [
+    "Production"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-28T07:20:00+01:00",
+   "lang": "en",
+   "title_sv": "Pia Tjelta klar med NRK-serien Grønne fingre",
+   "summary_sv": "Inspelningen av NRK:s kriminalserie Grønne fingre är klar, med Eva Sørhaug som regissör, Rubicon som producent och premiär planerad till fjärde kvartalet 2027. Pia Tjelta spelar huvudrollen mot sin dotter Sofia Tjelta Sydness."
+  },
+  {
+   "id": "59a246f1fb33",
+   "published": "2026-12-25",
+   "title": "Trailer for Norwegian comedy Gift, in cinemas 22 January",
+   "summary": "The first trailer is out for the Norwegian influencer satire Gift, with Torjus Tveiten as Jesper and Stella Kvam Young and Kristian Repshus in other roles. The film opens in cinemas on 22 January 2027.",
+   "url": "https://www.moviezine.no/nyheter/latter-drama-og-en-bryllupsfest-utenom-det-vanlige-se-traileren-til-norske-gift",
+   "source": "MovieZine.no",
+   "country": "NO",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-28T07:20:00+01:00",
+   "lang": "en",
+   "title_sv": "Trailer för norska komedin Gift, biopremiär 22 januari",
+   "summary_sv": "Första trailern för den norska influencersatiren Gift är ute, med Torjus Tveiten som Jesper och Stella Kvam Young och Kristian Repshus i andra roller. Filmen har biopremiär 22 januari 2027."
+  },
+  {
+   "id": "acdfe2fb9a7b",
+   "published": "2026-12-25",
+   "title": "Åremorden season two premieres globally on Netflix",
+   "summary": "The second season of the Netflix series Åremorden premieres globally on 27 December and is based on Viveca Sten's books Botgöraren and Vilseledaren. According to Netflix, the first season was in the top 10 in 84 countries and reached 32 million views.",
+   "url": "https://www.tv4.se/artikel/tt-261225-aremorden1-b1498e9e/netflix-svenska-deckarsucce-absurd-upplevelse",
+   "source": "TV4 Nyheterna (TT)",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-28T07:20:00+01:00",
+   "lang": "en",
+   "title_sv": "Åremorden säsong två har global premiär på Netflix",
+   "summary_sv": "Andra säsongen av Netflixserien Åremorden har global premiär 27 december och bygger på Viveca Stens böcker Botgöraren och Vilseledaren. Enligt Netflix har första säsongen legat på topp 10 i 84 länder och nått 32 miljoner visningar."
+  },
   {
    "id": "fbd348ccf6a7",
    "published": "2026-12-25",
@@ -16,9 +137,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-27T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Leif & Billy får en åttonde säsong på SVT våren 2027",
-   "summary_sv": "SVT gör sex nya avsnitt av komediserien Leif & Billy med Klas Eriksson och Alfred Svensson, fyra år efter förra säsongen. Premiären sker på SVT våren 2027.",
-   "lang": "en"
+   "summary_sv": "SVT gör sex nya avsnitt av komediserien Leif & Billy med Klas Eriksson och Alfred Svensson, fyra år efter förra säsongen. Premiären sker på SVT våren 2027."
   },
   {
    "id": "c163c224885c",
@@ -33,9 +154,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-25T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Sjóns och Robert Eggers skräckfilm Werwulf når isländska biografer i januari",
-   "summary_sv": "Den isländske författaren Sjón har skrivit manus till Werwulf tillsammans med Robert Eggers och är en av filmens producenter. Filmen hade amerikansk premiär på juldagen och visas på Island från januari 2027, med Aaron Taylor-Johnson, Lily-Rose Depp och Willem Dafoe.",
-   "lang": "en"
+   "summary_sv": "Den isländske författaren Sjón har skrivit manus till Werwulf tillsammans med Robert Eggers och är en av filmens producenter. Filmen hade amerikansk premiär på juldagen och visas på Island från januari 2027, med Aaron Taylor-Johnson, Lily-Rose Depp och Willem Dafoe."
   },
   {
    "id": "a151afe130b9",
@@ -50,9 +171,9 @@
    ],
    "format": "Documentary",
    "addedAt": "2026-12-27T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "DocPoint öppnar ackreditering för branschfolk med lägre pris till nyår",
-   "summary_sv": "DocPoint säljer branschackreditering till festivalen i Helsingfors 2027 för 70 EUR, 30 EUR för studenter, med early bird-pris till 31 december 2026. Passet ger tre visningar per dag och tillträde till branschdagarna 8 till 10 februari 2027.",
-   "lang": "en"
+   "summary_sv": "DocPoint säljer branschackreditering till festivalen i Helsingfors 2027 för 70 EUR, 30 EUR för studenter, med early bird-pris till 31 december 2026. Passet ger tre visningar per dag och tillträde till branschdagarna 8 till 10 februari 2027."
   },
   {
    "id": "4b98b9bc840f",
@@ -67,9 +188,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-24T08:51:05+01:00",
+   "lang": "en",
    "title_sv": "Hotel Draken blir festivalens kvällsscen med fri entré",
-   "summary_sv": "Göteborg Film Festival fyller Hotel Draken med livemusik, filmquiz och poddar 30 januari till 6 februari. Skådespelare och regissören Pella Kågerman samtalar 1 februari om Falk Forever, tre nya filmer med premiär på TV4 2027.",
-   "lang": "en"
+   "summary_sv": "Göteborg Film Festival fyller Hotel Draken med livemusik, filmquiz och poddar 30 januari till 6 februari. Skådespelare och regissören Pella Kågerman samtalar 1 februari om Falk Forever, tre nya filmer med premiär på TV4 2027."
   },
   {
    "id": "855f60e70092",
@@ -84,9 +205,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-24T08:51:05+01:00",
+   "lang": "en",
    "title_sv": "Göteborg Film Festival bjuder in till programsläpp för 50:e festivalen",
-   "summary_sv": "Göteborg Film Festival presenterar programmet för jubileumsupplagan onsdagen den 6 januari 2027 på Auktionsverket Kulturarena i Göteborg. Dörrarna öppnar 17.00 och programgruppen går igenom filmerna från scenen 18.00.",
-   "lang": "en"
+   "summary_sv": "Göteborg Film Festival presenterar programmet för jubileumsupplagan onsdagen den 6 januari 2027 på Auktionsverket Kulturarena i Göteborg. Dörrarna öppnar 17.00 och programgruppen går igenom filmerna från scenen 18.00."
   },
   {
    "id": "12a5d382bb8c",
@@ -101,9 +222,9 @@
    ],
    "format": "Documentary",
    "addedAt": "2026-12-24T07:45:00+01:00",
+   "lang": "en",
    "title_sv": "Musikdokumentär om Styva Linan får världspremiär på Göteborg Film Festival",
-   "summary_sv": "Tom Bergqvists dokumentär Sagan om den Styva Linan visas första gången 5 februari 2027 på Stora Teatern i Göteborg. Bandet spelar live efter visningen, och den allmänna biljettförsäljningen startar 8 januari.",
-   "lang": "en"
+   "summary_sv": "Tom Bergqvists dokumentär Sagan om den Styva Linan visas första gången 5 februari 2027 på Stora Teatern i Göteborg. Bandet spelar live efter visningen, och den allmänna biljettförsäljningen startar 8 januari."
   },
   {
    "id": "a6198b4d8db7",
@@ -119,9 +240,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-24T07:45:00+01:00",
+   "lang": "en",
    "title_sv": "EU-stöd till New Nordic Films och två norska festivaler",
-   "summary_sv": "Kreativt Europa MEDIA ger 140 000 EUR i tvåårigt stöd till marknaden New Nordic Films i Haugesund. Den norske filmfestivalen och Barnefilmfestivalen får tvååriga nätverksstöd som medlemmar i europeiska festivalnätverk, meddelar Norsk filminstitutt.",
-   "lang": "en"
+   "summary_sv": "Kreativt Europa MEDIA ger 140 000 EUR i tvåårigt stöd till marknaden New Nordic Films i Haugesund. Den norske filmfestivalen och Barnefilmfestivalen får tvååriga nätverksstöd som medlemmar i europeiska festivalnätverk, meddelar Norsk filminstitutt."
   },
   {
    "id": "d0c17c075b57",
@@ -137,9 +258,9 @@
    ],
    "format": "Documentary",
    "addedAt": "2026-12-23T07:55:00Z",
+   "lang": "en",
    "title_sv": "Två georgiska dokumentärprojekt presenteras på Nordic Film Market i Göteborg",
-   "summary_sv": "Göteborg Film Festival och Göteborg Film Fund bjuder tillsammans med DOCA in två georgiska regissörs- och producentpar till Nordic Film Market i februari. De presenterar People On Air av Maradia Tsaava och May the Sky Be My Roof av Elene Ghlonti.",
-   "lang": "en"
+   "summary_sv": "Göteborg Film Festival och Göteborg Film Fund bjuder tillsammans med DOCA in två georgiska regissörs- och producentpar till Nordic Film Market i februari. De presenterar People On Air av Maradia Tsaava och May the Sky Be My Roof av Elene Ghlonti."
   },
   {
    "id": "25a6dd96a0b3",
@@ -154,9 +275,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Tromsø internasjonale filmfestival presenterar elva specialvisningar",
-   "summary_sv": "Tromsø internasjonale filmfestival, 18 till 24 januari 2027, visar bland annat Sondre K. Jensens Heroinbyen med ELSK och Arktisk Filharmoni live och Dreyers stumfilm Glomdalsbruden med nyskriven musik i en simhall. Mer Film firar 15 år med Mot naturen.",
-   "lang": "en"
+   "summary_sv": "Tromsø internasjonale filmfestival, 18 till 24 januari 2027, visar bland annat Sondre K. Jensens Heroinbyen med ELSK och Arktisk Filharmoni live och Dreyers stumfilm Glomdalsbruden med nyskriven musik i en simhall. Mer Film firar 15 år med Mot naturen."
   },
   {
    "id": "26c7357486a1",
@@ -172,9 +293,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Østnorsk Filmsenter delar ut två manusstipendier till Innlandet",
-   "summary_sv": "Marius Vibe (Vibe film) och Kaja Vik (Frys Film) får 75 000 NOK var för att utveckla spelfilms- eller serieprojekt. Tolv sökte, fem pitchade för Østnorsk Filmsenter den 21 december och Filminvest bidrog med extern bedömning.",
-   "lang": "en"
+   "summary_sv": "Marius Vibe (Vibe film) och Kaja Vik (Frys Film) får 75 000 NOK var för att utveckla spelfilms- eller serieprojekt. Tolv sökte, fem pitchade för Østnorsk Filmsenter den 21 december och Filminvest bidrog med extern bedömning."
   },
   {
    "id": "2cb3cac03508",
@@ -190,9 +311,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Lapin sota blev årets mest sedda film på bio i Finland",
-   "summary_sv": "Aku Louhimies krigsdrama Lapin sota hade lockat 373 063 biobesökare i Finland till och med 21 december, enligt distributören Nordisk Film. Filmen från Backmann & Hoderoff visas på Palm Springs International Film Festival i januari.",
-   "lang": "en"
+   "summary_sv": "Aku Louhimies krigsdrama Lapin sota hade lockat 373 063 biobesökare i Finland till och med 21 december, enligt distributören Nordisk Film. Filmen från Backmann & Hoderoff visas på Palm Springs International Film Festival i januari."
   },
   {
    "id": "85e90b407e4b",
@@ -208,9 +329,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "MyAnna Buring spelar USA:s president i Hösten med Göran",
-   "summary_sv": "MyAnna Buring gör rollen som presidenten Rebecca Bracamontes i uppföljaren till Sommaren med Göran, skriven av Peter Magnusson och David Hellenius. Ovala rummet byggdes upp på ett hotell utanför Linköping och filmen får biopremiär den 25 december.",
-   "lang": "en"
+   "summary_sv": "MyAnna Buring gör rollen som presidenten Rebecca Bracamontes i uppföljaren till Sommaren med Göran, skriven av Peter Magnusson och David Hellenius. Ovala rummet byggdes upp på ett hotell utanför Linköping och filmen får biopremiär den 25 december."
   },
   {
    "id": "fb494833c444",
@@ -225,9 +346,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Kulturministeriet kritiserar Den Danske Filmskoles hantering av drivmedelskort",
-   "summary_sv": "Den Danske Filmskole har på Kulturministeriets begäran polisanmält misstänkt missbruk av 61 023 DKK i statliga medel via ett reservkort för drivmedel. Ministeriet kritiserar att skolan dröjde med att informera ministeriet och att anmäla saken.",
-   "lang": "en"
+   "summary_sv": "Den Danske Filmskole har på Kulturministeriets begäran polisanmält misstänkt missbruk av 61 023 DKK i statliga medel via ett reservkort för drivmedel. Ministeriet kritiserar att skolan dröjde med att informera ministeriet och att anmäla saken."
   },
   {
    "id": "5ec0941ea4a0",
@@ -243,9 +364,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-22T08:51:07+01:00",
+   "lang": "en",
    "title_sv": "Göteborg Film Festival söker ny chef för festivalens branschprogram",
-   "summary_sv": "Göteborg Film Festival rekryterar en Head of Industry som ska leda Nordic Film Market, TV Drama Vision, Nostradamus och festivalens seminarier. Tjänsten är fast och placerad i Göteborg, och sista ansökningsdag är 18 januari 2027.",
-   "lang": "en"
+   "summary_sv": "Göteborg Film Festival rekryterar en Head of Industry som ska leda Nordic Film Market, TV Drama Vision, Nostradamus och festivalens seminarier. Tjänsten är fast och placerad i Göteborg, och sista ansökningsdag är 18 januari 2027."
   },
   {
    "id": "0d6f6ccf82f4",
@@ -262,9 +383,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-27T07:30:00+01:00",
+   "lang": "en",
    "title_sv": "Eurimages sammanfattar 2026 med nordiska segrar i Venedig och vid Oscarsgalan",
-   "summary_sv": "Eurimages stödde 72 samproduktioner som valdes ut till stora festivaler 2026 och som fick 49 priser. Bland dem finns norska Affeksjonsverdi, som vann Oscar för bästa internationella film, och danska Kvinde ukendt, som vann Guldlejonet i Venedig.",
-   "lang": "en"
+   "summary_sv": "Eurimages stödde 72 samproduktioner som valdes ut till stora festivaler 2026 och som fick 49 priser. Bland dem finns norska Affeksjonsverdi, som vann Oscar för bästa internationella film, och danska Kvinde ukendt, som vann Guldlejonet i Venedig."
   },
   {
    "id": "c060c61be74a",
@@ -279,9 +400,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-25T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Kari Ketonens film Karavaanarit får trailer och premiär 12 februari",
-   "summary_sv": "Nelonen Media har släppt trailern till Karavaanarit, regisserad av Kari Ketonen och producerad av RC Film & TV. Filmen får biopremiär i Finland den 12 februari 2027 med bland andra Antti Luusuaniemi, Heli Sutela, Mimosa Willamo och Joonas Nordman.",
-   "lang": "en"
+   "summary_sv": "Nelonen Media har släppt trailern till Karavaanarit, regisserad av Kari Ketonen och producerad av RC Film & TV. Filmen får biopremiär i Finland den 12 februari 2027 med bland andra Antti Luusuaniemi, Heli Sutela, Mimosa Willamo och Joonas Nordman."
   },
   {
    "id": "1f7d445550cf",
@@ -297,9 +418,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Norsk kortfilm och dokumentär flyttar till strömningstjänsten Filmoteket",
-   "summary_sv": "Norsk filminstitutt har avtalat med Norgesfilm AS att omkring 450 filmer från inköpsordningen för kortfilm och dokumentär får en egen avdelning i Filmoteket från början av 2027. Filmerna förblir gratis via biblioteken och kan användas i skolan.",
-   "lang": "en"
+   "summary_sv": "Norsk filminstitutt har avtalat med Norgesfilm AS att omkring 450 filmer från inköpsordningen för kortfilm och dokumentär får en egen avdelning i Filmoteket från början av 2027. Filmerna förblir gratis via biblioteken och kan användas i skolan."
   },
   {
    "id": "3d1b96677ff9",
@@ -315,9 +436,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Filminvest ger rekordstort stöd till vikingafilmen Stiklestad",
-   "summary_sv": "Filminvest satsar 2 000 000 NOK för 2027 och avser lika mycket för 2028 i Erik Skjoldbjærgs Stiklestad, inom en ram på 5 000 000 NOK. Nordisk Film Production förlägger därmed stora delar av inspelningen i Trøndelag.",
-   "lang": "en"
+   "summary_sv": "Filminvest satsar 2 000 000 NOK för 2027 och avser lika mycket för 2028 i Erik Skjoldbjærgs Stiklestad, inom en ram på 5 000 000 NOK. Nordisk Film Production förlägger därmed stora delar av inspelningen i Trøndelag."
   },
   {
    "id": "427f348642e6",
@@ -333,9 +454,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-23T07:40:00+01:00",
+   "lang": "en",
    "title_sv": "Kvinde ukendt får brittisk biopremiär den 5 mars genom Vue Lumiere",
-   "summary_sv": "May el-Toukhys danska Guldlejonvinnare Kvinde ukendt, som finns på Oscarsakademins kortlista för internationell film, får biopremiär i Storbritannien den 5 mars 2027 genom Vue Lumiere. Cohen Media Group distribuerar filmen i USA.",
-   "lang": "en"
+   "summary_sv": "May el-Toukhys danska Guldlejonvinnare Kvinde ukendt, som finns på Oscarsakademins kortlista för internationell film, får biopremiär i Storbritannien den 5 mars 2027 genom Vue Lumiere. Cohen Media Group distribuerar filmen i USA."
   },
   {
    "id": "017c123bc34a",
@@ -350,9 +471,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Isländska Sara Gunnarsdóttir medverkar i ny animerad Netflixserie",
-   "summary_sv": "Sara Gunnarsdóttir är en av upphovspersonerna bakom antologiserien Cyberpunk: Night City Stories på Netflix, åtta fristående avsnitt som har premiär under 2027.",
-   "lang": "en"
+   "summary_sv": "Sara Gunnarsdóttir är en av upphovspersonerna bakom antologiserien Cyberpunk: Night City Stories på Netflix, åtta fristående avsnitt som har premiär under 2027."
   },
   {
    "id": "5493454e5483",
@@ -367,9 +488,9 @@
    ],
    "format": "Industry",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Avengers: Doomsday och Dune: Part Three toppar norska biolistan",
-   "summary_sv": "Avengers: Doomsday drog över 205 000 biobesökare i Norge under premiärhelgen och Dune: Part Three omkring 86 000. Ingen norsk film nämns bland toppfilmerna.",
-   "lang": "en"
+   "summary_sv": "Avengers: Doomsday drog över 205 000 biobesökare i Norge under premiärhelgen och Dune: Part Three omkring 86 000. Ingen norsk film nämns bland toppfilmerna."
   },
   {
    "id": "882d956ee826",
@@ -386,9 +507,9 @@
    ],
    "format": "Film",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Finlands filmstiftelse delar ut nästan 6,4 miljoner euro i december",
-   "summary_sv": "Finlands filmstiftelse fattade 474 beslut och beviljade 6 388 305 EUR. Tretton filmer får sammanlagt 4 749 500 EUR i produktionsstöd, bland dem Häyhä, Aalto av AJ Annila och Rautahäät av Aleksi Salmenperä.",
-   "lang": "en"
+   "summary_sv": "Finlands filmstiftelse fattade 474 beslut och beviljade 6 388 305 EUR. Tretton filmer får sammanlagt 4 749 500 EUR i produktionsstöd, bland dem Häyhä, Aalto av AJ Annila och Rautahäät av Aleksi Salmenperä."
   },
   {
    "id": "9f89754229e3",
@@ -403,133 +524,9 @@
    ],
    "format": "Series",
    "addedAt": "2026-12-22T06:50:00+01:00",
+   "lang": "en",
    "title_sv": "Netflix beställer en andra säsong av Jo Nesbøs Harry Hole",
-   "summary_sv": "Netflix har bekräftat en andra säsong i sju avsnitt, byggd på romanen Frelseren. Working Title producerar, Øystein Karlsen regisserar och inspelningen börjar i Oslo sommaren 2027 med Tobias Santelmann och Pia Tjelta.",
-   "lang": "en"
-  },
-  {
-   "id": "a42197d1186b",
-   "published": "2026-12-21",
-   "title": "Icelandic drama series Truflun premieres in January",
-   "summary": "Sagafilm's eight-episode series Truflun, directed by Óskar Jónasson, is about cyberattacks against Icelandic society. It is made for Síminn, SkyShowtime and Polish CANAL+ and premieres on Sjónvarp Símans Premium on 21 January 2027.",
-   "url": "https://klapptre.is/2026/12/21/stikla-netarasir-skekja-islenskt-samfelag-i-nyrri-thattarod-truflun/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Production",
-    "Distribution"
-   ],
-   "format": "Series",
-   "addedAt": "2026-12-22T06:50:00+01:00",
-   "title_sv": "Isländska dramaserien Truflun har premiär i januari",
-   "summary_sv": "Sagafilms serie Truflun i åtta avsnitt, regisserad av Óskar Jónasson, handlar om dataattacker mot det isländska samhället. Den görs för Síminn, SkyShowtime och polska CANAL+ och har premiär på Sjónvarp Símans Premium den 21 januari 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "af843797d8a3",
-   "published": "2026-12-21",
-   "title": "Napóleonsskjölin 2 opens in Icelandic cinemas on 21 January",
-   "summary": "The sequel Napóleonsskjölin 2: Tár úlfsins, directed by Finnish filmmaker Jyri Kähönen, is produced by Sagafilm, Splendid Entertainment, Elsani Film and Take Two Studios and was shot in Iceland, Finland and Germany.",
-   "url": "https://klapptre.is/2026/12/21/stikla-napoleonsskjolin-2-tar-ulfsins-kemur-i-bio-21-januar-2027/",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Distribution",
-    "Co-production"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-22T06:50:00+01:00",
-   "title_sv": "Napóleonsskjölin 2 får biopremiär på Island den 21 januari",
-   "summary_sv": "Uppföljaren Napóleonsskjölin 2: Tár úlfsins, regisserad av finländaren Jyri Kähönen, är producerad av Sagafilm, Splendid Entertainment, Elsani Film och Take Two Studios och inspelad på Island, i Finland och i Tyskland.",
-   "lang": "en"
-  },
-  {
-   "id": "b30527e2139e",
-   "published": "2026-12-21",
-   "title": "Tyrone Michele makes his directing debut with the short film Bastun in Sörmland",
-   "summary": "Minute Studios and Unga Scener are launching a long-term talent initiative for young filmmakers outside the big cities. The first project is the short film Bastun, directed by Tyrone Michele, backed by Film i Sörmland and shooting in Flen and Katrineholm from 29 January 2027.",
-   "url": "https://www.film-nyheterna.se/artikel/ny-talangsatsning-i-sormland-inleds-med-tyrone-micheles-regidebut-3tztd",
-   "source": "Film-Nyheterna",
-   "country": "SE",
-   "topics": [
-    "Development",
-    "Production",
-    "Financing"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-22T06:50:00+01:00",
-   "title_sv": "Tyrone Michele regidebuterar med kortfilmen Bastun i Sörmland",
-   "summary_sv": "Minute Studios och Unga Scener startar en långsiktig talangsatsning för unga filmare utanför storstäderna. Första projektet är kortfilmen Bastun i regi av Tyrone Michele, med stöd från Film i Sörmland och inspelning i Flen och Katrineholm från 29 januari 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "c8a69833a5f0",
-   "published": "2026-12-21",
-   "title": "Harald Zwart shot ViQueens in ten days without a storyboard",
-   "summary": "Harald Zwart and VFX supervisor Torgeir Sanders tell Rushprint how ViQueens was shot in ten days with mimes, dancers and handheld camera, which saved roughly two years of work.",
-   "url": "https://rushprint.no/2026/12/viqueens-er-summen-av-alle-filmene-jeg-har-gjort/",
-   "source": "Rushprint",
-   "country": "NO",
-   "topics": [
-    "Production"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-22T06:50:00+01:00",
-   "title_sv": "Harald Zwart spelade in ViQueens på tio dagar utan storyboard",
-   "summary_sv": "Harald Zwart och VFX-ansvarige Torgeir Sanders berättar för Rushprint hur ViQueens spelades in på tio dagar med mimare, dansare och handkamera, vilket sparade ungefär två års arbete.",
-   "lang": "en"
-  },
-  {
-   "id": "fcd7ef7c3bca",
-   "published": "2026-12-21",
-   "title": "Danish Film Institute recruits new deputy director from DR",
-   "summary": "Mette Skou Lauridsen, currently acting director of Publicering og Brugere at DR, becomes deputy director of the Danish Film Institute from 1 February 2027. She has worked as a manager at DR for more than ten years.",
-   "url": "https://via.ritzau.dk/pressemeddelelse/15364276/filminstituttet-ansaetter-ny-vicedirektor?publisherId=13560928&lang=da",
-   "source": "Det Danske Filminstitut (Ritzau)",
-   "country": "DK",
-   "topics": [
-    "People & appointments"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-22T06:50:00+01:00",
-   "title_sv": "Det Danske Filminstitut hämtar ny vicedirektör från DR",
-   "summary_sv": "Mette Skou Lauridsen, i dag tillförordnad direktör för Publicering og Brugere på DR, blir vicedirektör på Det Danske Filminstitut från den 1 februari 2027. Hon har arbetat över tio år som chef på DR.",
-   "lang": "en"
-  },
-  {
-   "id": "ff21725138f8",
-   "published": "2026-12-21",
-   "title": "Swedish Short Film Festival hosts Stockholm qualifier for Novemberfestivalen",
-   "summary": "Film Stockholm and the Swedish Short Film Festival accept entries for the Stockholm qualifier for Novemberfestivalen 2027 until 15 January 2027. The winner in the Tungvikt class receives a 20,000 SEK grant for their next film.",
-   "url": "https://filmstockholm.se/?post_type=post&p=27949",
-   "source": "Film Stockholm",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards",
-    "Development"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-22T06:50:00+01:00",
-   "title_sv": "Sveriges kortfilmfestival håller Stockholms uttagning till Novemberfestivalen",
-   "summary_sv": "Film Stockholm och Sveriges kortfilmfestival tar emot bidrag till Stockholms uttagning till Novemberfestivalen 2027 fram till 15 januari 2027. Vinnaren i klassen Tungvikt får ett stipendium på 20 000 SEK till nästa film.",
-   "lang": "en"
-  },
-  {
-   "id": "ba7ee695b7ba",
-   "published": "2026-12-19",
-   "title": "Icelandic media plan: levy on streaming services still not ready",
-   "summary": "Iceland's Ministry of Culture reports that five of the 17 measures in the government's media plan have been carried out and that support for private media is secured until 2030. The proposals on RÚV's advertising revenue and a levy on streaming services, however, are not yet finished.",
-   "url": "https://www.icelandreview.com/news/iceland-media-action-plan-progress-december-2026/",
-   "source": "Iceland Review",
-   "country": "IS",
-   "topics": [
-    "Politics & policy"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-21T07:40:00+01:00",
-   "title_sv": "Isländsk medieplan: avgift på strömningstjänster fortfarande inte klar",
-   "summary_sv": "Islands kulturministerium redovisar att fem av 17 åtgärder i regeringens medieplan är genomförda och att stödet till privata medier är säkrat till 2030. Förslagen om RÚV:s reklamintäkter och en avgift på strömningstjänster är däremot inte färdiga.",
-   "lang": "en"
+   "summary_sv": "Netflix har bekräftat en andra säsong i sju avsnitt, byggd på romanen Frelseren. Working Title producerar, Øystein Karlsen regisserar och inspelningen börjar i Oslo sommaren 2027 med Tobias Santelmann och Pia Tjelta."
   }
  ]
 }
