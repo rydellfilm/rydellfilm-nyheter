@@ -1,7 +1,94 @@
 {
- "generatedAt": "2026-12-29T21:09:45+01:00",
+ "generatedAt": "2026-12-30T07:10:00+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "470e09d6e785",
+   "published": "2026-12-29",
+   "title": "Rushprint sums up the 2026 festival year for Norwegian film",
+   "summary": "In Rushprint, Aleksander Huser looks back on the 2026 festival year. He argues that the Oscar win for Affeksjonsverdi and the Palme d'Or for Fjord show how festivals serve as a launch pad for the film year, despite the major challenges festivals face.",
+   "url": "https://rushprint.no/2026/12/et-tilbakeblikk-pa-festivalaret-2026/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-30T07:30:00+01:00",
+   "title_sv": "Rushprint summerar festivalåret 2026 för norsk film",
+   "summary_sv": "Aleksander Huser blickar i Rushprint tillbaka på festivalåret 2026. Han menar att Oscarsvinsten för Affeksjonsverdi och Guldpalmen till Fjord visar festivalernas roll som startplatta för filmåret, trots stora utmaningar för festivalerna.",
+   "lang": "en"
+  },
+  {
+   "id": "bc98a64cbc9d",
+   "published": "2026-12-29",
+   "title": "No settlement in the million-kroner dispute over Filmtaget at Filmhuset",
+   "summary": "The Danish Film Institute and the contractor Juul & Nielsen have given up trying to settle the dispute over the Filmtaget roof terrace in Copenhagen. An arbitration board is expected to decide the case in January. The budget was 38 000 000 DKK, but the cost has passed 115 000 000 DKK.",
+   "url": "https://www.ekkofilm.dk/artikler/ingen-losning-pa-millionstrid-om-filmtaget/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Politics & policy"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-30T07:30:00+01:00",
+   "title_sv": "Ingen förlikning i miljontvisten om Filmtaget på Filmhuset",
+   "summary_sv": "Det Danske Filminstitut och entreprenören Juul & Nielsen har gett upp försöken att förlikas om takterrassen Filmtaget i Köpenhamn. Skiljenämnden väntas avgöra tvisten i januari. Budgeten var 38 000 000 DKK, men kostnaden har passerat 115 000 000 DKK.",
+   "lang": "en"
+  },
+  {
+   "id": "f966a193c19b",
+   "published": "2026-12-29",
+   "title": "Documentary about Esko Salminen to have its world premiere in Rotterdam",
+   "summary": "Veikko Aaltonen's documentary Näyttelijä, in which actor Esko Salminen talks about his life and career, will have its world premiere at the Rotterdam film festival in February 2027. The film was made together with Yle and will screen right afterwards at DocPoint in Helsinki.",
+   "url": "https://www.episodi.fi/uutiset/esko-salmisesta-dokumenttielokuva-ensi-ilta-rotterdamin-elokuvajuhlilla/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Documentary",
+   "addedAt": "2026-12-30T07:30:00+01:00",
+   "title_sv": "Dokumentär om Esko Salminen får världspremiär i Rotterdam",
+   "summary_sv": "Veikko Aaltonens dokumentär Näyttelijä, där skådespelaren Esko Salminen berättar om sitt liv och sin karriär, får världspremiär på filmfestivalen i Rotterdam i februari 2027. Filmen är gjord tillsammans med Yle och visas direkt därefter på DocPoint i Helsingfors.",
+   "lang": "en"
+  },
+  {
+   "id": "168e2698f928",
+   "published": "2026-12-28",
+   "title": "Selma Sunniva's debut film Pigedyr shows trailer ahead of Sundance",
+   "summary": "Ekko shows the first trailer for Selma Sunniva's Pigedyr, which competes in the Sundance main competition in January. Newcomer Rebecca Ellen plays the lead opposite Trine Dyrholm and Thure Lindhardt, among others. The film opens in Denmark on 25 February 2027.",
+   "url": "https://www.ekkofilm.dk/artikler/selma-star-foran-et-verdensgennembrud/",
+   "source": "Ekko",
+   "country": "DK",
+   "topics": [
+    "Distribution",
+    "Festivals & awards"
+   ],
+   "format": "Film",
+   "addedAt": "2026-12-30T07:30:00+01:00",
+   "title_sv": "Selma Sunnivas debutfilm Pigedyr visar trailer inför Sundance",
+   "summary_sv": "Ekko visar första trailern till Selma Sunnivas Pigedyr, som tävlar i Sundance huvudtävling i januari. Debutanten Rebecca Ellen spelar huvudrollen mot bland andra Trine Dyrholm och Thure Lindhardt. Filmen har dansk premiär 25 februari 2027.",
+   "lang": "en"
+  },
+  {
+   "id": "eda7593c1e1b",
+   "published": "2026-12-28",
+   "title": "Konstnärsnämnden's film support stays at the same level in 2027",
+   "summary": "The 2027 appropriation directions raise funding for long-term grants by about 1.5 million kronor to at least 176 ten-year grants, while film support mainly stays at the 2026 level. Several special assignments, including one on AI, are dropped.",
+   "url": "https://www.konstnarsnamnden.se/nyheter/konstnarsnamndens-regleringsbrev-for-2027/",
+   "source": "Konstnärsnämnden",
+   "country": "SE",
+   "topics": [
+    "Financing",
+    "Politics & policy"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-30T07:30:00+01:00",
+   "title_sv": "Konstnärsnämndens filmstöd ligger kvar på samma nivå under 2027",
+   "summary_sv": "Regleringsbrevet för 2027 höjer anslaget till långsiktiga stipendier med cirka 1,5 miljoner kronor till minst 176 tioåriga stipendier, medan filmstödet i huvudsak ligger kvar på 2026 års nivå. Flera särskilda uppdrag, bland annat om AI, stryks.",
+   "lang": "en"
+  },
   {
    "id": "041000dbc4a9",
    "published": "2026-12-28",
@@ -46,7 +133,7 @@
    "source": "Rushprint",
    "country": "NO",
    "topics": [
-    "Labour agreements"
+    "Contracts & working conditions"
    ],
    "format": "Industry",
    "addedAt": "2026-12-29T07:30:00+01:00",
@@ -433,95 +520,6 @@
    "addedAt": "2026-12-23T07:40:00+01:00",
    "title_sv": "Lapin sota blev årets mest sedda film på bio i Finland",
    "summary_sv": "Aku Louhimies krigsdrama Lapin sota hade lockat 373 063 biobesökare i Finland till och med 21 december, enligt distributören Nordisk Film. Filmen från Backmann & Hoderoff visas på Palm Springs International Film Festival i januari.",
-   "lang": "en"
-  },
-  {
-   "id": "85e90b407e4b",
-   "published": "2026-12-22",
-   "title": "MyAnna Buring plays the US president in Hösten med Göran",
-   "summary": "MyAnna Buring plays President Rebecca Bracamontes in the sequel to Sommaren med Göran, written by Peter Magnusson and David Hellenius. The Oval Office was built at a hotel outside Linköping, and the film opens in cinemas on 25 December.",
-   "url": "https://www.moviezine.se/nyheter/hon-spelar-usas-president-i-svenska-komedin-hosten-med-goran",
-   "source": "MovieZine",
-   "country": "SE",
-   "topics": [
-    "Production",
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-23T07:40:00+01:00",
-   "title_sv": "MyAnna Buring spelar USA:s president i Hösten med Göran",
-   "summary_sv": "MyAnna Buring gör rollen som presidenten Rebecca Bracamontes i uppföljaren till Sommaren med Göran, skriven av Peter Magnusson och David Hellenius. Ovala rummet byggdes upp på ett hotell utanför Linköping och filmen får biopremiär den 25 december.",
-   "lang": "en"
-  },
-  {
-   "id": "fb494833c444",
-   "published": "2026-12-22",
-   "title": "Danish Ministry of Culture criticises Den Danske Filmskole over fuel card handling",
-   "summary": "At the request of the Ministry of Culture, Den Danske Filmskole has reported to the police a suspected misuse of 61 023 DKK in state funds through a spare fuel card. The ministry criticises the school for its delay in informing the ministry and reporting the matter.",
-   "url": "https://www.ekkofilm.dk/artikler/ministerium-revser-filmskolens-handtering-af-pengesag/",
-   "source": "Ekko",
-   "country": "DK",
-   "topics": [
-    "Politics & policy"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-23T07:40:00+01:00",
-   "title_sv": "Kulturministeriet kritiserar Den Danske Filmskoles hantering av drivmedelskort",
-   "summary_sv": "Den Danske Filmskole har på Kulturministeriets begäran polisanmält misstänkt missbruk av 61 023 DKK i statliga medel via ett reservkort för drivmedel. Ministeriet kritiserar att skolan dröjde med att informera ministeriet och att anmäla saken.",
-   "lang": "en"
-  },
-  {
-   "id": "5ec0941ea4a0",
-   "published": "2026-12-22",
-   "title": "Göteborg Film Festival is looking for a new head of its industry programme",
-   "summary": "Göteborg Film Festival is recruiting a Head of Industry to lead Nordic Film Market, TV Drama Vision, Nostradamus and the festival's seminars. The position is permanent and based in Gothenburg, and the application deadline is 18 January 2027.",
-   "url": "https://goteborgfilmfestival.se/nyheter/head-of-industry",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "People & appointments",
-    "Festivals & awards"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-22T08:51:07+01:00",
-   "title_sv": "Göteborg Film Festival söker ny chef för festivalens branschprogram",
-   "summary_sv": "Göteborg Film Festival rekryterar en Head of Industry som ska leda Nordic Film Market, TV Drama Vision, Nostradamus och festivalens seminarier. Tjänsten är fast och placerad i Göteborg, och sista ansökningsdag är 18 januari 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "0d6f6ccf82f4",
-   "published": "2026-12-21",
-   "title": "Eurimages sums up 2026 with Nordic wins in Venice and at the Oscars",
-   "summary": "Eurimages supported 72 co-productions selected for major festivals in 2026, which won 49 awards. Among them are the Norwegian Affeksjonsverdi, which won the Oscar for best international film, and the Danish Kvinde ukendt, which won the Golden Lion in Venice.",
-   "url": "https://www.coe.int/web/portal/-/eurimages-backed-films-sweep-top-international-cinema-awards-in-remarkable-2026",
-   "source": "Eurimages (Europarådet)",
-   "country": "NORDEN",
-   "topics": [
-    "Festivals & awards",
-    "Co-production",
-    "Financing"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-27T07:30:00+01:00",
-   "title_sv": "Eurimages sammanfattar 2026 med nordiska segrar i Venedig och vid Oscarsgalan",
-   "summary_sv": "Eurimages stödde 72 samproduktioner som valdes ut till stora festivaler 2026 och som fick 49 priser. Bland dem finns norska Affeksjonsverdi, som vann Oscar för bästa internationella film, och danska Kvinde ukendt, som vann Guldlejonet i Venedig.",
-   "lang": "en"
-  },
-  {
-   "id": "c060c61be74a",
-   "published": "2026-12-21",
-   "title": "Kari Ketonen's film Karavaanarit gets a trailer and a 12 February premiere",
-   "summary": "Nelonen Media has released the trailer for Karavaanarit, directed by Kari Ketonen and produced by RC Film & TV. The film opens in Finnish cinemas on 12 February 2027, with a cast including Antti Luusuaniemi, Heli Sutela, Mimosa Willamo and Joonas Nordman.",
-   "url": "https://sttinfo.fi/tiedote/72607881/karavaanarit-elokuvan-traileri-julki-ensi-ilta-helmikuussa-olen-todella-ylpea-tasta-porukasta-ja-lopputuloksesta?lang=fi",
-   "source": "STT Info / Nelonen Media",
-   "country": "FI",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-25T07:40:00+01:00",
-   "title_sv": "Kari Ketonens film Karavaanarit får trailer och premiär 12 februari",
-   "summary_sv": "Nelonen Media har släppt trailern till Karavaanarit, regisserad av Kari Ketonen och producerad av RC Film & TV. Filmen får biopremiär i Finland den 12 februari 2027 med bland andra Antti Luusuaniemi, Heli Sutela, Mimosa Willamo och Joonas Nordman.",
    "lang": "en"
   }
  ]
