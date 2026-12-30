@@ -1,7 +1,24 @@
 {
- "generatedAt": "2026-12-30T07:10:24+01:00",
+ "generatedAt": "2026-12-30T12:09:39+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "1a6784167c54",
+   "published": "2026-12-30",
+   "title": "Göteborg Film Festival shows eight films in new international documentary competition",
+   "summary": "Göteborg Film Festival replaces its Nordic documentary competition with the International Documentary Competition in 2027. Eight films compete, among them the Swedish titles Löftet and Primal Play, and the winner receives services worth 250,000 kronor from The Chimney Pot.",
+   "url": "https://goteborgfilmfestival.se/nyheter/international_doc_competition",
+   "source": "Göteborg Film Festival",
+   "country": "SE",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Documentary",
+   "addedAt": "2026-12-30T11:52:00+01:00",
+   "title_sv": "Göteborg Film Festival visar åtta filmer i ny internationell dokumentärtävling",
+   "summary_sv": "Göteborg Film Festival ersätter den nordiska dokumentärtävlingen med International Documentary Competition 2027. Åtta filmer tävlar, bland dem svenska Löftet och Primal Play, och vinnaren får tjänster värda 250 000 kronor från The Chimney Pot.",
+   "lang": "en"
+  },
   {
    "id": "470e09d6e785",
    "published": "2026-12-29",
@@ -502,24 +519,6 @@
    "addedAt": "2026-12-23T07:40:00+01:00",
    "title_sv": "Østnorsk Filmsenter delar ut två manusstipendier till Innlandet",
    "summary_sv": "Marius Vibe (Vibe film) och Kaja Vik (Frys Film) får 75 000 NOK var för att utveckla spelfilms- eller serieprojekt. Tolv sökte, fem pitchade för Østnorsk Filmsenter den 21 december och Filminvest bidrog med extern bedömning.",
-   "lang": "en"
-  },
-  {
-   "id": "2cb3cac03508",
-   "published": "2026-12-22",
-   "title": "Lapin sota became the most watched film in Finnish cinemas this year",
-   "summary": "Aku Louhimies' war drama Lapin sota had drawn 373 063 cinemagoers in Finland up to 21 December, according to the distributor Nordisk Film. The film from Backmann & Hoderoff screens at Palm Springs International Film Festival in January.",
-   "url": "https://www.sttinfo.fi/tiedote/72615225/korjaus-edelliseen-aku-louhimiehen-lapin-sota-elokuva-on-vuoden-katsotuin-elokuva-suomessa-373-063-katsojalla?lang=fi",
-   "source": "Nordisk Film (STT Info)",
-   "country": "FI",
-   "topics": [
-    "Distribution",
-    "Festivals & awards"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-23T07:40:00+01:00",
-   "title_sv": "Lapin sota blev årets mest sedda film på bio i Finland",
-   "summary_sv": "Aku Louhimies krigsdrama Lapin sota hade lockat 373 063 biobesökare i Finland till och med 21 december, enligt distributören Nordisk Film. Filmen från Backmann & Hoderoff visas på Palm Springs International Film Festival i januari.",
    "lang": "en"
   }
  ]
