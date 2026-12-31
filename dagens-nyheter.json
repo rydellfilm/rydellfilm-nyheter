@@ -1,7 +1,95 @@
 {
- "generatedAt": "2026-12-30T12:09:39+01:00",
+ "generatedAt": "2026-12-31T07:09:49+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "01fa83b14480",
+   "published": "2026-12-30",
+   "title": "Norwegian documentary about women in wartime Russia heads to Göteborg and Tromsø",
+   "summary": "Autumn of the Patriarch by Lyobov Sinitsina, with Torstein Grude as co-director and producer for Piraya Film, competes in Göteborg Film Festival's new international documentary competition and screens in the East Side Stories section at Tromsø internasjonale filmfestival.",
+   "url": "https://rushprint.no/2026/12/norsk-russland-portrett-til-goteborg-og-tromso/",
+   "source": "Rushprint",
+   "country": "NO",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Documentary",
+   "addedAt": "2026-12-31T07:40:00+01:00",
+   "title_sv": "Norsk dokumentär om kvinnor i krigens Ryssland till Göteborg och Tromsø",
+   "summary_sv": "Autumn of the Patriarch av Lyobov Sinitsina, med Torstein Grude som medregissör och producent för Piraya Film, tävlar i Göteborg Film Festivals nya internationella dokumentärtävling och visas i sektionen East Side Stories på Tromsø internasjonale filmfestival.",
+   "lang": "en"
+  },
+  {
+   "id": "07e3c9cd5eca",
+   "published": "2026-12-30",
+   "title": "Second season of Åremorden ranks second on Netflix's global series chart",
+   "summary": "The second season of Åremorden, based on Viveca Sten's novels Botgöraren and Vilseledaren, is number two among Netflix series worldwide according to FlixPatrol and number one in Sweden, Norway, Finland and Iceland. Netflix has not ordered a third season.",
+   "url": "https://www.moviezine.se/nyheter/svenska-aremorden-bland-varldens-mest-streamade-serier-just-nu",
+   "source": "MovieZine",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-31T07:40:00+01:00",
+   "title_sv": "Åremorden säsong två tvåa på Netflix globala serielista",
+   "summary_sv": "Andra säsongen av Åremorden, byggd på Viveca Stens romaner Botgöraren och Vilseledaren, ligger tvåa bland Netflix serier i världen enligt FlixPatrol och etta i Sverige, Norge, Finland och Island. Netflix har inte beställt någon tredje säsong.",
+   "lang": "en"
+  },
+  {
+   "id": "5319fa7c1acd",
+   "published": "2026-12-30",
+   "title": "Icelandic film fund gets 1,611,700,000 ISK next year",
+   "summary": "Hrönn Sveinsdóttir, chair of Samtök kvikmyndaleikstjóra, sees brighter times for Icelandic film. Kvikmyndasjóður rises by 18 percent to 1,611,700,000 ISK in 2027, and the production reimbursement budget grows to 4,700,000,000 ISK from a planned 2,700,000,000 ISK.",
+   "url": "https://klapptre.is/2026/12/30/bjartari-timar-framundan-i-islenskri-kvikmyndagerd-segir-formadur-skl/",
+   "source": "Klapptré",
+   "country": "IS",
+   "topics": [
+    "Financing",
+    "Production incentives",
+    "Politics & policy"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-31T07:40:00+01:00",
+   "title_sv": "Isländska filmfonden får 1 611 700 000 ISK nästa år",
+   "summary_sv": "Hrönn Sveinsdóttir, ordförande för Samtök kvikmyndaleikstjóra, ser ljusare tider för isländsk film. Kvikmyndasjóður höjs med 18 procent till 1 611 700 000 ISK 2027, och budgeten för produktionsåterbetalning ökar till 4 700 000 000 ISK från planerade 2 700 000 000 ISK.",
+   "lang": "en"
+  },
+  {
+   "id": "97b176ab4b3a",
+   "published": "2026-12-30",
+   "title": "French Läckberg series Erica reached 2.3 million starts on Yle Areena",
+   "summary": "The French Fjällbacka series Erica has had more than 2.3 million starts on Yle Areena over two seasons. Yle is among the buyers of the six-episode Swedish remake Fjällbacka: Skulden, which premieres in 2027.",
+   "url": "https://www.episodi.fi/uutiset/yli-23-miljoonaa-kaynnistysta-areenassa-suositun-rikossarjan-hahmot-saavat-ensi-vuonna-uuden-ruotsalaisversion/",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Series",
+   "addedAt": "2026-12-31T07:40:00+01:00",
+   "title_sv": "Franska Läckbergserien Erica nådde 2,3 miljoner starter på Yle Areena",
+   "summary_sv": "Den franska Fjällbackaserien Erica har fått över 2,3 miljoner starter på Yle Areena under två säsonger. Yle finns bland köparna av den svenska nyinspelningen Fjällbacka: Skulden i sex avsnitt, som har premiär 2027.",
+   "lang": "en"
+  },
+  {
+   "id": "f47e8db7f86f",
+   "published": "2026-12-30",
+   "title": "Film-Nyheterna sums up film year 2026 with cuts and new film policy",
+   "summary": "Film-Nyheterna's year review highlights SVT's savings of 355,000,000 SEK, parliament's new film policy goals from 25 November and state film support of just over 554,000,000 SEK for 2027. Global streaming services released 25 percent fewer Nordic drama series in 2026.",
+   "url": "https://www.film-nyheterna.se/artikel/filmaret-2026-en-bransch-i-forandring-och-pa-jakt-efter-sin-framtid",
+   "source": "Film-Nyheterna",
+   "country": "SE",
+   "topics": [
+    "Politics & policy",
+    "Financing"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-31T07:40:00+01:00",
+   "title_sv": "Film-Nyheterna summerar filmåret 2026 med besparingar och ny filmpolitik",
+   "summary_sv": "Film-Nyheternas årskrönika lyfter SVT:s besparingar på 355 000 000 SEK, riksdagens nya filmpolitiska mål från 25 november och ett statligt filmstöd på drygt 554 000 000 SEK för 2027. Globala strömningstjänster släppte 25 procent färre nordiska dramaserier 2026.",
+   "lang": "en"
+  },
   {
    "id": "1a6784167c54",
    "published": "2026-12-30",
@@ -17,6 +105,40 @@
    "addedAt": "2026-12-30T11:52:00+01:00",
    "title_sv": "Göteborg Film Festival visar åtta filmer i ny internationell dokumentärtävling",
    "summary_sv": "Göteborg Film Festival ersätter den nordiska dokumentärtävlingen med International Documentary Competition 2027. Åtta filmer tävlar, bland dem svenska Löftet och Primal Play, och vinnaren får tjänster värda 250 000 kronor från The Chimney Pot.",
+   "lang": "en"
+  },
+  {
+   "id": "ac1446e683ae",
+   "published": "2026-12-29",
+   "title": "Filmstaden expects at least one million cinema visits over Christmas",
+   "summary": "Swedish cinemas are currently welcoming 100,000 to 125,000 visitors a day, about 65,000 of them at Filmstaden. The chain expects at least one million visits during the Christmas period, which accounts for 12 to 15 percent of the year's revenue.",
+   "url": "https://www.filmbransch.se/biograferna-gar-mot-starkaste-julen-sedan-2019/",
+   "source": "Filmbransch.se",
+   "country": "SE",
+   "topics": [
+    "Distribution"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-31T07:40:00+01:00",
+   "title_sv": "Filmstaden räknar med minst en miljon biobesök under julen",
+   "summary_sv": "Svenska biografer tar just nu emot 100 000 till 125 000 besökare per dag, varav cirka 65 000 hos Filmstaden. Kedjan räknar med minst en miljon besök under julperioden, som står för 12 till 15 procent av årets intäkter.",
+   "lang": "en"
+  },
+  {
+   "id": "fdb9bea891fb",
+   "published": "2026-12-29",
+   "title": "Tromsø internasjonale filmfestival presents its 2027 programme on 7 January",
+   "summary": "The festival and the newspaper iTromsø invite everyone to a free programme presentation on Thursday 7 January at 18:00 at Aurora Kino Fokus, with festival director Lisa Hoen, head of programme Henning Rosenlund and Astrid Aure from Film fra Nord. The festival runs 18 to 24 January 2027.",
+   "url": "https://www.tiff.no/nyheter/programpresentasjon-2027",
+   "source": "Tromsø internasjonale filmfestival",
+   "country": "NO",
+   "topics": [
+    "Festivals & awards"
+   ],
+   "format": "Industry",
+   "addedAt": "2026-12-31T07:40:00+01:00",
+   "title_sv": "Tromsø internasjonale filmfestival presenterar programmet för 2027 den 7 januari",
+   "summary_sv": "Festivalen och tidningen iTromsø bjuder in till gratis programpresentation torsdag 7 januari klockan 18 på Aurora Kino Fokus, med festivalchef Lisa Hoen, programchef Henning Rosenlund och Astrid Aure från Film fra Nord. Festivalen pågår 18 till 24 januari 2027.",
    "lang": "en"
   },
   {
@@ -397,128 +519,6 @@
    "addedAt": "2026-12-27T07:30:00+01:00",
    "title_sv": "DocPoint öppnar ackreditering för branschfolk med lägre pris till nyår",
    "summary_sv": "DocPoint säljer branschackreditering till festivalen i Helsingfors 2027 för 70 EUR, 30 EUR för studenter, med early bird-pris till 31 december 2026. Passet ger tre visningar per dag och tillträde till branschdagarna 8 till 10 februari 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "4b98b9bc840f",
-   "published": "2026-12-23",
-   "title": "Hotel Draken becomes the festival's evening stage with free entry",
-   "summary": "Göteborg Film Festival fills Hotel Draken with live music, film quizzes and podcasts from 30 January to 6 February. On 1 February, actors and director Pella Kågerman discuss Falk Forever, three new films premiering on TV4 in 2027.",
-   "url": "https://goteborgfilmfestival.se/nyheter/festivalkvallar_hotel_draken",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-24T08:51:05+01:00",
-   "title_sv": "Hotel Draken blir festivalens kvällsscen med fri entré",
-   "summary_sv": "Göteborg Film Festival fyller Hotel Draken med livemusik, filmquiz och poddar 30 januari till 6 februari. Skådespelare och regissören Pella Kågerman samtalar 1 februari om Falk Forever, tre nya filmer med premiär på TV4 2027.",
-   "lang": "en"
-  },
-  {
-   "id": "855f60e70092",
-   "published": "2026-12-23",
-   "title": "Göteborg Film Festival invites to programme launch for its 50th edition",
-   "summary": "Göteborg Film Festival presents the programme for its anniversary edition on Wednesday 6 January 2027 at Auktionsverket Kulturarena in Gothenburg. Doors open at 17.00, and the programme team goes through the films from the stage at 18.00.",
-   "url": "https://goteborgfilmfestival.se/nyheter/programslpp-06012027",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-24T08:51:05+01:00",
-   "title_sv": "Göteborg Film Festival bjuder in till programsläpp för 50:e festivalen",
-   "summary_sv": "Göteborg Film Festival presenterar programmet för jubileumsupplagan onsdagen den 6 januari 2027 på Auktionsverket Kulturarena i Göteborg. Dörrarna öppnar 17.00 och programgruppen går igenom filmerna från scenen 18.00.",
-   "lang": "en"
-  },
-  {
-   "id": "12a5d382bb8c",
-   "published": "2026-12-22",
-   "title": "Music documentary about Styva Linan gets world premiere at Göteborg Film Festival",
-   "summary": "Tom Bergqvist's documentary Sagan om den Styva Linan screens for the first time on 5 February 2027 at Stora Teatern in Gothenburg. The band will play live after the screening, and general ticket sales open on 8 January.",
-   "url": "https://goteborgfilmfestival.se/nyheter/sagan-om-den-styva-linan",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Documentary",
-   "addedAt": "2026-12-24T07:45:00+01:00",
-   "title_sv": "Musikdokumentär om Styva Linan får världspremiär på Göteborg Film Festival",
-   "summary_sv": "Tom Bergqvists dokumentär Sagan om den Styva Linan visas första gången 5 februari 2027 på Stora Teatern i Göteborg. Bandet spelar live efter visningen, och den allmänna biljettförsäljningen startar 8 januari.",
-   "lang": "en"
-  },
-  {
-   "id": "a6198b4d8db7",
-   "published": "2026-12-22",
-   "title": "EU support for New Nordic Films and two Norwegian festivals",
-   "summary": "Creative Europe MEDIA is giving EUR 140,000 in two-year support to the New Nordic Films market in Haugesund. Den norske filmfestivalen and Barnefilmfestivalen receive two-year network support as members of European festival networks, the Norwegian Film Institute reports.",
-   "url": "https://nfi.no/nyheter/media-tilskudd-til-new-nordic-films-den-norske-filmfestivalen-og-barnefilmfestivalen",
-   "source": "Norsk filminstitutt",
-   "country": "NO",
-   "topics": [
-    "Financing",
-    "Festivals & awards"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-24T07:45:00+01:00",
-   "title_sv": "EU-stöd till New Nordic Films och två norska festivaler",
-   "summary_sv": "Kreativt Europa MEDIA ger 140 000 EUR i tvåårigt stöd till marknaden New Nordic Films i Haugesund. Den norske filmfestivalen och Barnefilmfestivalen får tvååriga nätverksstöd som medlemmar i europeiska festivalnätverk, meddelar Norsk filminstitutt.",
-   "lang": "en"
-  },
-  {
-   "id": "d0c17c075b57",
-   "published": "2026-12-22",
-   "title": "Two Georgian documentary projects to be presented at Nordic Film Market in Gothenburg",
-   "summary": "Göteborg Film Festival and Göteborg Film Fund, together with DOCA, are inviting two Georgian director and producer pairs to Nordic Film Market in February. They will present People On Air by Maradia Tsaava and May the Sky Be My Roof by Elene Ghlonti.",
-   "url": "https://goteborgfilmfestival.se/en/news/georgian-documentary-film-makers-presented-at-nordic-film-market",
-   "source": "Göteborg Film Festival",
-   "country": "SE",
-   "topics": [
-    "Festivals & awards",
-    "Development"
-   ],
-   "format": "Documentary",
-   "addedAt": "2026-12-23T07:55:00Z",
-   "title_sv": "Två georgiska dokumentärprojekt presenteras på Nordic Film Market i Göteborg",
-   "summary_sv": "Göteborg Film Festival och Göteborg Film Fund bjuder tillsammans med DOCA in två georgiska regissörs- och producentpar till Nordic Film Market i februari. De presenterar People On Air av Maradia Tsaava och May the Sky Be My Roof av Elene Ghlonti.",
-   "lang": "en"
-  },
-  {
-   "id": "25a6dd96a0b3",
-   "published": "2026-12-22",
-   "title": "Tromsø internasjonale filmfestival presents eleven special screenings",
-   "summary": "Tromsø internasjonale filmfestival, 18 to 24 January 2027, will show among other things Sondre K. Jensen's Heroinbyen with ELSK and Arktisk Filharmoni performing live, and Dreyer's silent film Glomdalsbruden with newly written music in a swimming hall. Mer Film celebrates 15 years with Mot naturen.",
-   "url": "https://www.tiff.no/nyheter/dette-er-tiffs-spesialvisninger",
-   "source": "Tromsø internasjonale filmfestival",
-   "country": "NO",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-23T07:40:00+01:00",
-   "title_sv": "Tromsø internasjonale filmfestival presenterar elva specialvisningar",
-   "summary_sv": "Tromsø internasjonale filmfestival, 18 till 24 januari 2027, visar bland annat Sondre K. Jensens Heroinbyen med ELSK och Arktisk Filharmoni live och Dreyers stumfilm Glomdalsbruden med nyskriven musik i en simhall. Mer Film firar 15 år med Mot naturen.",
-   "lang": "en"
-  },
-  {
-   "id": "26c7357486a1",
-   "published": "2026-12-22",
-   "title": "Østnorsk Filmsenter awards two screenwriting grants to Innlandet",
-   "summary": "Marius Vibe (Vibe film) and Kaja Vik (Frys Film) each receive 75 000 NOK to develop feature film or series projects. Twelve applied, five pitched to Østnorsk Filmsenter on 21 December, and Filminvest contributed an external assessment.",
-   "url": "https://www.ostnorskfilm.no/vinnere-av-manusstipend-2026/",
-   "source": "Østnorsk Filmsenter",
-   "country": "NO",
-   "topics": [
-    "Development",
-    "Financing"
-   ],
-   "format": "Industry",
-   "addedAt": "2026-12-23T07:40:00+01:00",
-   "title_sv": "Østnorsk Filmsenter delar ut två manusstipendier till Innlandet",
-   "summary_sv": "Marius Vibe (Vibe film) och Kaja Vik (Frys Film) får 75 000 NOK var för att utveckla spelfilms- eller serieprojekt. Tolv sökte, fem pitchade för Østnorsk Filmsenter den 21 december och Filminvest bidrog med extern bedömning.",
    "lang": "en"
   }
  ]
