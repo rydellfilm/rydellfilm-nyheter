@@ -1,7 +1,43 @@
 {
- "generatedAt": "2026-12-31T15:09:46+01:00",
+ "generatedAt": "2027-01-01T07:09:41+01:00",
  "source": "Nordisk filmbevakning",
  "items": [
+  {
+   "id": "0b9f34072cf1",
+   "published": "2027-01-01",
+   "title": "Yle drama series Kolari premieres and will be shown in eight countries",
+   "summary": "Kolari, Yle's six-part drama series by Anna Äärelä, is released on Yle Areena on 1 January 2027 and airs on Yle TV1 from 3 January. The series is part of the New8 collaboration and will also be broadcast in Sweden, Norway, Denmark, Iceland, Germany, Belgium and the Netherlands.",
+   "url": "https://episodi.fi/uutiset/yle-areenaan-saapui-uusi-kotimainen-mysteerisarja-viiden-auton-ketjukolariin-tarvittiin-14-ja-puoli-autoa",
+   "source": "Episodi",
+   "country": "FI",
+   "topics": [
+    "Distribution",
+    "Co-production"
+   ],
+   "format": "Series",
+   "addedAt": "2027-01-01T07:30:00+01:00",
+   "lang": "en",
+   "title_sv": "Yles dramaserie Kolari har premiär och visas i åtta länder",
+   "summary_sv": "Yles sexdelade dramaserie Kolari av Anna Äärelä släpps på Yle Areena 1 januari 2027 och visas på Yle TV1 från 3 januari. Serien ingår i samarbetet New8 och sänds även i Sverige, Norge, Danmark, Island, Tyskland, Belgien och Nederländerna."
+  },
+  {
+   "id": "c6dec13cc00a",
+   "published": "2026-12-30",
+   "title": "Scen & Film calls on the new government for quick film policy reforms",
+   "summary": "Simon Norrthon, chair of Scen & Film, reviews the new minority government and culture minister Niels Paarup-Petersen. He calls film policy low-hanging fruit and proposes investment obligations for streaming services, lower VAT on cinema tickets and a higher production incentive.",
+   "url": "https://scenochfilm.se/sa-fick-sverige-en-ny-regering-pa-plats-en-bade-osannolik-och-sannolik-regering",
+   "source": "Scen & Film",
+   "country": "SE",
+   "topics": [
+    "Politics & policy",
+    "Production incentives"
+   ],
+   "format": "Industry",
+   "addedAt": "2027-01-01T07:30:00+01:00",
+   "lang": "en",
+   "title_sv": "Scen & Film kräver snabba filmpolitiska reformer av nya regeringen",
+   "summary_sv": "Scen & Films förbundsordförande Simon Norrthon granskar den nya minoritetsregeringen och kulturminister Niels Paarup-Petersen. Han kallar filmpolitiken en lågt hängande frukt och föreslår investeringskrav för strömningstjänster, sänkt biomoms och ett höjt produktionsincitament."
+  },
   {
    "id": "01fa83b14480",
    "published": "2026-12-30",
@@ -486,40 +522,6 @@
    "lang": "en",
    "title_sv": "Leif & Billy får en åttonde säsong på SVT våren 2027",
    "summary_sv": "SVT gör sex nya avsnitt av komediserien Leif & Billy med Klas Eriksson och Alfred Svensson, fyra år efter förra säsongen. Premiären sker på SVT våren 2027."
-  },
-  {
-   "id": "c163c224885c",
-   "published": "2026-12-24",
-   "title": "Sjón and Robert Eggers' horror film Werwulf reaches Icelandic cinemas in January",
-   "summary": "Icelandic author Sjón co-wrote the screenplay for Werwulf with Robert Eggers and is one of the film's producers. The film opened in the US on Christmas Day and will screen in Iceland from January 2027, starring Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe.",
-   "url": "https://klapptre.is/2026/12/24/werwulf-kolbikasvort-hrollvekja-sjon-og-robert-eggers-frumsynd-a-islandi-1-januar",
-   "source": "Klapptré",
-   "country": "IS",
-   "topics": [
-    "Distribution"
-   ],
-   "format": "Film",
-   "addedAt": "2026-12-25T07:40:00+01:00",
-   "lang": "en",
-   "title_sv": "Sjóns och Robert Eggers skräckfilm Werwulf når isländska biografer i januari",
-   "summary_sv": "Den isländske författaren Sjón har skrivit manus till Werwulf tillsammans med Robert Eggers och är en av filmens producenter. Filmen hade amerikansk premiär på juldagen och visas på Island från januari 2027, med Aaron Taylor-Johnson, Lily-Rose Depp och Willem Dafoe."
-  },
-  {
-   "id": "a151afe130b9",
-   "published": "2026-12-23",
-   "title": "DocPoint opens industry accreditation with a lower price until New Year",
-   "summary": "DocPoint is selling industry accreditation for the 2027 festival in Helsinki for 70 EUR, or 30 EUR for students, with an early bird price until 31 December 2026. The pass gives three screenings per day and access to the industry days on 8 to 10 February 2027.",
-   "url": "https://docpoint.fi/uutiset/early-bird-industry-akkreditointi-on-nyt-auki",
-   "source": "DocPoint",
-   "country": "FI",
-   "topics": [
-    "Festivals & awards"
-   ],
-   "format": "Documentary",
-   "addedAt": "2026-12-27T07:30:00+01:00",
-   "lang": "en",
-   "title_sv": "DocPoint öppnar ackreditering för branschfolk med lägre pris till nyår",
-   "summary_sv": "DocPoint säljer branschackreditering till festivalen i Helsingfors 2027 för 70 EUR, 30 EUR för studenter, med early bird-pris till 31 december 2026. Passet ger tre visningar per dag och tillträde till branschdagarna 8 till 10 februari 2027."
   }
  ]
 }
